@@ -1,0 +1,52 @@
+name: Выпуск Basis
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - VERSION
+      - .github/workflows/release.yml
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: basis-release-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.event.repository.private && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Получить исходники
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Собрать HTML и ZIP, проверить контрольную сумму
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 build.py --check --zip
+          python3 -m zipfile -t "dist/Basis_$(cat VERSION).zip"
+      - name: Создать выпуск в закрытом репозитории
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          [[ "$(gh repo view "$repo" --json visibility --jq .visibility)" == PRIVATE ]]
+          v="$(cat VERSION)"
+          [[ "$v" =~ ^[0-9]+[.][0-9]+[.][0-9]+$ ]]
+          if gh release view "v$v" --repo "$repo" >/dev/null 2>&1; then
+            echo "Выпуск v$v уже существует. Замена отключена."
+            exit 0
+          fi
+          gh release create "v$v" --repo "$repo" --target "$GITHUB_SHA" \
+            --title "Basis $v" \
+            --notes "Скачайте HTML или распакуйте ZIP. Для переноса отметок используйте раздел «Настройки и прогресс»." \
+            "dist/Basis_$v.html" "dist/Basis_$v.zip" "checksums/$v.sha256"
