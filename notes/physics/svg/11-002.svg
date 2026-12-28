@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 235" width="245" height="235" role="img"><title>Сфера радиуса r</title>
+<rect width="245" height="235" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="123" cy="116" rx="99" ry="99" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="123" cy="116" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M123 116L198 51" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<text x="151" y="75" fill="#253f64" font-size="16" text-anchor="middle">r</text>
+<text x="123" y="140" fill="#253f64" font-size="16" text-anchor="middle">M</text>
+<ellipse cx="24" cy="116" rx="2.3" ry="2.3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="222" cy="116" rx="2.3" ry="2.3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="123" cy="17" rx="2.3" ry="2.3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="123" cy="215" rx="2.3" ry="2.3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="198" cy="51" rx="2.3" ry="2.3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+</g></svg>

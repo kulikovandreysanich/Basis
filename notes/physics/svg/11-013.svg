@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 304" width="480" height="304" role="img"><title>Две орбиты</title>
+<rect width="480" height="304" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<g transform="rotate(10 165 112)">
+<ellipse cx="165" cy="112" rx="123" ry="65" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="88" cy="61" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="86" y="49" fill="#253f64" font-size="16" text-anchor="middle">1</text>
+<text x="22" y="122" fill="#253f64" font-size="16" text-anchor="middle">T₁</text>
+<path d="M42 112L42 254" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M288 112L288 254" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M42 235L288 235" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M288 235L282.41 237.17 282.41 232.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M42 235L47.59 232.83 47.59 237.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="154" y="258" fill="#253f64" font-size="16" text-anchor="middle">2a₁</text>
+</g>
+<g transform="rotate(-33 258 98)">
+<ellipse cx="258" cy="98" rx="103" ry="47" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="306" cy="56" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="306" y="43" fill="#253f64" font-size="16" text-anchor="middle">2</text>
+<text x="382" y="110" fill="#253f64" font-size="16" text-anchor="middle">T₂</text>
+<path d="M155 98L155 260" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M361 98L361 260" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M155 232L361 232" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M361 232L355.41 234.17 355.41 229.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M155 232L160.59 229.83 160.59 234.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="270" y="252" fill="#253f64" font-size="16" text-anchor="middle">2a₂</text>
+</g>
+<ellipse cx="207" cy="121" rx="6" ry="6" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="207" cy="121" rx="2" ry="2" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+</g></svg>

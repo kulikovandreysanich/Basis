@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="354" height="148" viewBox="0 0 354 148"><title>Траектория материальной точки</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M21 107C85 113 65 58 113 65S188 74 222 47S279 29 327 31" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="39" cy="106" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="293" cy="29" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<text x="40" y="130" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₁</text>
+<text x="294" y="54" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₂</text>
+</g></svg>

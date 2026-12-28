@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 207" width="350" height="207" role="img"><title>Векторы поля</title>
+<rect width="350" height="207" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="54" cy="31" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="29" y="37" fill="#253f64" font-size="16" text-anchor="middle">M₁</text>
+<path d="M54 31L282 88" stroke="#657486" stroke-width="1.3" fill="none" stroke-dasharray="8 7"/>
+<path d="M282 88L180 62.521" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M180 62.521L187.94 61.52 186.54 67.14Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="54" cy="102" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="29" y="108" fill="#253f64" font-size="16" text-anchor="middle">M₂</text>
+<path d="M54 102L282 88" stroke="#657486" stroke-width="1.3" fill="none" stroke-dasharray="8 7"/>
+<path d="M282 88L180 94.258" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M180 94.258L187.27 90.91 187.62 96.69Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="54" cy="172" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="29" y="178" fill="#253f64" font-size="16" text-anchor="middle">M₃</text>
+<path d="M54 172L282 88" stroke="#657486" stroke-width="1.3" fill="none" stroke-dasharray="8 7"/>
+<path d="M282 88L180 125.548" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M180 125.548L186.00 120.26 188.00 125.69Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="260" y="58" fill="#253f64" font-size="17" text-anchor="middle">g₁</text>
+<path d="M251 42L262 42" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M262 42L258.27 43.45 258.27 40.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M146 78h28v32h-28Z" stroke="#fff" stroke-width="0" fill="#fff"/>
+<text x="162" y="99" fill="#253f64" font-size="17" text-anchor="middle">g₂</text>
+<path d="M153 83L164 83" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M164 83L160.27 84.45 160.27 81.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="244" y="146" fill="#253f64" font-size="17" text-anchor="middle">g₃</text>
+<path d="M235 130L246 130" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M246 130L242.27 131.45 242.27 128.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+</g></svg>

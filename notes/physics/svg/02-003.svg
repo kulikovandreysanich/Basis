@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="193" viewBox="0 0 378 193" role="img">
+<title>Силы взаимодействия</title>
+<defs>
+<marker id="m0" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#23415b" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m1" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#176c91" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m2" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#b04c36" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m3" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#637186" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m4" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#557c66" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<pattern id="hat" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(32)"><rect width="9" height="9" fill="#e8f2f7"/><path stroke="#6e9aaf" stroke-width="2" d="M4 0V9"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="117" cy="54" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<ellipse cx="266" cy="54" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<path d="M117 54H46" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<path d="M266 54H339" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="77" y="41" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">F₂₁</text>
+<path d="M69 24h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="310" y="41" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#b04c36">F₁₂</text>
+<path d="M302 24h12m-4 -3 4 3 -4 3" fill="none" stroke="#b04c36" stroke-width="1.25"/>
+<text x="118" y="79" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">1</text>
+<text x="264" y="79" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">2</text>
+<ellipse cx="89" cy="132" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<ellipse cx="295" cy="132" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<path d="M89 132H30" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<path d="M295 132H351" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<path d="M102 132H282M102 124V139M282 124V139" fill="none" stroke="#637186" stroke-width="1.55"/>
+<text x="191" y="124" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">x</text>
+<text x="86" y="161" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">q₁</text>
+<text x="295" y="161" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">q₂</text>
+</g></svg>

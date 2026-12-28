@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 381" width="385" height="381" role="img"><title>Траектории</title>
+<rect width="385" height="381" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="118" cy="129" rx="46" ry="46" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="118" cy="129" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="118" cy="129" rx="106" ry="106" stroke="#657486" fill="none" stroke-width="1.2"/>
+<path d="M118 23L118 129" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M118 129L115.11 121.54 120.89 121.54Z" stroke="#657486" stroke-width="1" fill="#657486"/>
+<path d="M118 23L189 23" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M189 23L181.54 25.89 181.54 20.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="146" y="19" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M141 3L152 3" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M152 3L148.27 4.45 148.27 1.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M118 23 Q161 23 141 83" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M141 83L140.07 75.05 145.67 76.51Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="159" y="69" fill="#253f64" font-size="16" text-anchor="middle">1</text>
+<text x="40" y="52" fill="#253f64" font-size="16" text-anchor="middle">2</text>
+<path d="M118 23 C278 23 306 274 212 356" stroke="#105e8c" stroke-width="1.8" fill="none"/>
+<path d="M212 356L215.86 348.99 219.57 353.42Z" stroke="#105e8c" stroke-width="1" fill="#105e8c"/>
+<text x="229" y="302" fill="#253f64" font-size="16" text-anchor="middle">3</text>
+<path d="M118 23 C235 23 278 150 311 313" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M311 313L306.68 306.26 312.36 305.12Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="310" y="231" fill="#253f64" font-size="16" text-anchor="middle">4</text>
+<path d="M118 23 C203 23 283 99 356 235" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M356 235L349.92 229.80 355.02 227.06Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="353" y="193" fill="#253f64" font-size="16" text-anchor="middle">5</text>
+</g></svg>

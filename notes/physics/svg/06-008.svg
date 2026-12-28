@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="574" height="158" viewBox="0 0 574 158"><title>Движение бруска</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 72H69V119H550" stroke="#758398" stroke-width="1.5" fill="none"/>
+<rect x="69" y="90" width="112" height="29" stroke="#22334b" stroke-width="1.7" fill="#eef3f8"/>
+<rect x="231" y="90" width="112" height="29" stroke="#22334b" stroke-width="1.7" fill="#eef3f8"/>
+<rect x="405" y="90" width="112" height="29" stroke="#22334b" stroke-width="1.7" fill="#eef3f8"/>
+<rect x="33" y="49" width="26" height="23" stroke="#22334b" stroke-width="1.7" fill="#f2f5fa"/>
+<rect x="275" y="67" width="26" height="23" stroke="#22334b" stroke-width="1.7" fill="#f2f5fa"/>
+<rect x="491" y="67" width="26" height="23" stroke="#22334b" stroke-width="1.7" fill="#f2f5fa"/>
+<path d="M60 60L105 60" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M272 83L242 83" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M301 60L345 60" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M266 105L308 105" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M518 58L553 58" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="112" y="53" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V</text>
+<text x="250" y="66" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">Fтр</text>
+<text x="339" y="46" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁</text>
+<text x="289" y="141" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂</text>
+<text x="545" y="43" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u</text>
+</g></svg>

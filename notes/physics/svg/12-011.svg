@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 535 291" width="535" height="291" role="img"><title>Эллипс и скорости</title>
+<rect width="535" height="291" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="261" cy="146" rx="168" ry="86" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M93 146L429 146" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M261 60L261 232" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M166 146L261 60" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M261 60L348 146" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<ellipse cx="93" cy="146" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="166" cy="146" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="348" cy="146" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="429" cy="146" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="160" y="172" fill="#253f64" font-size="16" text-anchor="middle">F₁</text>
+<text x="198" y="91" fill="#253f64" font-size="16" text-anchor="middle">a</text>
+<text x="320" y="92" fill="#253f64" font-size="16" text-anchor="middle">a</text>
+<text x="276" y="111" fill="#253f64" font-size="16" text-anchor="middle">b</text>
+<text x="205" y="167" fill="#253f64" font-size="16" text-anchor="middle">2a</text>
+<text x="275" y="167" fill="#253f64" font-size="16" text-anchor="middle">O</text>
+<text x="287" y="200" fill="#253f64" font-size="16" text-anchor="middle">2b</text>
+<path d="M93 146L93 65" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M93 65L95.89 72.46 90.11 72.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="70" y="49" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M65 33L76 33" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M76 33L72.27 34.45 72.27 31.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="82" y="54" fill="#253f64" font-size="12" text-anchor="middle">A</text>
+<path d="M261 60L349 60" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M349 60L341.54 62.89 341.54 57.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="365" y="46" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M360 30L371 30" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M371 30L367.27 31.45 367.27 28.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="376" y="51" fill="#253f64" font-size="12" text-anchor="middle">C</text>
+<path d="M429 146L429 222" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M429 222L426.11 214.54 431.89 214.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="450" y="231" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M445 215L456 215" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M456 215L452.27 216.45 452.27 213.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="461" y="236" fill="#253f64" font-size="12" text-anchor="middle">B</text>
+<text x="48" y="152" fill="#253f64" font-size="16" text-anchor="middle">ṙ = 0</text>
+<text x="478" y="169" fill="#253f64" font-size="16" text-anchor="middle">ṙ = 0</text>
+<text x="445" y="140" fill="#253f64" font-size="16" text-anchor="middle">B</text>
+<path d="M54 203L115 148" stroke="#253f64" stroke-width="1.2" fill="none"/>
+<path d="M115 148L112.30 153.36 109.39 150.13Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="49" y="220" fill="#253f64" font-size="16" text-anchor="middle">rₘᵢₙ</text>
+<path d="M471 89L403 143" stroke="#253f64" stroke-width="1.2" fill="none"/>
+<path d="M403 143L406.03 137.82 408.73 141.22Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="481" y="78" fill="#253f64" font-size="16" text-anchor="middle">rₘₐₓ</text>
+</g></svg>

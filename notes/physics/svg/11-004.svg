@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 233" width="350" height="233" role="img"><title>Элемент поверхности и его проекция</title>
+<rect width="350" height="233" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="173" cy="86" rx="80" ry="20" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<g transform="rotate(53 136 136)">
+<ellipse cx="136" cy="136" rx="65" ry="17" stroke="#253f64" fill="none" stroke-width="1.6"/>
+</g>
+<path d="M93 86L178 184" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M253 86L178 184" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M30 211L175 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M175 94L171.01 100.94 167.38 96.43Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="109" y="197" fill="#253f64" font-size="17" text-anchor="middle">r</text>
+<path d="M104 181L115 181" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M115 181L111.27 182.45 111.27 179.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M173 86L185 25" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M185 25L186.40 32.88 180.72 31.76Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="214" y="45" fill="#253f64" font-size="17" text-anchor="middle">dS</text>
+<path d="M205 29L216 29" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M216 29L212.27 30.45 212.27 27.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M178 184L249 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M249 94L246.65 101.65 242.11 98.06Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="267" y="156" fill="#253f64" font-size="17" text-anchor="middle">dS⊥</text>
+<path d="M254 140L265 140" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M265 140L261.27 141.45 261.27 138.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+</g></svg>

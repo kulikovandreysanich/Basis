@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="313" height="114" viewBox="0 0 313 114"><title>Порог реакции</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 54L144 54" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="56" cy="54" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="255" cy="54" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<text x="48" y="80" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="259" y="80" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="130" y="40" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V</text>
+</g></svg>

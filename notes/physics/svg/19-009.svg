@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 286" width="265" height="286" role="img" aria-labelledby="title"><title id="title">Вращение вокруг оси Ω</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M69 260L69 22" class="a" marker-end="url(#m1)"/>
+<path d="M82 29L96 29" class="light"/>
+<path d="M92 26l4 3-4 3" class="light"/>
+<text x="82" y="46" class="b">Ω</text>
+<path d="M69 260L203 94" class=""/>
+<ellipse cx="203" cy="94" rx="9" ry="9" transform="rotate(0 203 94)" class="a"/>
+<text x="218" y="98" class="">m</text>
+<path d="M161 176L175 176" class="light"/>
+<path d="M171 173l4 3-4 3" class="light"/>
+<text x="161" y="193" class="b">r</text>
+</svg>

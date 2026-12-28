@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="484" height="292" viewBox="0 0 484 292"><title>Возможные направления двух тел</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="139" cy="135" rx="112" ry="112" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="139" cy="135" rx="62" ry="62" stroke="#758398" stroke-width="1.7" fill="none"/>
+<ellipse cx="139" cy="135" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M139 135L251 135" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M139 135L77 135" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M139 135L176 85" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<path d="M139 135L72 225" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<text x="221" y="123" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₁</text>
+<text x="101" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₂</text>
+<text x="191" y="83" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₂′</text>
+<text x="103" y="218" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₁′</text>
+<path d="M290 77Q256 73 240 89" stroke="#758398" stroke-width="1.35" fill="none" marker-end="url(#a2)"/>
+<path d="M272 239Q237 250 185 179" stroke="#758398" stroke-width="1.35" fill="none" marker-end="url(#a2)"/>
+<text x="299" y="73" font-family="DejaVu Serif,serif" font-style="normal" font-size="15" fill="#22334b" text-anchor="start">возможные</text>
+<text x="299" y="95" font-family="DejaVu Serif,serif" font-style="normal" font-size="15" fill="#22334b" text-anchor="start">напр. 1-го тела</text>
+<text x="284" y="237" font-family="DejaVu Serif,serif" font-style="normal" font-size="15" fill="#22334b" text-anchor="start">возможные</text>
+<text x="284" y="258" font-family="DejaVu Serif,serif" font-style="normal" font-size="15" fill="#22334b" text-anchor="start">напр. 2-го тела</text>
+</g></svg>

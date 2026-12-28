@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 525 120" width="525" height="120" role="img" aria-labelledby="title"><title id="title">Частицы до и после</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<text x="14" y="68" class="">p⁺</text>
+<path d="M44 61L130 61" class="a" marker-end="url(#m1)"/>
+<path d="M76 31L90 31" class="light"/>
+<path d="M86 28l4 3-4 3" class="light"/>
+<text x="76" y="48" class="b">p</text>
+<ellipse cx="210" cy="61" rx="2.7" ry="2.7" transform="rotate(0 210 61)" class="a f1"/>
+<text x="220" y="60" class="">p⁺</text>
+<ellipse cx="301" cy="30" rx="2.7" ry="2.7" transform="rotate(0 301 30)" class="a f1"/>
+<text x="309" y="35" class="">p⁺</text>
+<ellipse cx="378" cy="30" rx="2.7" ry="2.7" transform="rotate(0 378 30)" class="a f1"/>
+<text x="386" y="35" class="">p⁺</text>
+<ellipse cx="301" cy="88" rx="2.7" ry="2.7" transform="rotate(0 301 88)" class="a f1"/>
+<text x="309" y="93" class="">p⁺</text>
+<ellipse cx="378" cy="88" rx="2.7" ry="2.7" transform="rotate(0 378 88)" class="a f1"/>
+<text x="386" y="93" class="">p⁻</text>
+<path d="M439 61L501 61" class="" marker-end="url(#m0)"/>
+</svg>

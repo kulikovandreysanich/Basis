@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 410" role="img" aria-labelledby="title desc">
+<title id="title">Три числовые прямые к критерию Коши</title>
+<desc id="desc">На первой точки a n и a m находятся близко к a. На второй хвост последовательности лежит в единичной окрестности a N. На третьей показаны две непересекающиеся окрестности около A1 и A.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#283951" stroke-width="1.2"/></marker></defs>
+<rect x="1" y="1" width="608" height="408" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<g stroke="#283951" stroke-width="1.7" fill="none" marker-end="url(#arrow)"><path d="M72 88H550"/><path d="M72 210H550"/><path d="M72 338H550"/></g>
+<g stroke="#5d7eae" stroke-width="4" stroke-linecap="round"><path d="M190 88H441"/><path d="M179 210H453"/><path d="M114 338H250M368 338H504"/></g>
+<g stroke="#283951" stroke-width="1.4"><path d="M190 80v16M316 80v16M441 80v16M179 202v16M316 202v16M453 202v16M114 330v16M182 330v16M250 330v16M368 330v16M436 330v16M504 330v16"/></g>
+<g fill="#385c91"><circle cx="271" cy="88" r="4"/><circle cx="372" cy="88" r="4"/><circle cx="236" cy="210" r="4"/><circle cx="395" cy="210" r="4"/><circle cx="207" cy="338" r="4"/><circle cx="410" cy="338" r="4"/></g>
+<g fill="#283951" font-family="sans-serif" text-anchor="middle" font-size="16">
+<text x="306" y="35" font-weight="bold">Сходимость ⇒ фундаментальность</text>
+<text x="271" y="74">aₙ</text><text x="372" y="74">aₘ</text><text x="190" y="118">a − ε/2</text><text x="316" y="118">a</text><text x="441" y="118">a + ε/2</text>
+<text x="306" y="158" font-weight="bold">Ограниченность фундаментальной последовательности</text>
+<text x="179" y="238">a<tspan baseline-shift="sub" font-size="12">N</tspan> − 1</text><text x="316" y="238">a<tspan baseline-shift="sub" font-size="12">N</tspan></text><text x="453" y="238">a<tspan baseline-shift="sub" font-size="12">N</tspan> + 1</text>
+<text x="306" y="280" font-weight="bold">Два различных частичных предела</text>
+<text x="207" y="321">aₘ</text><text x="410" y="321">aₙ</text><text x="182" y="367">A₁</text><text x="436" y="367">A</text><text x="182" y="393">Uε(A₁)</text><text x="436" y="393">Uε(A)</text>
+</g></svg>

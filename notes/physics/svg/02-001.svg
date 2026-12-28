@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="515" height="262" viewBox="0 0 515 262" role="img">
+<title>Системы отсчёта S и S′</title>
+<defs>
+<marker id="m0" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#23415b" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m1" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#176c91" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m2" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#b04c36" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m3" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#637186" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m4" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#557c66" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<pattern id="hat" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(32)"><rect width="9" height="9" fill="#e8f2f7"/><path stroke="#6e9aaf" stroke-width="2" d="M4 0V9"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M87 155V42" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<path d="M87 155H234" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<path d="M87 155L35 232" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<text x="37" y="95" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">S</text>
+<text x="86" y="31" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">z</text>
+<text x="242" y="146" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">x</text>
+<text x="58" y="54" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">y</text>
+<path d="M332 170V70" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<path d="M332 170H449" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<path d="M332 170L396 131" fill="none" stroke="#637186" stroke-width="1.65" marker-end="url(#m3)"/>
+<text x="440" y="57" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">S′</text>
+<text x="331" y="59" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">z′</text>
+<text x="456" y="192" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">x′</text>
+<text x="414" y="131" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">y′</text>
+<ellipse cx="196" cy="94" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<text x="191" y="121" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">M</text>
+<path d="M87 155L196 94" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<path d="M87 155L332 170" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<path d="M332 170L196 94" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<text x="137" y="107" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">r</text>
+<path d="M131 90h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="275" y="119" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">r′</text>
+<path d="M269 102h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="216" y="193" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#b04c36">R</text>
+<path d="M210 176h12m-4 -3 4 3 -4 3" fill="none" stroke="#b04c36" stroke-width="1.25"/>
+<path d="M389 85L469 108" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="450" y="86" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#b04c36">V₀</text>
+<path d="M444 69h12m-4 -3 4 3 -4 3" fill="none" stroke="#b04c36" stroke-width="1.25"/>
+<ellipse cx="87" cy="155" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+<ellipse cx="332" cy="170" rx="2.8" ry="2.8" stroke="#23415b" stroke-width="0.4" fill="#23415b"/>
+</g></svg>

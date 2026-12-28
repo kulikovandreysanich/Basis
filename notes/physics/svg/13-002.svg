@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 239" width="475" height="239" role="img"><title>Системы отсчёта</title>
+<rect width="475" height="239" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M48 196L48 26" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M48 26L50.89 33.46 45.11 33.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="64" y="38" fill="#253f64" font-size="16" text-anchor="middle">K</text>
+<path d="M48 196L429 196" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M429 196L421.54 198.89 421.54 193.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="442" y="214" fill="#253f64" font-size="16" text-anchor="middle">x</text>
+<path d="M123 178L123 29" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M123 29L125.89 36.46 120.11 36.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="140" y="37" fill="#253f64" font-size="16" text-anchor="middle">K′</text>
+<path d="M123 178L394 178" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M394 178L386.54 180.89 386.54 175.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="408" y="171" fill="#253f64" font-size="16" text-anchor="middle">x′</text>
+<path d="M123 106L185 106" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M185 106L177.54 108.89 177.54 103.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="238" y="91" fill="#253f64" font-size="16" text-anchor="middle">V = const</text>
+</g></svg>

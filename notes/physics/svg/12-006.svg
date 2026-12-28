@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 522 279" width="522" height="279" role="img"><title>Полярные координаты</title>
+<rect width="522" height="279" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M23 230L491 230" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M491 230L483.54 232.89 483.54 227.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="94" cy="230" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="79" y="258" fill="#253f64" font-size="16" text-anchor="middle">O</text>
+<path d="M94 230L286 108" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M286 108L281.26 114.44 278.15 109.56Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="183" y="159" fill="#253f64" font-size="16" text-anchor="middle">r</text>
+<ellipse cx="286" cy="108" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="320" y="96" fill="#253f64" font-size="16" text-anchor="middle">m</text>
+<path d="M49.00 230.00A45 45 0 0 1 132.16 206.15" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M132.16216432703916 206.1536331095058L127.36 202.56 131.04 200.26Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="91" y="165" fill="#253f64" font-size="16" text-anchor="middle">φ</text>
+<path d="M286 108L361 49" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M361 49L356.93 55.89 353.35 51.34Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="380" y="46" fill="#253f64" font-size="17" text-anchor="middle">eᵣ</text>
+<path d="M371 30L382 30" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M382 30L378.27 31.45 378.27 28.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M286 108L410 108" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M410 108L402.54 110.89 402.54 105.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="435" y="103" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M430 87L441 87" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M441 87L437.27 88.45 437.27 85.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M286 108L357 155" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M357 155L349.18 153.30 352.38 148.47Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="318" y="169" fill="#253f64" font-size="17" text-anchor="middle">Vφ</text>
+<path d="M309 153L320 153" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M320 153L316.27 154.45 316.27 151.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M357 155L410 108" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M410 108L406.34 115.11 402.50 110.78Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="405" y="158" fill="#253f64" font-size="17" text-anchor="middle">eφ</text>
+<path d="M396 142L407 142" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M407 142L403.27 143.45 403.27 140.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="367" y="99" fill="#253f64" font-size="17" text-anchor="middle">Vᵣ</text>
+<path d="M358 83L369 83" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M369 83L365.27 84.45 365.27 81.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+</g></svg>

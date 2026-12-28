@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 327 273" width="327" height="273" role="img" aria-labelledby="title"><title id="title">Два положения</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="127" cy="99" rx="78" ry="78" transform="rotate(0 127 99)" class="shade"/>
+<ellipse cx="205" cy="177" rx="78" ry="78" transform="rotate(0 205 177)" class="shade"/>
+<path d="M127 21 V177 H283" class="a"/>
+<text x="143" y="24" class="">1</text>
+<text x="286" y="145" class="">2</text>
+<path d="M127 156 A21 21 0 0 1 148 177" class=""/>
+<text x="156" y="157" class="">φ</text>
+<ellipse cx="127" cy="99" rx="1.5" ry="1.5" transform="rotate(0 127 99)" class="a f1"/>
+<ellipse cx="205" cy="177" rx="1.5" ry="1.5" transform="rotate(0 205 177)" class="a f1"/>
+<ellipse cx="127" cy="177" rx="2.7" ry="2.7" transform="rotate(0 127 177)" class="a f1"/>
+</svg>

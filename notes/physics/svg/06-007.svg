@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="408" height="162" viewBox="0 0 408 162"><title>Работа внутренних сил</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M109 66L293 66" stroke="#758398" stroke-width="1.7" fill="none"/>
+<path d="M109 66L36 66" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M293 66L371 66" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M109 66L156 110" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<path d="M293 66L254 129" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<ellipse cx="109" cy="66" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="293" cy="66" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<text x="62" y="49" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">F₂₁</text>
+<text x="341" y="49" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">F₁₂</text>
+<text x="95" y="96" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="311" y="96" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="164" y="88" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dS₁</text>
+<text x="243" y="97" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dS₂</text>
+</g></svg>

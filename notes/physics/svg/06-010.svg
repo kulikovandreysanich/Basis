@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="410" height="161" viewBox="0 0 410 161"><title>Течение жидкости</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52 45 H246C277 45 278 64 310 64H336V96H310C278 96 277 115 246 115H52Z" stroke="#22334b" stroke-width="1.6" fill="#f4f9fc"/>
+<ellipse cx="52" cy="80" rx="9" ry="35" stroke="#22334b" stroke-width="1.4" fill="none"/>
+<path d="M101 45Q111 81 106 115 M336 64 Q326 80 336 96" stroke="#22334b" stroke-width="1.3" fill="none"/>
+<path d="M106 62L156 62" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M106 80L156 80" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M106 98L156 98" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M336 67L384 67" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M336 80L384 80" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M336 93L384 93" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="76" y="31" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">V₁ dt</text>
+<text x="180" y="76" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁</text>
+<text x="370" y="48" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂</text>
+<text x="106" y="138" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₁</text>
+<text x="333" y="120" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₂</text>
+</g></svg>

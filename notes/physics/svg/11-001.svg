@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 223" width="330" height="223" role="img"><title>Масса и элемент поверхности</title>
+<rect width="330" height="223" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M207 24 C148 -1 29 52 52 111 C83 191 129 218 207 181 C286 143 220 84 220 60 Q223 35 207 24Z" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<text x="146" y="156" fill="#253f64" font-size="21" text-anchor="middle">M</text>
+<ellipse cx="220" cy="73" rx="8" ry="5" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M220 73L256 40" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M256 40L252.46 47.17 248.55 42.91Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="275" y="61" fill="#253f64" font-size="17" text-anchor="middle">dSₙ</text>
+<path d="M262 45L273 45" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M273 45L269.27 46.45 269.27 43.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M220 73L172 110" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M172 110L176.14 103.16 179.67 107.74Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="167" y="88" fill="#253f64" font-size="16" text-anchor="middle">g(r)</text>
+</g></svg>

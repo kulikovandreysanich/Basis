@@ -1,0 +1,752 @@
+{
+  "n": 8,
+  "title": "Производная и дифференциал",
+  "html": "<p>Фото 57–66</p>\n<h2 id=\"sec0\">8.1. Определение производной</h2>\n<p>Пусть EQBASIS00000END определена на некоторой симметричной окрестности EQBASIS00001END, где EQBASIS00002END. Для EQBASIS00003END приращение аргумента EQBASIS00004END, приращение функции EQBASIS00005END.</p>\n<p><img alt=\"Приращения аргумента и функции\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCf0YDQuNGA0LDRidC10L3QuNGPINCw0YDQs9GD0LzQtdC90YLQsCDQuCDRhNGD0L3QutGG0LjQuCI+PHRpdGxlPtCf0YDQuNGA0LDRidC10L3QuNGPINCw0YDQs9GD0LzQtdC90YLQsCDQuCDRhNGD0L3QutGG0LjQuDwvdGl0bGU+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI5OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZTJlN2VkIi8+PGcgc3Ryb2tlPSIjMjMzMDQ0IiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIj48cGF0aCBzdHJva2Utd2lkdGg9IjEiIGQ9Ik0xNiAxMjhIMjg2bS03LTQgNyA0LTcgNE02NSAxNThWMTJtLTQgNyA0LTcgNCA3Ii8+PHBhdGggZD0iTTk4IDExMlExNDggNDggMjU1IDI0IiAvPjxwYXRoIGQ9Ik02NSA2M0gxNDNWMTI4TTY1IDQzSDE3OVYxMjgiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0Ii8+PHBhdGggZD0iTTE0MyAxMTVIMTc5TTE0MyAxMTF2OG0zNi04djhNODAgNDN2MjBtLTQtMjBoOG0tOCAyMGg4IiAvPjx0ZXh0IHg9IjE4NiIgeT0iMTE5IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPs6UeDwvdGV4dD48dGV4dCB4PSI4NSIgeT0iNTUiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+zpRmKHjigoApPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMTQ4IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnjigoA8L3RleHQ+PHRleHQgeD0iMTc2IiB5PSIxNDgiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+eDwvdGV4dD48dGV4dCB4PSIzOCIgeT0iNjciIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+Zih44oKAKTwvdGV4dD48dGV4dCB4PSIzOSIgeT0iNDAiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+Zih4KTwvdGV4dD48L2c+PC9zdmc+\"/></p>\n<p><em>Приращения аргумента и функции</em></p>\n<p><strong>Определение 1.</strong> Конечной производной функции EQBASIS00006END в точке EQBASIS00007END называется предел\nEQBASIS00008END</p>\n<p><strong>Замечание.</strong> Если существует конечная производная, то EQBASIS00009END при EQBASIS00010END; это неопределённость вида EQBASIS00011END.</p>\n<p><strong>Лемма (единственность).</strong> Если производная существует, то она единственна.</p>\n<p><strong>Физический смысл.</strong> EQBASIS00012END — время, EQBASIS00013END — расстояние; EQBASIS00014END — средняя скорость, EQBASIS00015END — мгновенная.</p>\n<p><strong>Определение 2.</strong> EQBASIS00016END дифференцируема в точке EQBASIS00017END, если существует EQBASIS00018END, для которого в некоторой окрестности\nEQBASIS00019END\nРавносильно:\nEQBASIS00020END</p>\n<p><strong>Теорема.</strong> Определения 1 и 2 равносильны, причём EQBASIS00021END.</p>\n<p><strong>Доказательство.</strong> Из определения 1:\nEQBASIS00022END\nСледовательно,\nEQBASIS00023END\nТак как EQBASIS00024END, то EQBASIS00025END.</p>\n<p>Обратно, из определения 2:\nEQBASIS00026END</p>\n<p>Получаем\nEQBASIS00027END\nВыражение EQBASIS00028END — главная часть приращения, линейная по EQBASIS00029END.</p>\n<p><strong>Определение EQBASIS00030END.</strong> Если EQBASIS00031END, то EQBASIS00032END имеет в точке EQBASIS00033END бесконечную производную со знаком EQBASIS00034END.</p>\n<p><strong>Примеры.</strong> Для EQBASIS00035END имеем EQBASIS00036END и EQBASIS00037END при EQBASIS00038END. Для EQBASIS00039END имеем EQBASIS00040END.</p>\n<p><img alt=\"Графики знака и кубического корня\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTY1IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCX0L3QsNC6INC4INC60YPQsdC40YfQtdGB0LrQuNC5INC60L7RgNC10L3RjCI+PHRpdGxlPtCX0L3QsNC6INC4INC60YPQsdC40YfQtdGB0LrQuNC5INC60L7RgNC10L3RjDwvdGl0bGU+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjMyOCIgaGVpZ2h0PSIxNjMiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZTJlN2VkIi8+PGcgc3Ryb2tlPSIjMjMzMDQ0IiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIj48cGF0aCBzdHJva2Utd2lkdGg9IjEiIGQ9Ik0xNiA4N0gxNTFtLTctNCA3IDQtNyA0TTc3IDE1M1YxMm0tNCA3IDQtNyA0IDciLz48cGF0aCBkPSJNMTggMTIwSDc3TTc3IDUzSDE0NyIgLz48Y2lyY2xlIGN4PSI3NyIgY3k9IjEyMCIgcj0iMy41IiBmaWxsPSJ3aGl0ZSIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNTMiIHI9IjMuNSIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI3NyIgY3k9Ijg3IiByPSIzLjUiIGZpbGw9IiMyMzMwNDQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUsMCkiPjxwYXRoIHN0cm9rZS13aWR0aD0iMSIgZD0iTTE2IDg3SDE1MW0tNy00IDcgNC03IDRNNzkgMTUzVjEybS00IDcgNC03IDQgNyIvPjxwYXRoIGQ9Ik01IDE0MkM0MCAxNDAgNzkgMTI2IDc5IDg3Qzc5IDQ4IDExOCAzNCAxNTMgMzIiIC8+PC9nPjx0ZXh0IHg9IjIwIiB5PSIxNTMiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+c2lnbiB4PC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMTUzIiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPuKIm3g8L3RleHQ+PC9nPjwvc3ZnPg==\"/></p>\n<p><em>Графики знака и кубического корня</em></p>\n<p><strong>Определение односторонних производных.</strong> Если EQBASIS00041END (или EQBASIS00042END), то левой (правой) производной называется\nEQBASIS00043END</p>\n<p><strong>Лемма.</strong> Производная EQBASIS00044END существует тогда и только тогда, когда существуют EQBASIS00045END и EQBASIS00046END и они равны.</p>\n<p><strong>Лемма (необходимое условие дифференцируемости).</strong> Если существует EQBASIS00047END, то EQBASIS00048END непрерывна в EQBASIS00049END.</p>\n<p><strong>Доказательство.</strong> Из EQBASIS00050END:\nEQBASIS00051END</p>\n<h2 id=\"sec1\">8.2. Дифференциал</h2>\n<p><em>28.10.</em></p>\n<p><strong>Определение.</strong> Дифференциалом независимой переменной EQBASIS00052END в точке EQBASIS00053END называется приращение EQBASIS00054END. В определении EQBASIS00055END необязательно, чтобы EQBASIS00056END.</p>\n<p><strong>Определение.</strong> Дифференциал функции EQBASIS00057END в точке EQBASIS00058END:\nEQBASIS00059END</p>\n<p><strong>Замечания.</strong> Дифференциал существует тогда и только тогда, когда существует конечная производная. EQBASIS00060END — функция двух переменных EQBASIS00061END и EQBASIS00062END, линейная по EQBASIS00063END.</p>\n<p>EQBASIS00064END</p>\n<p><strong>Вывод.</strong> Приращение функции в точке EQBASIS00065END есть сумма дифференциала и бесконечно малой более высокого порядка (при EQBASIS00066END). Если EQBASIS00067END, то EQBASIS00068END.</p>\n<p><strong>Геометрический смысл производной и дифференциала.</strong></p>\n<p><img alt=\"Кривая, секущая и касательная; разность ординат\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCh0LXQutGD0YnQsNGPLCDQutCw0YHQsNGC0LXQu9GM0L3QsNGPINC4INC/0YDQuNGA0LDRidC10L3QuNGPIj48dGl0bGU+0KHQtdC60YPRidCw0Y8sINC60LDRgdCw0YLQtdC70YzQvdCw0Y8g0Lgg0L/RgNC40YDQsNGJ0LXQvdC40Y88L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMjgiIGhlaWdodD0iMTY4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2UyZTdlZCIvPjxnIHN0cm9rZT0iIzIzMzA0NCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxIiBkPSJNMTYgMTMwSDI4Nm0tNy00IDcgNC03IDRNNDUgMTU4VjEybS00IDcgNC03IDQgNyIvPjxwYXRoIGQ9Ik02NCAxMDlRMTMzIDE1MSAyMDIgMzgiIC8+PHBhdGggZD0iTTk2IDE0MyAyMDkgMjlNODQgMTIwIDIzMCA2MyIgLz48cGF0aCBkPSJNNDUgMTAySDEzMlYxMzBNNDUgNjNIMTg0VjEzMCIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI1IDQiLz48cGF0aCBkPSJNMTgzIDY0VjgybS00LTE4aDhtLTggMThoOCIgLz48dGV4dCB4PSIxODgiIHk9Ijc3IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPs61KHjiiJJ44oKAKTwvdGV4dD48dGV4dCB4PSIxMjgiIHk9IjE1MSIgZmlsbD0iIzIzMzA0NCIgc3Ryb2tlPSJub25lIj544oKAPC90ZXh0Pjx0ZXh0IHg9IjE4MSIgeT0iMTUxIiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPng8L3RleHQ+PHRleHQgeD0iMTUzIiB5PSIxMTEiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+z4bigoA8L3RleHQ+PHRleHQgeD0iMTQ5IiB5PSI5NCIgZmlsbD0iIzIzMzA0NCIgc3Ryb2tlPSJub25lIj7PhjwvdGV4dD48dGV4dCB4PSIyMDYiIHk9IjMxIiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPtGB0LXQutGD0YnQsNGPPC90ZXh0Pjx0ZXh0IHg9IjIzMiIgeT0iNjIiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+0LrQsNGB0LDRgtC10LvRjNC90LDRjzwvdGV4dD48L2c+PC9zdmc+\"/></p>\n<p><em>Кривая, секущая и касательная; разность ординат</em></p>\n<p>EQBASIS00069END</p>\n<p>Прямая через EQBASIS00070END с угловым коэффициентом EQBASIS00071END называется касательной. График функции и касательная к графику в точке EQBASIS00072END отличаются на бесконечно малую функцию EQBASIS00073END.</p>\n<blockquote>\n<p>На строке «её уравнение» в рукописи записано EQBASIS00074END. Член EQBASIS00075END относится к графику функции; на чертеже касательная и разность ординат выделены отдельно.</p>\n</blockquote>\n<p>Если EQBASIS00076END непрерывна в EQBASIS00077END и EQBASIS00078END, то касательная вертикальна; её уравнение EQBASIS00079END.</p>\n<p><img alt=\"Вертикальная касательная к кубическому корню\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCS0LXRgNGC0LjQutCw0LvRjNC90LDRjyDQutCw0YHQsNGC0LXQu9GM0L3QsNGPIj48dGl0bGU+0JLQtdGA0YLQuNC60LDQu9GM0L3QsNGPINC60LDRgdCw0YLQtdC70YzQvdCw0Y88L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIyOTgiIGhlaWdodD0iMTY4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2UyZTdlZCIvPjxnIHN0cm9rZT0iIzIzMzA0NCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxIiBkPSJNMTYgODdIMjg2bS03LTQgNyA0LTcgNE0xNDUgMTU4VjEybS00IDcgNC03IDQgNyIvPjxwYXRoIGQ9Ik03MSAxNDJDMTA2IDE0MCAxNDUgMTI2IDE0NSA4N0MxNDUgNDggMTg0IDM0IDIxOSAzMiIgLz48cGF0aCBkPSJNMTQ1IDIwVjE0OCIgc3Ryb2tlPSIjNjI3ODkwIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48dGV4dCB4PSIxNTQiIHk9IjE5IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnggPSAwPC90ZXh0Pjx0ZXh0IHg9IjIyMCIgeT0iNDAiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+eSA9IOKIm3g8L3RleHQ+PC9nPjwvc3ZnPg==\"/></p>\n<p><em>Вертикальная касательная к кубическому корню</em></p>\n<h2 id=\"sec2\">8.3. Производная и алгебраические операции</h2>\n<p><strong>Теорема.</strong> Пусть существуют EQBASIS00080END. Тогда\nEQBASIS00081END</p>\n<p>Правило произведения — формула Лейбница. Формулы верны и для односторонних производных.</p>\n<h2 id=\"sec3\">8.4. Производная сложной и обратной функций</h2>\n<p><strong>Теорема.</strong> Пусть EQBASIS00082END, где EQBASIS00083END. Тогда EQBASIS00084END определена в некоторой окрестности EQBASIS00085END, дифференцируема в EQBASIS00086END и\nEQBASIS00087END</p>\n<p><img alt=\"Переходы при композиции\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCh0YXQtdC80LAg0LrQvtC80L/QvtC30LjRhtC40LgiPjx0aXRsZT7QodGF0LXQvNCwINC60L7QvNC/0L7Qt9C40YbQuNC4PC90aXRsZT48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzI4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNlMmU3ZWQiLz48ZyBzdHJva2U9IiMyMzMwNDQiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPjxwYXRoIGQ9Ik00NyAxNDBWMjhsLTQgN200LTcgNCA3TTE0MyAxNDBWMjhsLTQgN200LTcgNCA3TTI0NiAxNDBWMjhsLTQgN200LTcgNCA3TTQ3IDk4UTk2IDc0IDE0MyA4NWwtOC02bTggNi0xMCAyTTE0MyA4NVExOTYgNjYgMjQ2IDc5bC05LTZtOSA2LTEwIDIiIC8+PHRleHQgeD0iOTMiIHk9IjcyIiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPmY8L3RleHQ+PHRleHQgeD0iMTkyIiB5PSI2MyIgZmlsbD0iIzIzMzA0NCIgc3Ryb2tlPSJub25lIj5nPC90ZXh0Pjx0ZXh0IHg9IjIzIiB5PSIxMDkiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+eOKCgDwvdGV4dD48dGV4dCB4PSIxMjYiIHk9IjEwOCIgZmlsbD0iIzIzMzA0NCIgc3Ryb2tlPSJub25lIj5mKHjigoApPC90ZXh0Pjx0ZXh0IHg9IjI1MSIgeT0iODEiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+ZyhmKHjigoApKTwvdGV4dD48L2c+PC9zdmc+\"/></p>\n<p><em>Переходы при композиции</em></p>\n<p><strong>Доказательство.</strong> Из дифференцируемости следует непрерывность EQBASIS00088END в EQBASIS00089END и EQBASIS00090END в EQBASIS00091END. По теореме о сложной функции композиция определена в некоторой окрестности EQBASIS00092END. Положим EQBASIS00093END и EQBASIS00094END:\nEQBASIS00095END\nгде EQBASIS00096END.</p>\n<p>По определению дифференцируемости EQBASIS00097END. Подставляя EQBASIS00098END, получаем\nEQBASIS00099END</p>\n<p><strong>Следствие (инвариантность формы первого дифференциала).</strong> При условиях теоремы дифференциалы сложной функции EQBASIS00100END и внешней функции EQBASIS00101END имеют одинаковую форму, но EQBASIS00102END трактуется по-разному: в EQBASIS00103END это дифференциал независимой переменной, а в EQBASIS00104END имеем EQBASIS00105END.</p>\n<p><strong>Доказательство.</strong> EQBASIS00106END.</p>\n<p><strong>Примеры.</strong>\nEQBASIS00107END</p>\n<p><strong>Теорема о производной обратной функции.</strong> Пусть EQBASIS00108END непрерывна, строго монотонна, EQBASIS00109END и существует EQBASIS00110END, EQBASIS00111END. Для возрастающей EQBASIS00112END существует непрерывная строго возрастающая обратная функция EQBASIS00113END.</p>\n<p>При EQBASIS00114END существует\nEQBASIS00115END</p>\n<p>Геометрическая иллюстрация: EQBASIS00116END, EQBASIS00117END, EQBASIS00118END. Касательная — общая прямая при прочтении координат в обратном порядке.</p>\n<p><img alt=\"Касательная и взаимно дополнительные углы\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCj0LPQu9GLINC80LXQttC00YMg0LrQsNGB0LDRgtC10LvRjNC90L7QuSDQuCDQvtGB0Y/QvNC4Ij48dGl0bGU+0KPQs9C70Ysg0LzQtdC20LTRgyDQutCw0YHQsNGC0LXQu9GM0L3QvtC5INC4INC+0YHRj9C80Lg8L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIyOTgiIGhlaWdodD0iMTY4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2UyZTdlZCIvPjxnIHN0cm9rZT0iIzIzMzA0NCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxIiBkPSJNMTYgMTI5SDI4Nm0tNy00IDcgNC03IDRNNjYgMTU4VjEybS00IDcgNC03IDQgNyIvPjxwYXRoIGQ9Ik03OCAxMDdRMTQyIDExNiAyMjkgMjJNMTA4IDEzMyAyMjUgMzIiIC8+PHBhdGggZD0iTTY2IDkxSDE1N1YxMjlNMTU3IDkxVjQzIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIvPjx0ZXh0IHg9IjE1MyIgeT0iMTQ4IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnjigoA8L3RleHQ+PHRleHQgeD0iMzkiIHk9IjkzIiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnnigoA8L3RleHQ+PHRleHQgeD0iMTcwIiB5PSI5MCIgZmlsbD0iIzIzMzA0NCIgc3Ryb2tlPSJub25lIj7PhuKCgDwvdGV4dD48dGV4dCB4PSIxNjIiIHk9IjU4IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPs+I4oKAPC90ZXh0PjxjaXJjbGUgY3g9IjE1NyIgY3k9IjkxIiByPSIzLjUiIGZpbGw9IiMyMzMwNDQiLz48L2c+PC9zdmc+\"/></p>\n<p><em>Касательная и взаимно дополнительные углы</em></p>\n<p><strong>Доказательство.</strong> EQBASIS00119END. Положим EQBASIS00120END, EQBASIS00121END. Без ограничения общности возьмём EQBASIS00122END. Из дифференцируемости EQBASIS00123END:\nEQBASIS00124END\nЕсли EQBASIS00125END в проколотой окрестности нуля, то EQBASIS00126END. Выносим EQBASIS00127END и делим на EQBASIS00128END:\nEQBASIS00129END</p>\n<p><img alt=\"Перенос точки касания в начало координат\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCi0L7Rh9C60LAg0LrQsNGB0LDQvdC40Y8g0L/QtdGA0LXQvdC10YHQtdC90LAg0LIg0L3QsNGH0LDQu9C+INC60L7QvtGA0LTQuNC90LDRgiI+PHRpdGxlPtCi0L7Rh9C60LAg0LrQsNGB0LDQvdC40Y8g0L/QtdGA0LXQvdC10YHQtdC90LAg0LIg0L3QsNGH0LDQu9C+INC60L7QvtGA0LTQuNC90LDRgjwvdGl0bGU+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI5OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZTJlN2VkIi8+PGcgc3Ryb2tlPSIjMjMzMDQ0IiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIj48cGF0aCBzdHJva2Utd2lkdGg9IjEiIGQ9Ik0xNiA5N0gyODZtLTctNCA3IDQtNyA0TTE0NiAxNThWMTJtLTQgNyA0LTcgNCA3Ii8+PHBhdGggZD0iTTUzIDE0NFExMDggMTQyIDE0NiA5N1QyMTggMjRNOTggMTQ1IDIyMSAyMiIgLz48Y2lyY2xlIGN4PSIxNDYiIGN5PSI5NyIgcj0iMy41IiBmaWxsPSIjMjMzMDQ0Ii8+PC9nPjwvc3ZnPg==\"/></p>\n<p><em>Перенос точки касания в начало координат</em></p>\n<p>При EQBASIS00130END имеем EQBASIS00131END по непрерывности обратной функции, поэтому\nEQBASIS00132END\nЭто и есть EQBASIS00133END.</p>\n<p><strong>Дифференциал и алгебраические операции.</strong> Если существуют EQBASIS00134END и EQBASIS00135END, то\nEQBASIS00136END</p>\n<h2 id=\"sec4\">8.5. Производные основных элементарных функций</h2>\n<p><strong>Теорема.</strong></p>\n<ol>\n<li>\n<p>EQBASIS00137END.</p>\n<p><strong>Доказательство.</strong> EQBASIS00138END. Далее EQBASIS00139END.</p>\n</li>\n<li>\n<p>EQBASIS00140END.</p>\n<p><strong>Доказательство.</strong> EQBASIS00141END. Дифференцируем: EQBASIS00142END.</p>\n</li>\n<li>\n<p>EQBASIS00143END, EQBASIS00144END.</p>\n<p><strong>Доказательство.</strong> EQBASIS00145END.</p>\n</li>\n</ol>\n<p>Продолжение: EQBASIS00146END.</p>\n<ol start=\"4\">\n<li>\n<p>EQBASIS00147END.</p>\n<p><strong>Доказательство.</strong>\nEQBASIS00148END\nВ конспекте дополнительно записаны EQBASIS00149END, EQBASIS00150END при EQBASIS00151END и EQBASIS00152END.</p>\n</li>\n</ol>\n<h2 id=\"sec5\">8.6. Производные неявной и параметрической функций</h2>\n<p><strong>Определение.</strong> Пусть дано уравнение EQBASIS00153END с двумя неизвестными и известно решение EQBASIS00154END, то есть EQBASIS00155END. Уравнение неявно задаёт функцию EQBASIS00156END в точке EQBASIS00157END, если EQBASIS00158END и существует EQBASIS00159END, при котором\nEQBASIS00160END</p>\n<p><strong>Пример.</strong> EQBASIS00161END; точки EQBASIS00162END, EQBASIS00163END принадлежат окружности. EQBASIS00164END; для верхней дуги EQBASIS00165END.</p>\n<p><img alt=\"Окружность с выделенной верхней дугой и точками A, B\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCU0LLQtSDQstC10YLQstC4INC+0LrRgNGD0LbQvdC+0YHRgtC4Ij48dGl0bGU+0JTQstC1INCy0LXRgtCy0Lgg0L7QutGA0YPQttC90L7RgdGC0Lg8L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIyOTgiIGhlaWdodD0iMTY4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2UyZTdlZCIvPjxnIHN0cm9rZT0iIzIzMzA0NCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxIiBkPSJNMTYgODVIMjg2bS03LTQgNyA0LTcgNE0xNDUgMTU4VjEybS00IDcgNC03IDQgNyIvPjxjaXJjbGUgY3g9IjE0NSIgY3k9Ijg1IiByPSI1NSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHBhdGggZD0iTTkwIDg1YTU1IDU1IDAgMCAxIDExMCAwIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSI4NSIgcj0iMy41IiBmaWxsPSIjMjMzMDQ0Ii8+PGNpcmNsZSBjeD0iMTQ1IiBjeT0iMzAiIHI9IjMuNSIgZmlsbD0iIzIzMzA0NCIvPjx0ZXh0IHg9IjIwOCIgeT0iOTUiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+QTwvdGV4dD48dGV4dCB4PSIxNTIiIHk9IjI2IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPkI8L3RleHQ+PC9nPjwvc3ZnPg==\"/></p>\n<p><em>Окружность с выделенной верхней дугой и точками A, B</em></p>\n<p>Если известно, что неявная дифференцируемая функция EQBASIS00166END существует вблизи EQBASIS00167END, дифференцируем тождество EQBASIS00168END.</p>\n<p><strong>Пример (продолжение).</strong>\nEQBASIS00169END</p>\n<p><strong>Параметрический случай.</strong> Дана система двух непрерывных функций EQBASIS00170END, EQBASIS00171END, EQBASIS00172END. Пусть EQBASIS00173END строго монотонна, EQBASIS00174END и существует EQBASIS00175END для EQBASIS00176END. Тогда</p>\n<ol>\n<li>Существует заданная параметрически функция EQBASIS00177END; если EQBASIS00178END возрастает, то EQBASIS00179END.</li>\n<li>В точке EQBASIS00180END существует конечная производная\nEQBASIS00181END</li>\n</ol>\n<p><img alt=\"Интервал параметра и график параметрической функции\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCf0LDRgNCw0LzQtdGC0YDQuNGH0LXRgdC60LjQuSDQs9GA0LDRhNC40LoiPjx0aXRsZT7Qn9Cw0YDQsNC80LXRgtGA0LjRh9C10YHQutC40Lkg0LPRgNCw0YTQuNC6PC90aXRsZT48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzA4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNlMmU3ZWQiLz48ZyBzdHJva2U9IiMyMzMwNDQiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLDApIj48cGF0aCBzdHJva2Utd2lkdGg9IjEiIGQ9Ik0xNiAxMTZIMjIxbS03LTQgNyA0LTcgNE03MiAxNThWMTJtLTQgNyA0LTcgNCA3Ii8+PHBhdGggZD0iTTc2IDczQzExMSAzOCAxMDIgMTI2IDEzNSA5MVMxODAgNjUgMjEwIDY2IiAvPjxwYXRoIGQ9Ik03MiA4NEgxMTJWMTE2IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIvPjx0ZXh0IHg9IjEwOCIgeT0iMTM3IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnjigoA8L3RleHQ+PHRleHQgeD0iNTMiIHk9Ijg0IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnnigoA8L3RleHQ+PC9nPjxwYXRoIGQ9Ik00MCAxNDhWMjJsLTQgN200LTcgNCA3bS05IDE1aDEwbS0xMCA4MGgxMCIgLz48dGV4dCB4PSI0OSIgeT0iMjYiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+dDwvdGV4dD48dGV4dCB4PSIxOSIgeT0iNDkiIGZpbGw9IiMyMzMwNDQiIHN0cm9rZT0ibm9uZSI+dOKCgjwvdGV4dD48dGV4dCB4PSIxOSIgeT0iMTI5IiBmaWxsPSIjMjMzMDQ0IiBzdHJva2U9Im5vbmUiPnTigoE8L3RleHQ+PC9nPjwvc3ZnPg==\"/></p>\n<p><em>Интервал параметра и график параметрической функции</em></p>\n<p><strong>Доказательство.</strong> Существование EQBASIS00182END следует из теоремы об обратной функции, а формула производной — из правила цепочки:\nEQBASIS00183END</p>\n",
+  "text": "Фото 57–66 8.1. Определение производной Пусть   определена на некоторой симметричной окрестности  , где  . Для   приращение аргумента  , приращение функции  . Приращения аргумента и функции Определение 1. Конечной производной функции   в точке   называется предел\n  Замечание. Если существует конечная производная, то   при  ; это неопределённость вида  . Лемма (единственность). Если производная существует, то она единственна. Физический смысл.   — время,   — расстояние;   — средняя скорость,   — мгновенная. Определение 2.   дифференцируема в точке  , если существует  , для которого в некоторой окрестности\n \nРавносильно:\n  Теорема. Определения 1 и 2 равносильны, причём  . Доказательство. Из определения 1:\n \nСледовательно,\n \nТак как  , то  . Обратно, из определения 2:\n  Получаем\n \nВыражение   — главная часть приращения, линейная по  . Определение  . Если  , то   имеет в точке   бесконечную производную со знаком  . Примеры. Для   имеем   и   при  . Для   имеем  . Графики знака и кубического корня Определение односторонних производных. Если   (или  ), то левой (правой) производной называется\n  Лемма. Производная   существует тогда и только тогда, когда существуют   и   и они равны. Лемма (необходимое условие дифференцируемости). Если существует  , то   непрерывна в  . Доказательство. Из  :\n  8.2. Дифференциал 28.10. Определение. Дифференциалом независимой переменной   в точке   называется приращение  . В определении   необязательно, чтобы  . Определение. Дифференциал функции   в точке  :\n  Замечания. Дифференциал существует тогда и только тогда, когда существует конечная производная.   — функция двух переменных   и  , линейная по  .   Вывод. Приращение функции в точке   есть сумма дифференциала и бесконечно малой более высокого порядка (при  ). Если  , то  . Геометрический смысл производной и дифференциала. Кривая, секущая и касательная; разность ординат   Прямая через   с угловым коэффициентом   называется касательной. График функции и касательная к графику в точке   отличаются на бесконечно малую функцию  . На строке «её уравнение» в рукописи записано  . Член   относится к графику функции; на чертеже касательная и разность ординат выделены отдельно. Если   непрерывна в   и  , то касательная вертикальна; её уравнение  . Вертикальная касательная к кубическому корню 8.3. Производная и алгебраические операции Теорема. Пусть существуют  . Тогда\n  Правило произведения — формула Лейбница. Формулы верны и для односторонних производных. 8.4. Производная сложной и обратной функций Теорема. Пусть  , где  . Тогда   определена в некоторой окрестности  , дифференцируема в   и\n  Переходы при композиции Доказательство. Из дифференцируемости следует непрерывность   в   и   в  . По теореме о сложной функции композиция определена в некоторой окрестности  . Положим   и  :\n \nгде  . По определению дифференцируемости  . Подставляя  , получаем\n  Следствие (инвариантность формы первого дифференциала). При условиях теоремы дифференциалы сложной функции   и внешней функции   имеют одинаковую форму, но   трактуется по-разному: в   это дифференциал независимой переменной, а в   имеем  . Доказательство.  . Примеры.   Теорема о производной обратной функции. Пусть   непрерывна, строго монотонна,   и существует  ,  . Для возрастающей   существует непрерывная строго возрастающая обратная функция  . При   существует\n  Геометрическая иллюстрация:  ,  ,  . Касательная — общая прямая при прочтении координат в обратном порядке. Касательная и взаимно дополнительные углы Доказательство.  . Положим  ,  . Без ограничения общности возьмём  . Из дифференцируемости  :\n \nЕсли   в проколотой окрестности нуля, то  . Выносим   и делим на  :\n  Перенос точки касания в начало координат При   имеем   по непрерывности обратной функции, поэтому\n \nЭто и есть  . Дифференциал и алгебраические операции. Если существуют   и  , то\n  8.5. Производные основных элементарных функций Теорема.  . Доказательство.  . Далее  .  . Доказательство.  . Дифференцируем:  .  ,  . Доказательство.  . Продолжение:  .  . Доказательство.  \nВ конспекте дополнительно записаны  ,   при   и  . 8.6. Производные неявной и параметрической функций Определение. Пусть дано уравнение   с двумя неизвестными и известно решение  , то есть  . Уравнение неявно задаёт функцию   в точке  , если   и существует  , при котором\n  Пример.  ; точки  ,   принадлежат окружности.  ; для верхней дуги  . Окружность с выделенной верхней дугой и точками A, B Если известно, что неявная дифференцируемая функция   существует вблизи  , дифференцируем тождество  . Пример (продолжение).   Параметрический случай. Дана система двух непрерывных функций  ,  ,  . Пусть   строго монотонна,   и существует   для  . Тогда Существует заданная параметрически функция  ; если   возрастает, то  . В точке   существует конечная производная\n  Интервал параметра и график параметрической функции Доказательство. Существование   следует из теоремы об обратной функции, а формула производной — из правила цепочки:\n ",
+  "toc": [
+    "8.1. Определение производной",
+    "8.2. Дифференциал",
+    "8.3. Производная и алгебраические операции",
+    "8.4. Производная сложной и обратной функций",
+    "8.5. Производные основных элементарных функций",
+    "8.6. Производные неявной и параметрической функций"
+  ],
+  "eq": [
+    [
+      "f",
+      false
+    ],
+    [
+      "U_\\delta(x_0)",
+      false
+    ],
+    [
+      "x_0\\in\\mathbb R",
+      false
+    ],
+    [
+      "x\\in U_\\delta(x_0)",
+      false
+    ],
+    [
+      "\\Delta x=x-x_0",
+      false
+    ],
+    [
+      "\\Delta f(x_0)=f(x)-f(x_0)",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "f'(x_0)=\\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0}=\\lim_{\\Delta x\\to0}\\frac{\\Delta f(x_0)}{\\Delta x}\n=\\lim_{\\Delta x\\to0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}\\in\\mathbb R.",
+      true
+    ],
+    [
+      "\\Delta f(x_0)\\to0",
+      false
+    ],
+    [
+      "\\Delta x\\to0",
+      false
+    ],
+    [
+      "0/0",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "f(x)",
+      false
+    ],
+    [
+      "\\Delta f/\\Delta x",
+      false
+    ],
+    [
+      "f'(x_0)",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "k\\in\\mathbb R",
+      false
+    ],
+    [
+      "f(x)=f(x_0)+k(x-x_0)+\\varepsilon(x-x_0),\\qquad \\varepsilon(x-x_0)=o(x-x_0)\\quad(x\\to x_0).",
+      true
+    ],
+    [
+      "f(x_0+\\Delta x)=f(x_0)+k\\Delta x+\\varepsilon(\\Delta x),\\quad\n\\varepsilon(\\Delta x)=o(\\Delta x)\\quad(\\Delta x\\to0).",
+      true
+    ],
+    [
+      "k=f'(x_0)",
+      false
+    ],
+    [
+      "\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}-f'(x_0)=\\mu(\\Delta x)\\to0.",
+      true
+    ],
+    [
+      "f(x_0+\\Delta x)=f(x_0)+f'(x_0)\\Delta x+\\mu(\\Delta x)\\Delta x.",
+      true
+    ],
+    [
+      "\\mu(\\Delta x)\\Delta x/\\Delta x=\\mu(\\Delta x)\\to0",
+      false
+    ],
+    [
+      "\\mu(\\Delta x)\\Delta x=o(\\Delta x)",
+      false
+    ],
+    [
+      "\\lim_{\\Delta x\\to0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}=\n\\lim_{\\Delta x\\to0}\\left(k+\\frac{\\varepsilon(\\Delta x)}{\\Delta x}\\right)=k.",
+      true
+    ],
+    [
+      "f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0),\\qquad x\\to x_0.\\tag{*}",
+      true
+    ],
+    [
+      "f'(x_0)(x-x_0)",
+      false
+    ],
+    [
+      "\\Delta x",
+      false
+    ],
+    [
+      "1^\\circ",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0}(f(x)-f(x_0))/(x-x_0)=\\pm\\infty",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0\\in D(f)",
+      false
+    ],
+    [
+      "f'(x_0)=\\pm\\infty",
+      false
+    ],
+    [
+      "f(x)=\\operatorname{sign}x",
+      false
+    ],
+    [
+      "f'(0)=+\\infty",
+      false
+    ],
+    [
+      "f'(x_0)=0",
+      false
+    ],
+    [
+      "x_0\\ne0",
+      false
+    ],
+    [
+      "f(x)=\\sqrt[3]{x}",
+      false
+    ],
+    [
+      "f'(0)=+\\infty",
+      false
+    ],
+    [
+      "(x_0-\\delta,x_0]\\subset D(f)",
+      false
+    ],
+    [
+      "[x_0,x_0+\\delta)\\subset D(f)",
+      false
+    ],
+    [
+      "f'_{\\mp}(x_0)=\\lim_{x\\to x_0\\mp0}\\frac{f(x)-f(x_0)}{x-x_0}.",
+      true
+    ],
+    [
+      "f'(x_0)",
+      false
+    ],
+    [
+      "f'_-(x_0)",
+      false
+    ],
+    [
+      "f'_+(x_0)",
+      false
+    ],
+    [
+      "f'(x_0)\\in\\mathbb R",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "(*)",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0}f(x)=\\lim_{x\\to x_0}\\bigl(f(x_0)+f'(x_0)(x-x_0)+o(x-x_0)\\bigr)=f(x_0)+0+0=f(x_0).",
+      true
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "dx=x-x_0",
+      false
+    ],
+    [
+      "dx",
+      false
+    ],
+    [
+      "x\\in D(f)",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "df(x_0)=f'(x_0)\\,dx.",
+      true
+    ],
+    [
+      "df(x_0,dx)=f'(x_0)dx",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "dx",
+      false
+    ],
+    [
+      "dx",
+      false
+    ],
+    [
+      "f(x_0+\\Delta x)-f(x_0)=f'(x_0)\\Delta x+\\varepsilon(\\Delta x),\\quad \\varepsilon(\\Delta x)=o(\\Delta x)\\quad(\\Delta x\\to0).",
+      true
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "f'(x_0)\\ne0",
+      false
+    ],
+    [
+      "f'(x_0)=0",
+      false
+    ],
+    [
+      "\\Delta f(x_0)=\\varepsilon(\\Delta x)",
+      false
+    ],
+    [
+      "\\tan\\varphi=\\frac{\\Delta f(x_0)}{\\Delta x},\\qquad\n\\lim_{\\Delta x\\to0}\\tan\\varphi=f'(x_0)=\\tan\\varphi_0.",
+      true
+    ],
+    [
+      "A(x_0,f(x_0))",
+      false
+    ],
+    [
+      "k_0=f'(x_0)=\\tan\\varphi_0",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "\\varepsilon(\\Delta x)=\\varepsilon(x-x_0)",
+      false
+    ],
+    [
+      "y=f(x_0)+f'(x_0)(x-x_0)+\\varepsilon(x-x_0)",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "f'(x_0)=\\pm\\infty",
+      false
+    ],
+    [
+      "x=x_0",
+      false
+    ],
+    [
+      "f'(x_0),g'(x_0)\\in\\mathbb R",
+      false
+    ],
+    [
+      "\\begin{aligned}\n(f\\pm g)'(x_0)&=f'(x_0)\\pm g'(x_0),\\\\\n(fg)'(x_0)&=f'(x_0)g(x_0)+f(x_0)g'(x_0),\\\\\n(f/g)'(x_0)&=\\frac{f'(x_0)g(x_0)-f(x_0)g'(x_0)}{g^2(x_0)}\\qquad(g(x_0)\\ne0).\n\\end{aligned}",
+      true
+    ],
+    [
+      "f'(x_0),g'(y_0)\\in\\mathbb R",
+      false
+    ],
+    [
+      "y_0=f(x_0)",
+      false
+    ],
+    [
+      "h(x)=g(f(x))",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "h'(x_0)=g'(y_0)f'(x_0)=g'(f(x_0))f'(x_0).\\tag{*}",
+      true
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "g",
+      false
+    ],
+    [
+      "y_0",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "\\Delta x=x-x_0",
+      false
+    ],
+    [
+      "\\Delta y=f(x)-f(x_0)",
+      false
+    ],
+    [
+      "\\Delta h(x_0)=h(x)-h(x_0)=g(f(x))-g(f(x_0)),\\qquad\n\\Delta y=f'(x_0)\\Delta x+\\mu(\\Delta x)\\Delta x,",
+      true
+    ],
+    [
+      "\\mu(\\Delta x)\\to0",
+      false
+    ],
+    [
+      "g(y_0+\\Delta y)=g(y_0)+g'(y_0)\\Delta y+\\varepsilon_2(\\Delta y)",
+      false
+    ],
+    [
+      "\\Delta y",
+      false
+    ],
+    [
+      "\\begin{aligned}\n\\Delta h(x_0)\n&=g'(f(x_0))\\bigl(f'(x_0)+\\mu(\\Delta x)\\bigr)\\Delta x+\n\\varepsilon_2\\bigl((f'(x_0)+\\mu(\\Delta x))\\Delta x\\bigr)\\\\\n&=g'(f(x_0))f'(x_0)\\Delta x+\\varepsilon_3(\\Delta x),\n\\qquad \\varepsilon_3(\\Delta x)=o(\\Delta x).\n\\end{aligned}",
+      true
+    ],
+    [
+      "h",
+      false
+    ],
+    [
+      "g",
+      false
+    ],
+    [
+      "dy",
+      false
+    ],
+    [
+      "dg(y_0,dy)=g'(y_0)dy",
+      false
+    ],
+    [
+      "dh(x_0,dx)=g'(y_0)dy",
+      false
+    ],
+    [
+      "dy=f'(x_0)dx",
+      false
+    ],
+    [
+      "dh(x_0,dx)=h'(x_0)dx=g'(y_0)f'(x_0)dx=g'(y_0)dy",
+      false
+    ],
+    [
+      "d\\left(\\frac{\\ln x}{1+x}\\right)=\n\\frac{d(\\ln x)(1+x)-\\ln x\\,d(1+x)}{(1+x)^2},\\qquad\nd(\\sin e^x)=\\cos(e^x)\\,d(e^x)=\\cos(e^x)e^x\\,dx.",
+      true
+    ],
+    [
+      "f:[a,b]\\to\\mathbb R",
+      false
+    ],
+    [
+      "x_0\\in(a,b)",
+      false
+    ],
+    [
+      "f'(x_0)\\in\\mathbb R",
+      false
+    ],
+    [
+      "f'(x_0)\\ne0",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "f^{-1}:[f(a),f(b)]\\to[a,b]",
+      false
+    ],
+    [
+      "y_0=f(x_0)",
+      false
+    ],
+    [
+      "(f^{-1})'(y_0)=\\frac{1}{f'(x_0)}=(f'(x_0))^{-1}.",
+      true
+    ],
+    [
+      "f'(x_0)=\\tan\\varphi_0",
+      false
+    ],
+    [
+      "\\psi_0+\\varphi_0=\\pi/2",
+      false
+    ],
+    [
+      "\\tan\\psi_0\\tan\\varphi_0=1",
+      false
+    ],
+    [
+      "f(f^{-1}(y))=y",
+      false
+    ],
+    [
+      "y=y_0+\\Delta y",
+      false
+    ],
+    [
+      "x=x_0+\\Delta x",
+      false
+    ],
+    [
+      "x_0=y_0=0",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "y=f'(0)f^{-1}(y)+o(f^{-1}(y)).",
+      true
+    ],
+    [
+      "y\\ne0",
+      false
+    ],
+    [
+      "f^{-1}(y)\\ne0",
+      false
+    ],
+    [
+      "f^{-1}(y)",
+      false
+    ],
+    [
+      "y",
+      false
+    ],
+    [
+      "\\frac{f^{-1}(y)}{y}\\left(f'(0)+\\frac{o(f^{-1}(y))}{f^{-1}(y)}\\right)=1.",
+      true
+    ],
+    [
+      "y\\to0",
+      false
+    ],
+    [
+      "f^{-1}(y)\\to0",
+      false
+    ],
+    [
+      "\\lim_{y\\to0}\\frac{o(f^{-1}(y))}{f^{-1}(y)}=0,\\qquad\n\\lim_{y\\to0}\\frac{f^{-1}(y)}y=\\frac1{f'(0)}.",
+      true
+    ],
+    [
+      "(f^{-1})'(0)",
+      false
+    ],
+    [
+      "df(x_0)",
+      false
+    ],
+    [
+      "dg(x_0)",
+      false
+    ],
+    [
+      "\\begin{aligned}\nd(f\\pm g)(x_0)&=df(x_0)\\pm dg(x_0),\\\\\nd(fg)(x_0)&=df(x_0)g(x_0)+f(x_0)dg(x_0),\\\\\nd(f/g)(x_0)&=\\frac{df(x_0)g(x_0)-f(x_0)dg(x_0)}{g^2(x_0)}\\qquad(g(x_0)\\ne0).\n\\end{aligned}",
+      true
+    ],
+    [
+      "(a^x)'=a^x\\ln a",
+      false
+    ],
+    [
+      "(e^x)'=e^x\\lim_{\\Delta x\\to0}(e^{\\Delta x}-1)/\\Delta x=e^x",
+      false
+    ],
+    [
+      "(a^x)'=(e^{x\\ln a})'=e^{x\\ln a}(x\\ln a)'=a^x\\ln a",
+      false
+    ],
+    [
+      "(\\log_a x)'=1/(x\\ln a)",
+      false
+    ],
+    [
+      "y=\\log_a x\\Rightarrow x=a^y=a^{\\log_a x}",
+      false
+    ],
+    [
+      "1=a^{\\log_a x}\\ln a\\,(\\log_a x)'",
+      false
+    ],
+    [
+      "(x^\\alpha)'=\\alpha x^{\\alpha-1}",
+      false
+    ],
+    [
+      "x>0,\\ \\alpha\\in\\mathbb R",
+      false
+    ],
+    [
+      "(x^\\alpha)'=(e^{\\ln x^\\alpha})'=(e^{\\alpha\\ln x})'",
+      false
+    ],
+    [
+      "(e^{\\alpha\\ln x})'=e^{\\alpha\\ln x}\\alpha(\\ln x)'=x^\\alpha\\alpha/x=\\alpha x^{\\alpha-1}",
+      false
+    ],
+    [
+      "(\\sin x)'=\\cos x",
+      false
+    ],
+    [
+      "\\lim_{\\Delta x\\to0}\\frac{\\sin(x+\\Delta x)-\\sin x}{\\Delta x}\n   =\\lim_{\\Delta x\\to0}\\cos(x+\\Delta x/2)\\lim_{\\Delta x\\to0}\\frac{\\sin(\\Delta x/2)}{\\Delta x/2}=\\cos x.",
+      true
+    ],
+    [
+      "(\\cos x)'=-\\sin x",
+      false
+    ],
+    [
+      "(e^x)'=e^x",
+      false
+    ],
+    [
+      "x\\in\\mathbb R",
+      false
+    ],
+    [
+      "(\\alpha e^x)'=\\alpha e^x",
+      false
+    ],
+    [
+      "F(x,y)=0",
+      false
+    ],
+    [
+      "(x_0,y_0)",
+      false
+    ],
+    [
+      "F(x_0,y_0)=0",
+      false
+    ],
+    [
+      "y=f(x)",
+      false
+    ],
+    [
+      "(x_0,y_0)",
+      false
+    ],
+    [
+      "f(x_0)=y_0",
+      false
+    ],
+    [
+      "\\delta>0",
+      false
+    ],
+    [
+      "\\forall x\\in U_\\delta(x_0)\\quad F(x,f(x))=0.\\tag{**}",
+      true
+    ],
+    [
+      "x^2+y^2-1=0",
+      false
+    ],
+    [
+      "A(1,0)",
+      false
+    ],
+    [
+      "B(0,1)",
+      false
+    ],
+    [
+      "y=\\pm\\sqrt{1-x^2}",
+      false
+    ],
+    [
+      "y=\\sqrt{1-x^2}",
+      false
+    ],
+    [
+      "y=f(x)",
+      false
+    ],
+    [
+      "(x_0,y_0)",
+      false
+    ],
+    [
+      "(**)",
+      false
+    ],
+    [
+      "x^2+f(x)^2-1=0\\Rightarrow 2x+2f(x)f'(x)=0\\Rightarrow\nf'(x_0)=-\\frac{x_0}{f(x_0)}\\quad\\bigl(f(x_0)\\ne0\\bigr).",
+      true
+    ],
+    [
+      "x=\\varphi(t)",
+      false
+    ],
+    [
+      "y=\\psi(t)",
+      false
+    ],
+    [
+      "t\\in[t_1,t_2]",
+      false
+    ],
+    [
+      "\\varphi",
+      false
+    ],
+    [
+      "\\varphi'(t_0)\\ne0",
+      false
+    ],
+    [
+      "\\psi'(t_0)\\in\\mathbb R",
+      false
+    ],
+    [
+      "t_0\\in(t_1,t_2)",
+      false
+    ],
+    [
+      "y=f(x)=\\psi(\\varphi^{-1}(x))",
+      false
+    ],
+    [
+      "\\varphi",
+      false
+    ],
+    [
+      "x\\in[\\varphi(t_1),\\varphi(t_2)]",
+      false
+    ],
+    [
+      "x_0=\\varphi(t_0)",
+      false
+    ],
+    [
+      "f'(x_0)=\\frac{\\psi'(t_0)}{\\varphi'(t_0)}.",
+      true
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "f'(x_0)=\\psi'(\\varphi^{-1}(x_0))(\\varphi^{-1})'(x_0)=\\psi'(t_0)\\frac1{\\varphi'(t_0)}.",
+      true
+    ]
+  ]
+}

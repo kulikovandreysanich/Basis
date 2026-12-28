@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="459" height="252" viewBox="0 0 459 252"><title>Уравнение Бернулли</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 121 Q192 29 339 32 L343 104 Q223 106 134 203Z" stroke="#22334b" stroke-width="1.6" fill="#f9fbfd"/>
+<path d="M80 121C32 151 111 238 134 203C159 174 114 107 80 121Z M339 32C317 37 326 113 343 104C363 98 353 30 339 32Z" stroke="#22334b" stroke-width="1.5" fill="#fff"/>
+<path d="M123 91Q175 90 174 164 M288 35Q276 66 292 109" stroke="#758398" stroke-width="1.7" fill="none"/>
+<path d="M28 191L70 165" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M344 78L402 78" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M85 145L123 117" stroke="#216f75" stroke-width="1.35" fill="none" marker-end="url(#a3)"/>
+<path d="M104 169L142 141" stroke="#216f75" stroke-width="1.35" fill="none" marker-end="url(#a3)"/>
+<path d="M79 127Q34 101 42 74 M348 95Q398 99 412 120" stroke="#758398" stroke-width="1.35" fill="none"/>
+<path d="M149 212L187 173" stroke="#295a91" stroke-width="1.4" fill="none" marker-end="url(#a1)" marker-start="url(#a1)"/>
+<path d="M294 127L342 121" stroke="#295a91" stroke-width="1.4" fill="none" marker-end="url(#a1)" marker-start="url(#a1)"/>
+<text x="35" y="211" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">v₁</text>
+<text x="81" y="226" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₁</text>
+<text x="102" y="184" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₁</text>
+<text x="37" y="63" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dV₁</text>
+<text x="83" y="98" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dm</text>
+<text x="361" y="39" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₂</text>
+<text x="406" y="53" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₂</text>
+<text x="411" y="140" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dV₂</text>
+<text x="321" y="146" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">v₂ dt</text>
+<text x="213" y="218" font-family="DejaVu Serif,serif" font-style="italic" font-size="16" fill="#22334b" text-anchor="middle">dx₁ = v₁ dt</text>
+</g></svg>

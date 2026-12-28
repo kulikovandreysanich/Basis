@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img"><title>Радиус-вектор за время t</title>
+<rect width="520" height="300" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="216" cy="140" rx="172" ry="98" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M310 140 L107 64 A172 98 0 0 1 168 46 Z" stroke="#253f64" stroke-width="1.6" fill="#e3edf6"/>
+<path d="M310 140 L353 81 A172 98 0 0 1 363 191 Z" stroke="#253f64" stroke-width="1.6" fill="#e3edf6"/>
+<defs><clipPath id="z0707c"><path d="M310 140 L107 64 A172 98 0 0 1 168 46 Z M310 140 L353 81 A172 98 0 0 1 363 191 Z"/></clipPath></defs><g clip-path="url(#z0707c)">
+<path d="M35 20L135 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M47 20L147 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M59 20L159 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M71 20L171 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M83 20L183 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M95 20L195 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M107 20L207 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M119 20L219 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M131 20L231 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M143 20L243 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M155 20L255 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M167 20L267 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M179 20L279 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M191 20L291 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M203 20L303 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M215 20L315 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M227 20L327 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M239 20L339 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M251 20L351 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M263 20L363 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M275 20L375 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M287 20L387 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M299 20L399 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M311 20L411 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M323 20L423 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M335 20L435 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M347 20L447 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M359 20L459 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M371 20L471 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M383 20L483 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M395 20L495 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+<path d="M407 20L507 200" stroke="#7799b7" stroke-width="1" fill="none"/>
+</g>
+<ellipse cx="310" cy="140" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="107" cy="64" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="168" cy="46" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="353" cy="81" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="363" cy="191" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="106" cy="140" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="174" y="78" fill="#253f64" font-size="16" text-anchor="middle">S₁</text>
+<text x="355" y="145" fill="#253f64" font-size="16" text-anchor="middle">S₂</text>
+<text x="438" y="77" fill="#253f64" font-size="16" text-anchor="middle">за t</text>
+<path d="M44.25 139.30A45 45 0 0 0 52.59 170.45" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M52.59423525312737 170.4503363531613L47.55 167.20 51.06 164.65Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M122 251L209 104" stroke="#657486" stroke-width="1.3" fill="none"/>
+<path d="M209 104L207.69 111.89 202.71 108.95Z" stroke="#657486" stroke-width="1" fill="#657486"/>
+<path d="M165 251L235 95" stroke="#657486" stroke-width="1.3" fill="none"/>
+<path d="M235 95L234.59 102.99 229.31 100.62Z" stroke="#657486" stroke-width="1" fill="#657486"/>
+<text x="144" y="277" fill="#253f64" font-size="16" text-anchor="middle">радиус-вектор</text>
+</g></svg>

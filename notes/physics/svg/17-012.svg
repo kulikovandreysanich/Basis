@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 246" width="520" height="246" role="img" aria-labelledby="title"><title id="title">Диск и кольцо ширины dr</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="129" cy="123" rx="98" ry="28" transform="rotate(0 129 123)" class="shade"/>
+<path d="M129 20L129 93" class="a"/>
+<path d="M129 93L129 150" class="a d"/>
+<path d="M129 150L129 228" class="a"/>
+<text x="141" y="31" class="">z</text>
+<ellipse cx="379" cy="123" rx="96" ry="96" transform="rotate(0 379 123)" class="shade"/>
+<ellipse cx="379" cy="123" rx="48" ry="48" transform="rotate(0 379 123)" class="a"/>
+<ellipse cx="379" cy="123" rx="40" ry="40" transform="rotate(0 379 123)" class="a"/>
+<ellipse cx="379" cy="123" rx="1.6" ry="1.6" transform="rotate(0 379 123)" class="a f1"/>
+<text x="361" y="145" class="">O</text>
+<path d="M379 123L406 85" class="a" marker-end="url(#m1)"/>
+<text x="404" y="118" class="">r</text>
+<text x="318" y="178" class="">dr</text>
+</svg>

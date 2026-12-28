@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 146" width="498" height="146" role="img" aria-labelledby="title"><title id="title">Пружина и груз</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M35 22 V117 H470" class=""/>
+<path d="M35 22l-11 11" class="light"/>
+<path d="M35 33l-11 11" class="light"/>
+<path d="M35 44l-11 11" class="light"/>
+<path d="M35 55l-11 11" class="light"/>
+<path d="M35 66l-11 11" class="light"/>
+<path d="M35 77l-11 11" class="light"/>
+<path d="M35 88l-11 11" class="light"/>
+<path d="M35 99l-11 11" class="light"/>
+<path d="M35 110l-11 11" class="light"/>
+<path d="M35 93h12q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0q11 -25 22 0h13" class="a"/>
+<text x="161" y="65" class="">k</text>
+<rect x="302" y="69" width="48" height="48" class="a shade"/>
+<text x="317" y="50" class="">m</text>
+<path d="M350 93L406 93" class="d light"/>
+<text x="370" y="76" class="">x</text>
+<rect x="406" y="69" width="48" height="48" class=""/>
+</svg>

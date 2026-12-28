@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="Basis @@version@@. Аналитическая геометрия, математический анализ, физика и английский язык. Билеты для подготовки к устному экзамену Speaking B2.">
+<title>Аналитическая геометрия · Basis @@version@@</title>
+<style>@@file:vendor/katex.css@@</style>
+<style>@@file:src/base.css@@</style>
+<style>
+.maEntry{display:flex;align-items:center;gap:12px;color:light-dark(#0a2951,#bdd6f6);background:var(--paper);border:1px solid var(--line);padding:16px;border-radius:14px;margin-bottom:18px}
+.maEntry strong{font-size:16px;font-weight:500;color:light-dark(#0d0f14,#e8eaee)}.maEntry span{margin-left:auto;font-size:22px}
+.maEntry:hover,.maTile:hover{background:light-dark(#d3d7dd,#25282d);border-color:light-dark(#9ea4ae,#555a62)}
+.maHero .intro h1{font-size:min(4.85vw,64px)}
+.maHero .art svg.plot{position:absolute;inset:0;width:100%;height:calc(100% - 50px);touch-action:pan-y;cursor:crosshair;overflow:visible}
+.maTiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-top:12px}
+.maTile{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px 4px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;color:light-dark(#0a2951,#bdd6f6)}
+.maTile strong{grid-column:1/-1;font-size:19px;font-weight:500;color:light-dark(#0d0f14,#e8eaee)}
+.maTile span{font-size:22px;color:var(--hint)}
+.maTitle{margin-top:32px}.maEmpty{text-align:center;padding:clamp(44px,8vw,100px) 12px;border:1px solid var(--line);background:var(--paper);border-radius:16px}
+.maEmpty>svg{color:light-dark(#0a2951,#bdd6f6)}.maEmpty h2{margin:22px 0 28px}
+@container (max-width:465px){.maHero .art svg.plot{height:calc(100% - 76px)}}
+@media(max-width:950px){.maTiles{grid-template-columns:repeat(2,minmax(0,1fr))}.maHero .heroactions{flex-wrap:wrap}}
+@media(max-width:700px){.maHero .intro h1{font-size:min(10.4vw,54px)}.maTile{padding:15px}.maTile strong{font-size:16px}.maEntry{margin-bottom:0}.maHero .heroactions .btn{padding-inline:4px;font-size:min(3.6vw,14px)}}
+</style><script>(function(){var t;try{t=localStorage.getItem('basis-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script><style>@@file:src/session.css@@</style><style>@@file:src/app.css@@</style><style>
+@@file:src/physics.css@@
+</style></head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header><div class="bar wrap" id="hdr"></div><div id="trShelf" hidden></div></header>
+<main class="wrap" id="content" tabindex="-1"></main>
+<div id="reader5"></div><section id="session" tabindex="-1" hidden><div id="nav" hidden></div><div id="sessionTools"></div><div id="wrap"><div id="main"></div><div id="printArea" class="print-only"></div></div><div class="buttons" id="sessionControls"><button id="themeBtn">☀ Светлая тема</button><button id="syncBtn"><i class="syncdot off"></i>Подключить GitHub</button><button id="backup" title="Скачать прогресс файлом JSON">Сохранить прогресс</button><button id="import" title="Загрузить прогресс из файла JSON">Загрузить прогресс</button><input id="importfile" type="file" accept=".json,application/json" hidden></div></section><footer class="wrap" id="footer"></footer>
+<dialog id="pop" aria-label="Дополнительная панель"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Чтобы открыть конспект и задания, включите JavaScript в браузере.</noscript>
+<script>@@file:vendor/katex.js@@</script>
+<script type="application/json" id="ru-data">@@data:ru-data@@</script>
+<script type="application/json" id="speaking-data">@@data:speaking-data@@</script>
+<script type="application/json" id="data">@@data:data@@</script>
+<script id="books" type="application/json">@@data:books@@</script>
+<script id="sessionData" type="application/json">@@data:sessionData@@</script>
+<script id="formats" type="application/json">@@data:formats@@</script>
+<script id="diagrams" type="application/json">@@data:diagrams@@</script>
+<script id="physdata" type="application/json">@@data:physdata@@</script>
+<script>window.MathJax={startup:{typeset:false},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEscapes:true},svg:{fontCache:'none'},options:{enableMenu:false}};</script>
+<script>@@file:vendor/mathjax.js@@</script>
+<script>@@file:src/session.js@@</script>
+<script>@@file:src/app.js@@</script>

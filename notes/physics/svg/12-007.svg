@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 435" width="595" height="435" role="img"><title>Кривые при разных e</title>
+<rect width="595" height="435" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="146" cy="105" rx="79" ry="79" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M57 105L235 105" stroke="#657486" stroke-width="1.2" fill="none" stroke-dasharray="8 6"/>
+<ellipse cx="146" cy="105" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="153" y="131" fill="#253f64" font-size="16" text-anchor="middle">F</text>
+<path d="M146 105L93 47" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M118.00 105.00A28 28 0 0 1 127.26 84.19" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<text x="94" y="96" fill="#253f64" font-size="14" text-anchor="middle">φ</text>
+<ellipse cx="433" cy="105" rx="127" ry="55" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M296 105L570 105" stroke="#657486" stroke-width="1.2" fill="none" stroke-dasharray="8 6"/>
+<ellipse cx="374" cy="105" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="381" y="131" fill="#253f64" font-size="16" text-anchor="middle">F</text>
+<path d="M374 105L321 79" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M346.00 105.00A28 28 0 0 1 348.83 92.73" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<text x="322" y="96" fill="#253f64" font-size="14" text-anchor="middle">φ</text>
+<text x="157" y="75" fill="#253f64" font-size="16" text-anchor="middle">r</text>
+<text x="31" y="28" fill="#253f64" font-size="15" text-anchor="middle">e = 0</text>
+<text x="451" y="28" fill="#253f64" font-size="15" text-anchor="middle">0 &lt; e &lt; 1</text>
+<text x="36" y="255" fill="#253f64" font-size="16" text-anchor="middle">e = 1</text>
+<text x="373" y="251" fill="#253f64" font-size="16" text-anchor="middle">e &gt; 1</text>
+<path d="M251 235 Q-160 332 251 414" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M48 326L248 326" stroke="#657486" stroke-width="1.3" fill="none" stroke-dasharray="7 7"/>
+<ellipse cx="108" cy="326" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="113" y="348" fill="#253f64" font-size="16" text-anchor="middle">F</text>
+<path d="M521 231 Q328 336 387 377 Q411 398 543 415" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M521 231L515.86 237.13 513.07 232.06Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="436" cy="348" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="448" y="369" fill="#253f64" font-size="16" text-anchor="middle">F</text>
+</g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 427 321" width="427" height="321" role="img" aria-labelledby="title"><title id="title">Непослушная катушка</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="212" cy="153" rx="114" ry="114" transform="rotate(0 212 153)" class="shade"/>
+<ellipse cx="212" cy="153" rx="29" ry="29" transform="rotate(0 212 153)" class=""/>
+<ellipse cx="212" cy="153" rx="1.4" ry="1.4" transform="rotate(0 212 153)" class="a f1"/>
+<path d="M22 267L403 267" class=""/>
+<path d="M215 186L369 87" class="a" marker-end="url(#m1)"/>
+<path d="M375 68L389 68" class="light"/>
+<path d="M385 65l4 3-4 3" class="light"/>
+<text x="375" y="85" class="b">F</text>
+<path d="M89 267L215 186" class="d light"/>
+<path d="M241 156L253 47" class="a" marker-end="url(#m1)"/>
+<path d="M241 156L226 301" class="d light"/>
+<path d="M264 29L278 29" class="light"/>
+<path d="M274 26l4 3-4 3" class="light"/>
+<text x="264" y="46" class="b">F<tspan dy="5" class="sub">1</tspan></text>
+<ellipse cx="212" cy="267" rx="2.7" ry="2.7" transform="rotate(0 212 267)" class="a f1"/>
+<text x="191" y="294" class="">A</text>
+<path d="M212 267L175 211" class="" marker-end="url(#m0)"/>
+<path d="M181 220 l8-5-6-8" class="light"/>
+<path d="M198 216L212 216" class="light"/>
+<path d="M208 213l4 3-4 3" class="light"/>
+<text x="198" y="233" class="b">r<tspan dy="5" class="sub">⊥</tspan></text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 355" width="348" height="355" role="img" aria-labelledby="title"><title id="title">Точка O и углы между осями</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="166" cy="277" rx="2.7" ry="2.7" transform="rotate(0 166 277)" class="a f1"/>
+<text x="180" y="294" class="">O</text>
+<path d="M166 277L87 160" class="a" marker-end="url(#m1)"/>
+<path d="M166 277L288 77" class="a" marker-end="url(#m1)"/>
+<path d="M166 277L209 29" class="a" marker-end="url(#m1)"/>
+<path d="M87 160L209 29" class="d light"/>
+<path d="M288 77L209 29" class="d light"/>
+<path d="M87 160L227 181" class=""/>
+<path d="M166 277L156 336" class="d"/>
+<path d="M173 173 l2-12 12 2" class="light"/>
+<path d="M139 237 A48 48 0 0 1 174 230" class=""/>
+<path d="M176 218 A60 60 0 0 1 197 226" class=""/>
+<text x="144" y="226" class="">α<tspan dy="5" class="sub">1</tspan></text>
+<text x="184" y="211" class="">α<tspan dy="5" class="sub">2</tspan></text>
+<text x="121" y="154" class="">h<tspan dy="5" class="sub">1</tspan></text>
+<text x="194" y="166" class="">h<tspan dy="5" class="sub">2</tspan></text>
+<text x="156" y="199" class="">h</text>
+<path d="M45 163L59 163" class="light"/>
+<path d="M55 160l4 3-4 3" class="light"/>
+<text x="45" y="180" class="b">ω<tspan dy="5" class="sub">1</tspan></text>
+<path d="M293 65L307 65" class="light"/>
+<path d="M303 62l4 3-4 3" class="light"/>
+<text x="293" y="82" class="b">ω<tspan dy="5" class="sub">2</tspan></text>
+<path d="M211 97L225 97" class="light"/>
+<path d="M221 94l4 3-4 3" class="light"/>
+<text x="211" y="114" class="b">ω</text>
+<text x="169" y="94" class="">α<tspan dy="5" class="sub">2</tspan></text>
+</svg>

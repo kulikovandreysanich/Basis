@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 306" width="332" height="306" role="img" aria-labelledby="title"><title id="title">Момент импульса относительно оси</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="166" cy="149" rx="107" ry="30" transform="rotate(0 166 149)" class="shade"/>
+<path d="M166 284L166 28" class="" marker-end="url(#m0)"/>
+<text x="175" y="38" class="">z</text>
+<path d="M190 32L204 32" class="light"/>
+<path d="M200 29l4 3-4 3" class="light"/>
+<text x="190" y="49" class="b">ω</text>
+<ellipse cx="166" cy="251" rx="2.7" ry="2.7" transform="rotate(0 166 251)" class="a f1"/>
+<text x="140" y="271" class="">O</text>
+<path d="M166 251L231 149" class="a" marker-end="url(#m1)"/>
+<path d="M211 201L225 201" class="light"/>
+<path d="M221 198l4 3-4 3" class="light"/>
+<text x="211" y="218" class="b">r</text>
+<path d="M166 149L231 149" class=""/>
+<text x="194" y="139" class="">l</text>
+<ellipse cx="231" cy="149" rx="2.7" ry="2.7" transform="rotate(0 231 149)" class="a f1"/>
+<text x="248" y="141" class="">M</text>
+<path d="M231 149L231 85" class="a" marker-end="url(#m1)"/>
+<path d="M241 75L255 75" class="light"/>
+<path d="M251 72l4 3-4 3" class="light"/>
+<text x="241" y="92" class="b">p</text>
+</svg>

@@ -1,0 +1,415 @@
+{
+  "n": 14,
+  "title": "Интервалы, преобразование Лоренца и релятивистские столкновения",
+  "html": "<p>Фото 29–36</p>\n<p><strong>13.10. Холин</strong></p>\n<p><img alt=\"Системы координат\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNzIgMTcwIiB3aWR0aD0iMzcyIiBoZWlnaHQ9IjE3MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0KHQuNGB0YLQtdC80Ysg0LrQvtC+0YDQtNC40L3QsNGCPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTMxIDEzOUwzMSAyNyIgY2xhc3M9InciLz4KPHBhdGggZD0iTTMxIDEzOUwxNDMgMTM5IiBjbGFzcz0idyIvPgo8dGV4dCB4PSIxMiIgeT0iMzIiPnk8L3RleHQ+Cjx0ZXh0IHg9IjEzMyIgeT0iMTYwIj54PC90ZXh0Pgo8cGF0aCBkPSJNMTgzIDEzOUwxODMgMjciIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik0xODMgMTM5TDI5NSAxMzkiIGNsYXNzPSJ3Ii8+Cjx0ZXh0IHg9IjE5NSIgeT0iMzIiPnk8L3RleHQ+Cjx0ZXh0IHg9IjI4NCIgeT0iMTYwIj544oCyPC90ZXh0Pgo8cGF0aCBkPSJNMjM4IDgxTDMwMiA4MSIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIyODUiIHk9IjcxIj5W4oCyPC90ZXh0Pgo8cGF0aCBkPSJNMjQ3IDM4TDI5NCAxNyIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIzMDQiIHk9IjI1Ij514oOXPC90ZXh0Pgo8L3N2Zz4K\"/></p>\n<p>EQBASIS00000END</p>\n<hr/>\n<p><img alt=\"Точки 1 и 2\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjggMzM3IiB3aWR0aD0iNDI4IiBoZWlnaHQ9IjMzNyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0KLQvtGH0LrQuCAxINC4IDI8L3RpdGxlPgo8c3R5bGU+dGV4dHtmaWxsOiM1MjVlNmU7Zm9udDppdGFsaWMgMThweCBHZW9yZ2lhLCJEZWphVnUgU2VyaWYiLHNlcmlmfS5zbXtmb250LXNpemU6MTRweH0ubGFie2ZvbnQtc3R5bGU6bm9ybWFsO2ZvbnQtZmFtaWx5OiJEZWphVnUgU2FucyIsc2Fucy1zZXJpZjtmb250LXNpemU6MTVweH1wYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM2OTc1ODY7c3Ryb2tlLXdpZHRoOjEuNztzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7ZmlsbDpub25lfS5he3N0cm9rZTojNDg3ZGFlO3N0cm9rZS13aWR0aDoyLjJ9LmR7c3Ryb2tlLWRhc2hhcnJheTo1IDV9LmZ7ZmlsbDojNDg3ZGFlMjJ9LnB0e3N0cm9rZTojNDg3ZGFlO2ZpbGw6IzQ4N2RhZX0udnttYXJrZXItZW5kOnVybCgjdil9Lnd7bWFya2VyLWVuZDp1cmwoI3cpfS5hYXtmaWxsOiM0ODdkYWV9Lmdne2ZpbGw6IzY5NzU4Nn1AbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7dGV4dHtmaWxsOiNjM2M5ZDN9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojOTI5YmFhfS5hLC5wdHtzdHJva2U6I2E4Y2VmZn0ucHQsLmFhe2ZpbGw6I2E4Y2VmZn0uZ2d7ZmlsbDojOTI5YmFhfX08L3N0eWxlPgo8ZGVmcz48bWFya2VyIGlkPSJ3IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJnZyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9InYiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOSIgcmVmWT0iNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwb2x5Z29uIHBvaW50cz0iMCAxIDEwIDUgMCA5IDIgNSIgY2xhc3M9ImFhIi8+PC9tYXJrZXI+PC9kZWZzPgo8cGF0aCBkPSJNMzggMTM2TDM4IDE2IiBjbGFzcz0idyIvPgo8cGF0aCBkPSJNMzggMTM2TDQwMiAxMzYiIGNsYXNzPSJ3Ii8+Cjx0ZXh0IHg9IjQ0IiB5PSIyMCI+eTwvdGV4dD4KPHRleHQgeD0iNDAwIiB5PSIxNTciPng8L3RleHQ+CjxjaXJjbGUgY3g9IjExMSIgY3k9IjEzNiIgcj0iMy41IiBjbGFzcz0icHQiLz4KPGNpcmNsZSBjeD0iMzE1IiBjeT0iMTM2IiByPSIzLjUiIGNsYXNzPSJwdCIvPgo8dGV4dCB4PSIxMDYiIHk9IjE2MCI+MTwvdGV4dD4KPHRleHQgeD0iMzEwIiB5PSIxNjAiPjI8L3RleHQ+CjxwYXRoIGQ9Ik0xMTEgNjlMMjEzIDY5IiBjbGFzcz0iYSB2Ii8+CjxwYXRoIGQ9Ik0zMTUgNjlMMjEzIDY5IiBjbGFzcz0iYSB2Ii8+Cjx0ZXh0IHg9IjE1NiIgeT0iNTkiPmM8L3RleHQ+Cjx0ZXh0IHg9IjI2MiIgeT0iNTkiPmM8L3RleHQ+CjxwYXRoIGQ9Ik0yMDcgMTMwbDEyIDEyTTIwNyAxNDJsMTItMTIiIGNsYXNzPSJhIi8+CjxwYXRoIGQ9Ik0yMTEgMTIwTDE3NCAxMjAiIGNsYXNzPSJhIHYiLz4KPHBhdGggZD0iTTIxNSAxMjBMMjUyIDEyMCIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIxODUiIHk9IjEwOSI+YzwvdGV4dD4KPHRleHQgeD0iMjMzIiB5PSIxMDkiPmM8L3RleHQ+Cjx0ZXh0IHg9IjEyMiIgeT0iMTg4Ij7ih5Ig4oiSdeKDlzwvdGV4dD4KPHBhdGggZD0iTTM4IDI3N0wzOCAxODEiIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik0zOCAyNzdMNDAyIDI3NyIgY2xhc3M9InciLz4KPGNpcmNsZSBjeD0iMTExIiBjeT0iMjc3IiByPSIzLjUiIGNsYXNzPSJwdCIvPgo8Y2lyY2xlIGN4PSIzMTUiIGN5PSIyNzciIHI9IjMuNSIgY2xhc3M9InB0Ii8+Cjx0ZXh0IHg9IjEwNiIgeT0iMzAyIj4xPC90ZXh0Pgo8dGV4dCB4PSIzMTAiIHk9IjMwMiI+MjwvdGV4dD4KPHBhdGggZD0iTTIwNyAyNzFsMTIgMTJNMjA3IDI4M2wxMi0xMiIgY2xhc3M9ImEiLz4KPHBhdGggZD0iTTExMSAyNTlMNjkgMjU5IiBjbGFzcz0iYSB2Ii8+Cjx0ZXh0IHg9Ijg4IiB5PSIyNDkiPnXig5c8L3RleHQ+CjxwYXRoIGQ9Ik0zMTUgMjU5TDI3MyAyNTkiIGNsYXNzPSJhIHYiLz4KPHRleHQgeD0iMjkyIiB5PSIyNDkiPnXig5c8L3RleHQ+CjxwYXRoIGQ9Ik0yMTEgMjkyTDE3NCAyOTIiIGNsYXNzPSJhIHYiLz4KPHBhdGggZD0iTTIxNSAyOTJMMjUyIDI5MiIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIxODUiIHk9IjMxMyI+YzwvdGV4dD4KPHRleHQgeD0iMjMzIiB5PSIzMTMiPmM8L3RleHQ+Cjwvc3ZnPgo=\"/></p>\n<h2 id=\"sec0\">События</h2>\n<p><img alt=\"События 1 и 2\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTAgMTI1IiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjEyNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0KHQvtCx0YvRgtC40Y8gMSDQuCAyPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTQ4IDg4TDIzOCAyNyIgY2xhc3M9ImEiLz4KPHBhdGggZD0iTTQxIDg4SDU1TTQ4IDgxVjk1TTQzIDgzbDEwIDEwTTQzIDkzbDEwLTEwTTIzMSAyN0gyNDVNMjM4IDIwVjM0TTIzMyAyMmwxMCAxME0yMzMgMzJsMTAtMTAiIGNsYXNzPSJhIi8+Cjx0ZXh0IHg9IjI5IiB5PSIxMTAiPjE8L3RleHQ+Cjx0ZXh0IHg9IjI1MCIgeT0iMjYiPjI8L3RleHQ+Cjx0ZXh0IHg9IjE1OCIgeT0iNzMiPmM8L3RleHQ+Cjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00001END</p>\n<p>EQBASIS00002END</p>\n<p>Путь EQBASIS00003END.</p>\n<p>EQBASIS00004END (т. к. EQBASIS00005END одинаково во всех СО).</p>\n<hr/>\n<p><img alt=\"Системы K, K′ и K″\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDQgMjY3IiB3aWR0aD0iNTA0IiBoZWlnaHQ9IjI2NyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0KHQuNGB0YLQtdC80YsgSywgS+KAsiDQuCBL4oCzPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTg4IDE0NUw4OCA0NiIgY2xhc3M9InciLz4KPHBhdGggZD0iTTg4IDE0NUwyMzEgMTQ1IiBjbGFzcz0idyIvPgo8dGV4dCB4PSI5MiIgeT0iNDUiPng8L3RleHQ+Cjx0ZXh0IHg9IjIyNyIgeT0iMTY3Ij55PC90ZXh0Pgo8dGV4dCB4PSI2MCIgeT0iODMiPks8L3RleHQ+Cjx0ZXh0IHg9IjIxIiB5PSI1MSI+ZFPCsjwvdGV4dD4KPHBhdGggZD0iTTI1MSA5MUwyNTEgMTUiIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik0yNTEgOTFMMzUxIDkxIiBjbGFzcz0idyIvPgo8dGV4dCB4PSIyMTUiIHk9IjQzIj5L4oCyPC90ZXh0Pgo8cGF0aCBkPSJNMjk2IDU4TDM0MCAyMiIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIzNDciIHk9IjQzIj514oOX4oKBPC90ZXh0Pgo8dGV4dCB4PSIzODgiIHk9IjU4Ij5kU+KCgcKyPC90ZXh0Pgo8cGF0aCBkPSJNMzA0IDIwN0wzMDQgMTMwIiBjbGFzcz0idyIvPgo8cGF0aCBkPSJNMzA0IDIwN0w0MDkgMjA3IiBjbGFzcz0idyIvPgo8dGV4dCB4PSIyNjIiIHk9IjE2MCI+S+KAszwvdGV4dD4KPHBhdGggZD0iTTMzNiAyMjBMMzg5IDI0OCIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSIzOTgiIHk9IjI1MiI+deKDl+KCgjwvdGV4dD4KPHRleHQgeD0iNDMyIiB5PSIxOTYiPmRT4oKCwrI8L3RleHQ+Cjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00006END</p>\n<p>Изотропность — одинаково во все стороны.</p>\n<p>EQBASIS00007END</p>\n<p>EQBASIS00008END</p>\n<p>EQBASIS00009END — зависит от напр. скорости.</p>\n<p>EQBASIS00010END, т. к. EQBASIS00011END не должно меняться при переходе из одной СО в другую и быть EQBASIS00012END.</p>\n<p><strong>Вывод:</strong></p>\n<p>EQBASIS00013END. EQBASIS00014END — не меняется при переходе в любую СО.</p>\n<p>EQBASIS00015END (большие расстояния).</p>\n<p>Пусть EQBASIS00016END.</p>\n<h3 id=\"sec1\">1) Временеподобный интервал</h3>\n<p>В какой-то СО EQBASIS00017END (в одной точке).</p>\n<p>EQBASIS00018END</p>\n<p>Могут произойти в одной точке, но не могут одновременно, т. к. при этом EQBASIS00019END и EQBASIS00020END.</p>\n<h3 id=\"sec2\">2) Пространственноподобный интервал</h3>\n<p>В какой-то СО EQBASIS00021END.</p>\n<p>EQBASIS00022END</p>\n<p>Могут одновременно, но не могут в одной точке.</p>\n<h3 id=\"sec3\">3) Световой конус</h3>\n<p><img alt=\"Световой конус\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MzIgNDIwIiB3aWR0aD0iNjMyIiBoZWlnaHQ9IjQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0KHQstC10YLQvtCy0L7QuSDQutC+0L3Rg9GBPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTE3NyA1OEwyMzUgMTkxIDM3OCA1OFEyOTMgOTUgMTc3IDU4WiIgY2xhc3M9ImEgZiIvPgo8cGF0aCBkPSJNNzcgMzQ5TDIzNSAxOTEgMzA0IDM0OVEyMDAgMzk3IDc3IDM0OVoiIGNsYXNzPSJhIGYiLz4KPGVsbGlwc2UgY3g9IjI3Ny41IiBjeT0iNTgiIHJ4PSIxMDAuNSIgcnk9IjE5IiBjbGFzcz0iYSIvPgo8ZWxsaXBzZSBjeD0iMTkwLjUiIGN5PSIzNDkiIHJ4PSIxMTMuNSIgcnk9IjIzIiBjbGFzcz0iYSIvPgo8cGF0aCBkPSJNMjQgMTkxTDUzOSAxOTEiIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik02NiAyNTNMMzc4IDEzOSIgY2xhc3M9InciLz4KPHBhdGggZD0iTTIzNSAzNDdMMjM1IDI0IiBjbGFzcz0idyIvPgo8Y2lyY2xlIGN4PSIyMzUiIGN5PSIxOTEiIHI9IjMuNSIgY2xhc3M9InB0Ii8+Cjx0ZXh0IHg9IjU0NyIgeT0iMTk4Ij54PC90ZXh0Pgo8dGV4dCB4PSIzODkiIHk9IjEzNyI+eTwvdGV4dD4KPHRleHQgeD0iMjQ0IiB5PSIyOSI+Y3Q8L3RleHQ+Cjx0ZXh0IHg9IjI1MyIgeT0iMjE0Ij5PPC90ZXh0Pgo8dGV4dCB4PSI2OSIgeT0iMTU0Ij5TwrIgJmx0OyAwPC90ZXh0Pgo8dGV4dCB4PSIyNDkiIHk9IjEwOCI+U8KyICZndDsgMDwvdGV4dD4KPHRleHQgeD0iMTY2IiB5PSIzMDgiPlPCsiAmZ3Q7IDA8L3RleHQ+Cjx0ZXh0IHg9IjExIiB5PSI0NSIgY2xhc3M9ImxhYiI+0LDQsdGB0L7Qu9GO0YLQvdC+0LU8L3RleHQ+Cjx0ZXh0IHg9IjExIiB5PSI2NCIgY2xhc3M9ImxhYiI+0LHRg9C00YPRidC10LU8L3RleHQ+CjxwYXRoIGQ9Ik0xMjMgNTVRMTg4IDU0IDIxNyAxMDMiIGNsYXNzPSJ3Ii8+Cjx0ZXh0IHg9IjQxMCIgeT0iMTA2IiBjbGFzcz0ibGFiIj7RgdC70LXQtNGB0YLQstC40LUg0YHQvtCx0YvRgtC40Y8gTzwvdGV4dD4KPHBhdGggZD0iTTM5OCAxMDFRMzQwIDEwNyAyNDkgMTM4IiBjbGFzcz0idyIvPgo8dGV4dCB4PSIzODIiIHk9IjI4OSIgY2xhc3M9ImxhYiI+0LDQsdGBLiDQv9GA0L7RiNC70L7QtTwvdGV4dD4KPHBhdGggZD0iTTM3MyAyODNRMzAwIDI2MyAyNDYgMjgxIiBjbGFzcz0idyIvPgo8dGV4dCB4PSIxNTUiIHk9IjQwNSIgY2xhc3M9ImxhYiI+0L/RgNC40YfQuNC90LAg0YHQvtCx0YvRgtC40Y8gTzwvdGV4dD4KPHBhdGggZD0iTTIyNCAzOTBRMjIyIDM2MCAyMTYgMzI0IiBjbGFzcz0idyIvPgo8L3N2Zz4K\"/></p>\n<p>EQBASIS00023END</p>\n<hr/>\n<p><strong>Собственное время объекта</strong> — промежуток времени в его СО, т. е. EQBASIS00024END.</p>\n<p>ИСО:</p>\n<p>EQBASIS00025END</p>\n<p>EQBASIS00026END</p>\n<p>Пусть тело движется с EQBASIS00027END. EQBASIS00028END в ИСО.</p>\n<p>EQBASIS00029END</p>\n<p>EQBASIS00030END</p>\n<p>EQBASIS00031END</p>\n<hr/>\n<h2 id=\"sec4\">Преобразование Лоренца</h2>\n<p>EQBASIS00032END</p>\n<p><img alt=\"Оси x и ct\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjkgMTUzIiB3aWR0aD0iMjI5IiBoZWlnaHQ9IjE1MyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0J7RgdC4IHgg0LggY3Q8L3RpdGxlPgo8c3R5bGU+dGV4dHtmaWxsOiM1MjVlNmU7Zm9udDppdGFsaWMgMThweCBHZW9yZ2lhLCJEZWphVnUgU2VyaWYiLHNlcmlmfS5zbXtmb250LXNpemU6MTRweH0ubGFie2ZvbnQtc3R5bGU6bm9ybWFsO2ZvbnQtZmFtaWx5OiJEZWphVnUgU2FucyIsc2Fucy1zZXJpZjtmb250LXNpemU6MTVweH1wYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM2OTc1ODY7c3Ryb2tlLXdpZHRoOjEuNztzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7ZmlsbDpub25lfS5he3N0cm9rZTojNDg3ZGFlO3N0cm9rZS13aWR0aDoyLjJ9LmR7c3Ryb2tlLWRhc2hhcnJheTo1IDV9LmZ7ZmlsbDojNDg3ZGFlMjJ9LnB0e3N0cm9rZTojNDg3ZGFlO2ZpbGw6IzQ4N2RhZX0udnttYXJrZXItZW5kOnVybCgjdil9Lnd7bWFya2VyLWVuZDp1cmwoI3cpfS5hYXtmaWxsOiM0ODdkYWV9Lmdne2ZpbGw6IzY5NzU4Nn1AbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7dGV4dHtmaWxsOiNjM2M5ZDN9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojOTI5YmFhfS5hLC5wdHtzdHJva2U6I2E4Y2VmZn0ucHQsLmFhe2ZpbGw6I2E4Y2VmZn0uZ2d7ZmlsbDojOTI5YmFhfX08L3N0eWxlPgo8ZGVmcz48bWFya2VyIGlkPSJ3IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJnZyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9InYiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOSIgcmVmWT0iNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwb2x5Z29uIHBvaW50cz0iMCAxIDEwIDUgMCA5IDIgNSIgY2xhc3M9ImFhIi8+PC9tYXJrZXI+PC9kZWZzPgo8cGF0aCBkPSJNMzAgMTI0TDMwIDE4IiBjbGFzcz0idyIvPgo8cGF0aCBkPSJNMzAgMTI0TDE5MCAxMjQiIGNsYXNzPSJ3Ii8+Cjx0ZXh0IHg9IjQ4IiB5PSIzMCI+Y3Q8L3RleHQ+Cjx0ZXh0IHg9IjE5OSIgeT0iMTM5Ij54PC90ZXh0Pgo8cGF0aCBkPSJNNzkgMTI0QTQ5IDQ5IDAgMCAwIDQ2IDc4IiBjbGFzcz0iYSB2Ii8+Cjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00033END</p>\n<p>EQBASIS00034END</p>\n<p>EQBASIS00035END</p>\n<p>EQBASIS00036END</p>\n<p>EQBASIS00037END</p>\n<p>EQBASIS00038END</p>\n<p><img alt=\"Координаты концов отрезка\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNTkgMjQwIiB3aWR0aD0iMzU5IiBoZWlnaHQ9IjI0MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0JrQvtC+0YDQtNC40L3QsNGC0Ysg0LrQvtC90YbQvtCyINC+0YLRgNC10LfQutCwPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTI1IDE5NkwyNSAyMCIgY2xhc3M9InciLz4KPHBhdGggZD0iTTI1IDE5NkwzMzQgMTk2IiBjbGFzcz0idyIvPgo8cGF0aCBkPSJNOTggMTUzTDk4IDM3IiBjbGFzcz0idyIvPgo8cGF0aCBkPSJNOTggMTUzTDMwOCAxNTMiIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik05OCA4M0wxNDkgODMiIGNsYXNzPSJhIHYiLz4KPHRleHQgeD0iMTIxIiB5PSI3MCI+VuKDlzwvdGV4dD4KPHBhdGggZD0iTTE2OSAxNTN2LTIzaDgydjIzWiIgY2xhc3M9ImEgZiIvPgo8dGV4dCB4PSIyMDAiIHk9IjEyMSI+bOKCgDwvdGV4dD4KPHBhdGggZD0iTTE2OSAxNTNMMTY5IDIwNCIgY2xhc3M9ImQiLz4KPHBhdGggZD0iTTI1MSAxNTNMMjUxIDIwNCIgY2xhc3M9ImQiLz4KPHRleHQgeD0iMTM4IiB5PSIxNzMiPnjigoHigLI8L3RleHQ+Cjx0ZXh0IHg9IjI1NyIgeT0iMTczIj544oKC4oCyPC90ZXh0Pgo8dGV4dCB4PSIxNTgiIHk9IjIyMyI+eOKCgTwvdGV4dD4KPHRleHQgeD0iMjQwIiB5PSIyMjMiPnjigoI8L3RleHQ+Cjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00039END</p>\n<p>EQBASIS00040END</p>\n<p>EQBASIS00041END</p>\n<p>В EQBASIS00042END: EQBASIS00043END.</p>\n<p>EQBASIS00044END</p>\n<p>EQBASIS00045END</p>\n<p>EQBASIS00046END движется с EQBASIS00047END относительно EQBASIS00048END вдоль EQBASIS00049END.</p>\n<p>EQBASIS00050END</p>\n<p>EQBASIS00051END — скорость самой мат. точки.</p>\n<p>EQBASIS00052END — относ. скорость систем.</p>\n<p>~~8.77~~</p>\n<p>Петр: ~~EQBASIS00053END лет.~~</p>\n<p>Павел: ~~EQBASIS00054END.~~</p>\n<h2 id=\"sec5\">Релятивистский импульс</h2>\n<p><em>Chat</em></p>\n<p>EQBASIS00055END</p>\n<h2 id=\"sec6\">Полная и кинетическая энергия</h2>\n<p><strong>Полная энергия:</strong> EQBASIS00056END.</p>\n<p><strong>Энергия покоя:</strong> EQBASIS00057END.</p>\n<p><strong>Кинетическая энергия</strong> — разность полной энергии и энергии покоя:</p>\n<p>EQBASIS00058END</p>\n<p>При малых скоростях</p>\n<p>EQBASIS00059END</p>\n<p>EQBASIS00060END</p>\n<h2 id=\"sec7\">Связь энергии и импульса</h2>\n<p>EQBASIS00061END</p>\n<p>EQBASIS00062END</p>\n<p>EQBASIS00063END</p>\n<p>EQBASIS00064END</p>\n<p>Но</p>\n<p>EQBASIS00065END</p>\n<p>Подставляя, получаем:</p>\n<p>EQBASIS00066END</p>\n<p>Для частиц с ненулевой массой покоя:</p>\n<p>EQBASIS00067END</p>\n<p>Для фотона, масса покоя которого равна нулю:</p>\n<p>EQBASIS00068END</p>\n<p>Т. к. EQBASIS00069END,</p>\n<p>EQBASIS00070END</p>\n<p>EQBASIS00071END</p>\n<h2 id=\"sec8\">Связь силы, ускорения и импульса</h2>\n<p>EQBASIS00072END</p>\n<p>Если масса постоянна:</p>\n<p>EQBASIS00073END</p>\n<p>Если</p>\n<p>EQBASIS00074END</p>\n<p>EQBASIS00075END</p>\n<p><img alt=\"Компоненты ускорения\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTIgMTgxIiB3aWR0aD0iMjkyIiBoZWlnaHQ9IjE4MSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KPHRpdGxlIGlkPSJ0aXRsZSI+0JrQvtC80L/QvtC90LXQvdGC0Ysg0YPRgdC60L7RgNC10L3QuNGPPC90aXRsZT4KPHN0eWxlPnRleHR7ZmlsbDojNTI1ZTZlO2ZvbnQ6aXRhbGljIDE4cHggR2VvcmdpYSwiRGVqYVZ1IFNlcmlmIixzZXJpZn0uc217Zm9udC1zaXplOjE0cHh9LmxhYntmb250LXN0eWxlOm5vcm1hbDtmb250LWZhbWlseToiRGVqYVZ1IFNhbnMiLHNhbnMtc2VyaWY7Zm9udC1zaXplOjE1cHh9cGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjc7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1saW5lY2FwOnJvdW5kO2ZpbGw6bm9uZX0uYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi4yfS5ke3N0cm9rZS1kYXNoYXJyYXk6NSA1fS5me2ZpbGw6IzQ4N2RhZTIyfS5wdHtzdHJva2U6IzQ4N2RhZTtmaWxsOiM0ODdkYWV9LnZ7bWFya2VyLWVuZDp1cmwoI3YpfS53e21hcmtlci1lbmQ6dXJsKCN3KX0uYWF7ZmlsbDojNDg3ZGFlfS5nZ3tmaWxsOiM2OTc1ODZ9QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfXBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0uYSwucHR7c3Ryb2tlOiNhOGNlZmZ9LnB0LC5hYXtmaWxsOiNhOGNlZmZ9Lmdne2ZpbGw6IzkyOWJhYX19PC9zdHlsZT4KPGRlZnM+PG1hcmtlciBpZD0idyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBvbHlnb24gcG9pbnRzPSIwIDEgMTAgNSAwIDkgMiA1IiBjbGFzcz0iZ2ciLz48L21hcmtlcj48bWFya2VyIGlkPSJ2IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cG9seWdvbiBwb2ludHM9IjAgMSAxMCA1IDAgOSAyIDUiIGNsYXNzPSJhYSIvPjwvbWFya2VyPjwvZGVmcz4KPHBhdGggZD0iTTM1IDEzMkwzNSAyNCIgY2xhc3M9ImEgdiIvPgo8cGF0aCBkPSJNMzUgMTMyTDI2MyAxMzIiIGNsYXNzPSJ3Ii8+CjxwYXRoIGQ9Ik0zNSAxMzJMMTQ1IDEzMiIgY2xhc3M9ImEgdiIvPgo8dGV4dCB4PSI0NyIgeT0iNDYiPmHig5fiiqU8L3RleHQ+Cjx0ZXh0IHg9IjEwNyIgeT0iMTU2Ij5h4oOX4oilPC90ZXh0Pgo8dGV4dCB4PSIyMzgiIHk9IjE1NyI+VuKDlzwvdGV4dD4KPC9zdmc+Cg==\"/></p>\n<p>Т. к. EQBASIS00076END,</p>\n<p>EQBASIS00077END</p>\n<p>EQBASIS00078END</p>\n<p>Т. к. EQBASIS00079END, то EQBASIS00080END.</p>\n<p>EQBASIS00081END</p>\n<h2 id=\"sec9\">Релятивистские столкновения</h2>\n<p>Пусть до столкновения есть частицы EQBASIS00082END, а после — частицы EQBASIS00083END. Они могут иметь разные массы и скорости.</p>\n<p>Если система изолирована, то сохраняются полная энергия и полный импульс:</p>\n<p>EQBASIS00084END</p>\n<p>EQBASIS00085END</p>\n<p>Полная энергия каждой массивной частицы равна:</p>\n<p>EQBASIS00086END</p>\n<p>Поэтому ЗСЭ:</p>\n<p>EQBASIS00087END</p>\n<h3 id=\"sec10\">Упругое и неупругое столкновение</h3>\n<p><strong>Упругое:</strong> сохраняется сумма кинетических энергий частиц, а также полный импульс.</p>\n<p>Если массы частиц до и после столкновения не изменились, то</p>\n<p>EQBASIS00088END</p>\n<p>Поскольку энергия покоя в таком случае одинакова до и после, это равносильно сохранению полной энергии.</p>\n<p><strong>Неупругий удар:</strong> ЗСЭ не выполняется.</p>\n<p>В изолированной системе полная энергия и ЗСИ сохраняются.</p>\n<h2 id=\"sec11\">7. Инвариантная масса системы</h2>\n<p>Т. к. EQBASIS00089END.</p>\n<p>Для системы частиц:</p>\n<p>EQBASIS00090END</p>\n<p>Тогда:</p>\n<p>EQBASIS00091END</p>\n<p>Если суммарный импульс EQBASIS00092END, то</p>\n<p>EQBASIS00093END</p>\n<h2 id=\"sec12\">8. Система центра инерции</h2>\n<p>СО, в которой</p>\n<p>EQBASIS00094END</p>\n<p>EQBASIS00095END</p>\n<p>где EQBASIS00096END и EQBASIS00097END вычислены в ЛСО.</p>\n<p>Энергия, доступная для рождения новых частиц, зависит от СО.</p>\n",
+  "text": "Фото 29–36 13.10. Холин   События     Путь  .   (т. к.   одинаково во всех СО).   Изотропность — одинаково во все стороны.       — зависит от напр. скорости.  , т. к.   не должно меняться при переходе из одной СО в другую и быть  . Вывод:  .   — не меняется при переходе в любую СО.   (большие расстояния). Пусть  . 1) Временеподобный интервал В какой-то СО   (в одной точке).   Могут произойти в одной точке, но не могут одновременно, т. к. при этом   и  . 2) Пространственноподобный интервал В какой-то СО  .   Могут одновременно, но не могут в одной точке. 3) Световой конус   Собственное время объекта — промежуток времени в его СО, т. е.  . ИСО:     Пусть тело движется с  .   в ИСО.       Преобразование Лоренца                     В  :  .       движется с   относительно   вдоль  .     — скорость самой мат. точки.   — относ. скорость систем. ~~8.77~~ Петр: ~~  лет.~~ Павел: ~~ .~~ Релятивистский импульс Chat   Полная и кинетическая энергия Полная энергия:  . Энергия покоя:  . Кинетическая энергия — разность полной энергии и энергии покоя:   При малых скоростях     Связь энергии и импульса         Но   Подставляя, получаем:   Для частиц с ненулевой массой покоя:   Для фотона, масса покоя которого равна нулю:   Т. к.  ,     Связь силы, ускорения и импульса   Если масса постоянна:   Если     Т. к.  ,     Т. к.  , то  .   Релятивистские столкновения Пусть до столкновения есть частицы  , а после — частицы  . Они могут иметь разные массы и скорости. Если система изолирована, то сохраняются полная энергия и полный импульс:     Полная энергия каждой массивной частицы равна:   Поэтому ЗСЭ:   Упругое и неупругое столкновение Упругое: сохраняется сумма кинетических энергий частиц, а также полный импульс. Если массы частиц до и после столкновения не изменились, то   Поскольку энергия покоя в таком случае одинакова до и после, это равносильно сохранению полной энергии. Неупругий удар: ЗСЭ не выполняется. В изолированной системе полная энергия и ЗСИ сохраняются. 7. Инвариантная масса системы Т. к.  . Для системы частиц:   Тогда:   Если суммарный импульс  , то   8. Система центра инерции СО, в которой     где   и   вычислены в ЛСО. Энергия, доступная для рождения новых частиц, зависит от СО.",
+  "toc": [
+    "События",
+    "1) Временеподобный интервал",
+    "2) Пространственноподобный интервал",
+    "3) Световой конус",
+    "Преобразование Лоренца",
+    "Релятивистский импульс",
+    "Полная и кинетическая энергия",
+    "Связь энергии и импульса",
+    "Связь силы, ускорения и импульса",
+    "Релятивистские столкновения",
+    "Упругое и неупругое столкновение",
+    "7. Инвариантная масса системы",
+    "8. Система центра инерции"
+  ],
+  "eq": [
+    [
+      "\\vec V=\\vec V'+\\vec u.",
+      true
+    ],
+    [
+      "S^2=c^2t^2-x^2-y^2-z^2.",
+      true
+    ],
+    [
+      "x=x_2-x_1,\\qquad y=y_2-y_1,\\qquad z=z_2-z_1.",
+      true
+    ],
+    [
+      "\\to\\sqrt{x^2+y^2+z^2}=ct",
+      false
+    ],
+    [
+      "\\Rightarrow S^2=0",
+      false
+    ],
+    [
+      "c",
+      false
+    ],
+    [
+      "\\begin{cases}\ndS_1^2=a(u_1)\\cdot dS^2,\\\\\ndS_2^2=a(u_2)\\,dS^2,\\\\\ndS_2^2=a(u_{12})\\,dS_1^2.\n\\end{cases}",
+      true
+    ],
+    [
+      "\\frac{dS_2^2}{dS_1^2}=\\frac{a(u_2)}{a(u_1)}=a(u_{12}).",
+      true
+    ],
+    [
+      "\\underbrace{\\frac{a(u_2)}{a(u_1)}}_{\\text{не зависит от напр. скорости}}=a(u_{12})=\\mathrm{const}.",
+      true
+    ],
+    [
+      "\\vec u_{12}=\\vec u_2-\\vec u_1",
+      false
+    ],
+    [
+      "\\Rightarrow a\\equiv1",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "\\mathrm{const}",
+      false
+    ],
+    [
+      "dS^2=\\mathrm{inv}",
+      false
+    ],
+    [
+      "\\mathrm{inv}",
+      false
+    ],
+    [
+      "\\Rightarrow S^2=\\mathrm{inv}",
+      false
+    ],
+    [
+      "S^2\\ne0",
+      false
+    ],
+    [
+      "\\Delta l=0",
+      false
+    ],
+    [
+      "S_{12}^2=c^2t^2-\\underbrace{\\Delta l^2}_{x^2+y^2+z^2=0}=c^2t^2\\ge0.",
+      true
+    ],
+    [
+      "t=0",
+      false
+    ],
+    [
+      "S_{12}^2<0",
+      false
+    ],
+    [
+      "t=0",
+      false
+    ],
+    [
+      "S^2=c^2t^2-\\Delta l^2=-\\Delta l^2<0.",
+      true
+    ],
+    [
+      "x^2+y^2+z^2=c^2t^2\\Rightarrow S^2=0,\\qquad r=ct.",
+      true
+    ],
+    [
+      "x_{\\text{соб}}^{\\prime 2}+y_{\\text{соб}}^{\\prime 2}+z_{\\text{соб}}^{\\prime 2}=0",
+      false
+    ],
+    [
+      "S^2=c^2t^2-x^2-y^2-z^2=c^2t_{\\text{соб}}^{\\prime 2},",
+      true
+    ],
+    [
+      "t_{\\text{соб}}^{\\prime 2}=t^2-\\frac{r^2}{c^2}\\le t^2.",
+      true
+    ],
+    [
+      "V",
+      false
+    ],
+    [
+      "d\\vec r=\\vec V\\cdot dt",
+      false
+    ],
+    [
+      "(dt)_{\\text{соб}}^2=(dt)^2-\\frac{V^2(dt)^2}{c^2}.",
+      true
+    ],
+    [
+      "dt_{\\text{соб}}=\\sqrt{1-\\frac{V^2}{c^2}}\\cdot dt,",
+      true
+    ],
+    [
+      "t_{\\text{соб}}=\\int_1^2\\sqrt{1-\\frac{V^2}{c^2}}\\,dt\\le t\n\\quad\\text{(от первого до 2-го события).}",
+      true
+    ],
+    [
+      "\\hat S=(ct,-x,-y,-z),\\qquad S^2=c^2t^2-x^2-y^2-z^2=\\mathrm{inv}.",
+      true
+    ],
+    [
+      "\\begin{pmatrix}x'\\\\y'\\end{pmatrix}\n=\n\\begin{pmatrix}\\cos\\varphi&-\\sin\\varphi\\\\\\sin\\varphi&\\cos\\varphi\\end{pmatrix}\n\\begin{pmatrix}x\\\\y\\end{pmatrix},",
+      true
+    ],
+    [
+      "x^2+y^2=\\mathrm{inv}.",
+      true
+    ],
+    [
+      "\\begin{pmatrix}ct\\\\x\\end{pmatrix}\n=\n\\begin{pmatrix}\n\\operatorname{ch}\\varphi&\\operatorname{sh}\\varphi\\\\\n\\operatorname{sh}\\varphi&\\operatorname{ch}\\varphi\n\\end{pmatrix}\n\\begin{pmatrix}ct'\\\\x'\\end{pmatrix}.",
+      true
+    ],
+    [
+      "\\begin{aligned}\nct&=\\operatorname{ch}\\varphi\\,ct'+\\operatorname{sh}\\varphi\\cdot x',\\\\\nx&=\\operatorname{ch}\\varphi\\cdot x'+\\operatorname{sh}\\varphi\\cdot ct,\\\\\nS^2&=c^2t^2-x^2=\\operatorname{ch}^2x\\cdot c^2t'^2\\ldots\n\\end{aligned}",
+      true
+    ],
+    [
+      "x'=\\frac{x-Vt}{\\sqrt{1-\\frac{V^2}{c^2}}},\\qquad\nt'=\\frac{t-\\frac{V}{c^2}x}{\\sqrt{1-\\frac{V^2}{c^2}}}.",
+      true
+    ],
+    [
+      "L=l_0\\sqrt{1-\\frac{V^2}{c^2}}.",
+      true
+    ],
+    [
+      "l_0=x_2'-x_1',\\qquad x_2-x_1=L.",
+      true
+    ],
+    [
+      "x_1'=\\frac{x_1-Vt}{\\sqrt{1-\\frac{V^2}{c^2}}},\\qquad\nx_2'=\\frac{x_2-Vt}{\\sqrt{1-\\frac{V^2}{c^2}}}.",
+      true
+    ],
+    [
+      "x_2'-x_1'=\\frac{x_2-x_1}{\\sqrt{1-\\frac{V^2}{c^2}}}\n\\Rightarrow L=l_0\\sqrt{1-\\frac{V^2}{c^2}}.",
+      true
+    ],
+    [
+      "K'",
+      false
+    ],
+    [
+      "x_1'=x_2'=a",
+      false
+    ],
+    [
+      "t_1=\\frac{t_1'+\\frac{V}{c^2}x_1'}{\\sqrt{1-\\frac{V^2}{c^2}}}\n=\\frac{t_1'+\\frac{V}{c^2}a}{\\sqrt{1-\\frac{V^2}{c^2}}},\\qquad\nt_2=\\frac{t_2'+\\frac{V}{c^2}a}{\\sqrt{1-\\frac{V^2}{c^2}}}.",
+      true
+    ],
+    [
+      "\\Delta t=t_2-t_1=\\frac{\\Delta t'}{\\sqrt{1-\\frac{V^2}{c^2}}}.",
+      true
+    ],
+    [
+      "S'",
+      false
+    ],
+    [
+      "V",
+      false
+    ],
+    [
+      "S",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "U_x=\\frac{U_x'+V}{1+\\frac{U_x'V}{c^2}},\\qquad\nU_y=\\frac{\\sqrt{1-\\frac{V^2}{c^2}}}{1+\\frac{U_x'V}{c^2}}\\cdot U_y'.",
+      true
+    ],
+    [
+      "U",
+      false
+    ],
+    [
+      "V",
+      false
+    ],
+    [
+      "21+14=35",
+      false
+    ],
+    [
+      "dt_{\\text{собст}}=\\sqrt{1-\\frac{V^2}{c^2}}",
+      false
+    ],
+    [
+      "\\vec p=\\gamma m\\vec V,\\quad \\text{где}\\quad \\gamma=\\frac1{\\sqrt{1-\\frac{V^2}{c^2}}}.",
+      true
+    ],
+    [
+      "E=\\gamma mc^2",
+      false
+    ],
+    [
+      "E_0=mc^2",
+      false
+    ],
+    [
+      "K=E-E_0,\\qquad K=(\\gamma-1)mc^2.",
+      true
+    ],
+    [
+      "\\gamma=\\frac1{\\sqrt{1-\\frac{V^2}{c^2}}}\n\\approx1+\\frac{V^2}{c^2},\n\\quad \\text{т. к.}\\quad\n\\sqrt{1+x}^{\\,\\frac12}\\approx1+\\frac{x}{2}.",
+      true
+    ],
+    [
+      "K\\approx\\left(\\frac{V^2}{2c^2}\\right)mc^2=\\frac{mV^2}{2}\n\\quad\\text{при }V\\ll c.",
+      true
+    ],
+    [
+      "E=\\gamma mc^2,\\qquad p=\\gamma mV\n\\Rightarrow\\gamma m=\\frac{E}{c^2}=\\frac pV.",
+      true
+    ],
+    [
+      "\\frac Ec=\\frac{pc}{V}\\Rightarrow\\frac Vc=\\frac{pc}{E}.",
+      true
+    ],
+    [
+      "E^2=\\gamma^2m^2c^2,\n\\qquad p^2c^2=\\gamma^2m^2V^2c^2.",
+      true
+    ],
+    [
+      "E^2-p^2c^2=\\gamma^2m^2c^2-\\gamma^2m^2V^2c^2\n=\\gamma^2m^2c^2-(c^2-V^2).",
+      true
+    ],
+    [
+      "\\gamma^2=\\frac1{1-\\frac{V^2}{c^2}}=\\frac{c^2}{c^2-V^2}.",
+      true
+    ],
+    [
+      "E^2=p^2c^2+m^2c^4.",
+      true
+    ],
+    [
+      "E=\\sqrt{p^2c^2+m^2c^4}.",
+      true
+    ],
+    [
+      "E=pc.",
+      true
+    ],
+    [
+      "E_0=mc^2",
+      false
+    ],
+    [
+      "\\begin{aligned}\nE&=K+E_0=K+mc^2,\\\\\n(K+mc^2)^2&=p^2c^2+m^2c^4,\\\\\nK^2+2Kmc^2&=p^2c^2.\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\boxed{pc=\\sqrt{K(K+2mc^2)}}.",
+      true
+    ],
+    [
+      "\\vec F=\\frac{d\\vec p}{dt}=\\frac{d}{dt}\\left(\\gamma m\\vec V\\right).",
+      true
+    ],
+    [
+      "\\begin{aligned}\n\\vec F&=m\\frac{d(\\gamma\\vec V)}{dt}\n=m\\left(\\gamma\\frac{d\\vec V}{dt}+\\vec V\\frac{d\\gamma}{dt}\\right)\\\\\n&=m\\left(\\gamma\\vec a+\\vec V\\frac{d\\gamma}{dt}\\right).\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\begin{aligned}\n\\frac{d\\gamma}{dt}\n&=-\\frac12\\left(1-\\frac{V^2}{c^2}\\right)^{-\\frac32}\n\\cdot\\left(-\\frac{2V}{c^2}\\cdot\\frac{dV}{dt}\\right)\\\\\n&=\\frac{Va_{\\parallel}}{c^2}\\cdot\\left(1-\\frac{V^2}{c^2}\\right)^{-\\frac32}\\\\\n&=\\gamma^3\\cdot\\frac{\\vec V\\cdot\\vec a}{c^2}.\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\vec F=m\\gamma\\vec a+m\\vec V\\gamma^3\\cdot\\frac{\\vec V\\vec a}{c^2},\n\\qquad\n\\vec a=\\vec a_{\\parallel}+\\vec a_{\\perp}.",
+      true
+    ],
+    [
+      "(\\vec a_{\\perp},\\vec V)=0",
+      false
+    ],
+    [
+      "\\underline{\\vec F_{\\perp}=\\gamma m\\vec a_{\\perp}}.",
+      true
+    ],
+    [
+      "\\vec F_{\\parallel}=m\\gamma\\vec a_{\\parallel}\n+m\\gamma^3\\frac{V^2a_{\\parallel}}{c^2}\n=m\\gamma a_{\\parallel}\\left(1+\\gamma^2\\frac{V^2}{c^2}\\right).",
+      true
+    ],
+    [
+      "\\gamma^2=\\dfrac1{1-\\frac{V^2}{c^2}}",
+      false
+    ],
+    [
+      "1+\\gamma^2\\dfrac{V^2}{c^2}=\\gamma^2",
+      false
+    ],
+    [
+      "\\underline{F_{\\parallel}=\\gamma^3ma_{\\parallel}}.",
+      true
+    ],
+    [
+      "1,2,\\ldots,n",
+      false
+    ],
+    [
+      "1',2',\\ldots,k'",
+      false
+    ],
+    [
+      "\\sum E_{\\text{до}}=\\sum E_{\\text{после}},",
+      true
+    ],
+    [
+      "\\sum\\vec p_{\\text{до}}=\\sum\\vec p_{\\text{после}}.",
+      true
+    ],
+    [
+      "E_i=\\sqrt{p_i^2c^2+m_i^2c^4}.",
+      true
+    ],
+    [
+      "\\sum_i\\sqrt{p_i^2c^2+m_i^2c^4}\n=\\sum_j\\sqrt{p_j^{\\prime 2}c^2+m_j^{\\prime 2}c^4}.",
+      true
+    ],
+    [
+      "\\sum K_{\\text{до}}=\\sum K_{\\text{после}}.",
+      true
+    ],
+    [
+      "E^2-p^2c^2=m^2c^4",
+      false
+    ],
+    [
+      "E_\\Sigma=\\sum_i E_i,\\qquad\n\\vec P_\\Sigma=\\sum_i\\vec p_i.",
+      true
+    ],
+    [
+      "M^2c^4=E_\\Sigma^2-c^2\\cdot\\vec P_\\Sigma.",
+      true
+    ],
+    [
+      "\\vec P_\\Sigma=0",
+      false
+    ],
+    [
+      "E_\\Sigma=Mc^2.",
+      true
+    ],
+    [
+      "\\vec P_{\\text{СЦИ}}=0\\Rightarrow\\vec E_{\\text{СЦИ}}=Mc^2.",
+      true
+    ],
+    [
+      "\\vec V_{\\text{СЦИ}}=c^2\\frac{\\vec P_\\Sigma}{E_\\Sigma},",
+      true
+    ],
+    [
+      "\\vec P_\\Sigma",
+      false
+    ],
+    [
+      "E_\\Sigma",
+      false
+    ]
+  ]
+}

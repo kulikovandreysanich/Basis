@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" width="380" height="205" role="img"><title>Траектория над поверхностью</title>
+<rect width="380" height="205" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="66" cy="47" rx="7" ry="7" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M73 47L152 47" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M152 47L144.54 49.89 144.54 44.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="120" y="35" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M115 19L126 19" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M126 19L122.27 20.45 122.27 17.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M77 47 Q285 47 302 159" stroke="#253f64" stroke-width="1.4" fill="none" stroke-dasharray="7 7"/>
+<path d="M297 35L297 79" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M297 79L294.11 71.54 299.89 71.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="268" y="52" fill="#253f64" font-size="17" text-anchor="middle">g</text>
+<path d="M263 36L274 36" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M274 36L270.27 37.45 270.27 34.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M30 160L352 160" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M56 160L45 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M82 160L71 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M108 160L97 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M134 160L123 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M160 160L149 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M186 160L175 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M212 160L201 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M238 160L227 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M264 160L253 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M290 160L279 171" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M316 160L305 171" stroke="#657486" stroke-width="1" fill="none"/>
+</g></svg>

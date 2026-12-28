@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="320" height="169" viewBox="0 0 320 169"><title>Система материальных точек</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="56" cy="76" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="145" cy="40" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="111" cy="122" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="203" cy="86" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M203 86L261 48" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="41" y="94" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="166" y="36" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="112" y="146" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">mᵢ</text>
+<text x="219" y="107" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">mⱼ</text>
+<text x="276" y="44" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">Vⱼ</text>
+</g></svg>

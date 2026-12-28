@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="337" height="198" viewBox="0 0 337 198"><title>Скорости поступательного и вращательного движения</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M25 167L311 167" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="143" cy="102" rx="65" ry="65" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="143" cy="102" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="143" cy="37" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M143 37L230 37" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M143 102L189 102" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="256" y="38" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">Vвр</text>
+<text x="171" y="126" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">Vп</text>
+</g></svg>

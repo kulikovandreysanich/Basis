@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 322" width="519" height="322" role="img"><title>Перигелий и апогей</title>
+<rect width="519" height="322" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="216" cy="121" rx="165" ry="85" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M51 121L381 121" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M216 36L216 206" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M107 121L216 36" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<ellipse cx="51" cy="121" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="107" cy="121" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="381" cy="121" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="216" cy="36" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="171" y="94" fill="#253f64" font-size="16" text-anchor="middle">a</text>
+<text x="230" y="88" fill="#253f64" font-size="16" text-anchor="middle">b</text>
+<text x="162" y="146" fill="#253f64" font-size="16" text-anchor="middle">c</text>
+<text x="29" y="126" fill="#253f64" font-size="16" text-anchor="middle">П</text>
+<text x="397" y="126" fill="#253f64" font-size="16" text-anchor="middle">А</text>
+<path d="M51 121L51 290" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M51 290L48.11 282.54 53.89 282.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M381 121L381 80" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M381 80L383.89 87.46 378.11 87.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M216 36L444 36" stroke="#657486" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+<path d="M216 206L444 206" stroke="#657486" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+<path d="M436 36L436 206" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M436 206L433.83 200.41 438.17 200.41Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M436 36L438.17 41.59 433.83 41.59Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="467" y="125" fill="#253f64" font-size="16" text-anchor="middle">2b</text>
+<path d="M107 121L107 206" stroke="#657486" stroke-width="1.1" fill="none"/>
+<path d="M381 121L381 266" stroke="#657486" stroke-width="1.1" fill="none"/>
+<path d="M51 206L107 206" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M107 206L101.41 208.17 101.41 203.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M51 206L56.59 203.83 56.59 208.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="81" y="228" fill="#253f64" font-size="16" text-anchor="middle">r₁</text>
+<path d="M107 206L381 206" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M381 206L375.41 208.17 375.41 203.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M107 206L112.59 203.83 112.59 208.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="258" y="228" fill="#253f64" font-size="16" text-anchor="middle">r₂</text>
+<path d="M51 266L381 266" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M381 266L375.41 268.17 375.41 263.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M51 266L56.59 263.83 56.59 268.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="216" y="255" fill="#253f64" font-size="16" text-anchor="middle">2a</text>
+</g></svg>

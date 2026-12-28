@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 290" width="375" height="290" role="img"><title>Составляющие скорости</title>
+<rect width="375" height="290" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M21 42 C109 56 144 64 197 98 S295 169 347 208" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M78 249L144 68" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M78 249L197 98" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M197 98L194.66 105.65 190.11 102.07Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="78" cy="249" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="197" cy="98" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M102.28 182.28A71 71 0 0 1 121.71 193.05" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<text x="128" y="172" fill="#253f64" font-size="16" text-anchor="middle">φ</text>
+<path d="M197 98L249 30" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M249 30L246.77 37.68 242.17 34.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="218" y="42" fill="#253f64" font-size="17" text-anchor="middle">Vᵣ</text>
+<path d="M209 26L220 26" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M220 26L216.27 27.45 216.27 24.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M197 98L295 189" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M295 189L287.57 186.04 291.50 181.80Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="231" y="161" fill="#253f64" font-size="17" text-anchor="middle">Vφ</text>
+<path d="M222 145L233 145" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M233 145L229.27 146.45 229.27 143.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M197 98L326 131" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M326 131L318.06 131.95 319.49 126.35Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="297" y="107" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M292 91L303 91" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M303 91L299.27 92.45 299.27 89.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+</g></svg>

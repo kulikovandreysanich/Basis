@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="330" height="174" viewBox="0 0 330 174"><title>Лабораторная система отсчёта</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M69 104L84 47" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M208 51L283 51" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="69" cy="104" rx="5" ry="5" stroke="#22334b" stroke-width="1.7" fill="#fff"/>
+<ellipse cx="208" cy="51" rx="5" ry="5" stroke="#22334b" stroke-width="1.7" fill="#fff"/>
+<text x="55" y="52" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁</text>
+<text x="67" y="131" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="224" y="77" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="275" y="36" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂</text>
+<text x="163" y="144" font-family="DejaVu Serif,serif" font-style="normal" font-size="17" fill="#22334b" text-anchor="middle">ЛСО</text>
+</g></svg>

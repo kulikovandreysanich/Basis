@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="370" height="267" viewBox="0 0 370 267"><title>Векторная диаграмма</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="243" cy="131" rx="99" ry="99" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="243" cy="131" rx="69" ry="69" stroke="#758398" stroke-width="1.7" fill="none"/>
+<path d="M37 131L243 131" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<path d="M37 131L276 70" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M37 131L196 218" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M243 131L312 131" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M243 131L144 131" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M243 131L276 70" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M243 131L196 218" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="37" cy="131" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="243" cy="131" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<text x="31" y="154" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">uₘ</text>
+<text x="100" y="95" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁′</text>
+<text x="92" y="194" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂′</text>
+<text x="204" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="16" fill="#22334b" text-anchor="middle">Vцм</text>
+<text x="188" y="123" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₂</text>
+<text x="285" y="121" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₁</text>
+<text x="273" y="56" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₁′</text>
+<text x="192" y="244" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">u₂′</text>
+</g></svg>

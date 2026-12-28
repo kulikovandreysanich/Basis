@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="397" height="192" viewBox="0 0 397 192"><title>Силы взаимодействия и окружность</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 95L170 95" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="70" cy="95" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="170" cy="95" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M70 95L22 95" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M170 95L218 95" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="47" y="78" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">F₁₂</text>
+<text x="192" y="78" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">F₂₁</text>
+<text x="71" y="119" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">1</text>
+<text x="171" y="119" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">2</text>
+<ellipse cx="302" cy="95" rx="62" ry="62" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<path d="M240 95L364 95" stroke="#22334b" stroke-width="1.5" fill="none" marker-end="url(#a0)"/>
+<path d="M240 95 A62 62 0 0 1 267 44" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M294 33.5 A62 62 0 0 1 325 37" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="304" y="82" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">r</text>
+<text x="228" y="90" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">+</text>
+<text x="229" y="112" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">−</text>
+<text x="378" y="104" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">q₊</text>
+</g></svg>

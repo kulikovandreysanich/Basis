@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 350" width="460" height="350" role="img" aria-labelledby="title"><title id="title">Скатывание по наклонной плоскости</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M51 73 L426 323 H51" class=""/>
+<path d="M385 323 A41 41 0 0 1 392 301" class=""/>
+<text x="355" y="312" class="">α</text>
+<ellipse cx="241" cy="113" rx="72" ry="72" transform="rotate(0 241 113)" class="shade"/>
+<ellipse cx="241" cy="113" rx="2.7" ry="2.7" transform="rotate(0 241 113)" class="a f1"/>
+<text x="216" y="111" class="">O</text>
+<text x="253" y="105" class="caption">ц.м.</text>
+<ellipse cx="201" cy="173" rx="2.7" ry="2.7" transform="rotate(0 201 173)" class="a f1"/>
+<text x="175" y="195" class="">A</text>
+<path d="M201 173L103 108" class="a" marker-end="url(#m1)"/>
+<path d="M93 60L107 60" class="light"/>
+<path d="M103 57l4 3-4 3" class="light"/>
+<text x="93" y="77" class="b">F<tspan dy="5" class="sub">тр</tspan></text>
+<path d="M201 173L298 27" class="a" marker-end="url(#m1)"/>
+<path d="M306 17L320 17" class="light"/>
+<path d="M316 14l4 3-4 3" class="light"/>
+<text x="306" y="34" class="b">N</text>
+<path d="M241 113L241 257" class="a" marker-end="url(#m1)"/>
+<text x="249" y="258" class="b">m</text>
+<path d="M266 241L280 241" class="light"/>
+<path d="M276 238l4 3-4 3" class="light"/>
+<text x="266" y="258" class="b">g</text>
+<path d="M241 113L313 113" class="" marker-end="url(#m0)"/>
+<text x="272" y="139" class="">R</text>
+<path d="M191 166 l7-10 10 7" class="light"/>
+<path d="M241 149 A36 36 0 0 1 221 143" class="light"/>
+</svg>

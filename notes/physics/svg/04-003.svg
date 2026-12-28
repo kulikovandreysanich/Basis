@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="320" height="225" viewBox="0 0 320 225"><title>Формула Торричелли</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M78 29 V177 H204V165 M204 161V29" stroke="#22334b" stroke-width="2.1" fill="none"/>
+<path d="M79 54H203V175H79Z" stroke="#edf6fd" stroke-width="0.4" fill="#edf6fd"/>
+<path d="M79 54L203 54" stroke="#295a91" stroke-width="1.7" fill="none"/>
+<path d="M56 54L56 176" stroke="#758398" stroke-width="1.35" fill="none" marker-end="url(#a2)" marker-start="url(#a2)"/>
+<path d="M204 167L289 167" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M204 173Q220 177 260 171M204 161Q222 156 258 163" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M100 71L112 71" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M163 86L175 86" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M121 102L133 102" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M171 134L183 134" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M92 125L104 125" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M122 153L134 153" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M142 123L154 123" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<path d="M108 85L120 85" stroke="#295a91" stroke-width="1.1" fill="none"/>
+<text x="36" y="121" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">h</text>
+<text x="129" y="42" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₀</text>
+<text x="180" y="42" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₀</text>
+<text x="221" y="194" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S₁</text>
+<text x="278" y="194" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₀</text>
+<text x="240" y="146" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">v ?</text>
+</g></svg>

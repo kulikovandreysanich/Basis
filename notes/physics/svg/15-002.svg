@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 641 187" width="641" height="187" role="img" aria-labelledby="title">
+<title id="title">Релятивистское сокращение длины</title>
+<style>text{fill:#525e6e;font:italic 18px Georgia,"DejaVu Serif",serif}.sm{font-size:14px}.lab{font-style:normal;font-family:"DejaVu Sans",sans-serif;font-size:15px}path,circle,ellipse,rect{stroke:#697586;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;fill:none}.a{stroke:#487dae;stroke-width:2.2}.d{stroke-dasharray:5 5}.f{fill:#487dae22}.pt{stroke:#487dae;fill:#487dae}.v{marker-end:url(#v)}.w{marker-end:url(#w)}.aa{fill:#487dae}.gg{fill:#697586}@media(prefers-color-scheme:dark){text{fill:#c3c9d3}path,circle,ellipse,rect{stroke:#929baa}.a,.pt{stroke:#a8ceff}.pt,.aa{fill:#a8ceff}.gg{fill:#929baa}}</style>
+<defs><marker id="w" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse"><polygon points="0 1 10 5 0 9 2 5" class="gg"/></marker><marker id="v" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse"><polygon points="0 1 10 5 0 9 2 5" class="aa"/></marker></defs>
+<path d="M37 130L37 23" class="w"/>
+<path d="M37 130L206 130" class="w"/>
+<path d="M37 130L117 130" class="a"/>
+<circle cx="37" cy="130" r="3.5" class="pt"/>
+<circle cx="117" cy="130" r="3.5" class="pt"/>
+<text x="10" y="46">K</text>
+<text x="194" y="155">x</text>
+<text x="26" y="157">x₁</text>
+<text x="111" y="157">x₂</text>
+<text x="73" y="166">l₀</text>
+<path d="M249 130L249 23" class="w"/>
+<path d="M249 130L416 130" class="w"/>
+<text x="260" y="32">K′</text>
+<text x="405" y="155">x′</text>
+<text x="238" y="155">O′</text>
+<path d="M275 72L321 72" class="a v"/>
+<text x="332" y="79">V</text>
+<path d="M481 130L481 23" class="w"/>
+<path d="M481 130L619 130" class="w"/>
+<text x="447" y="32">K′</text>
+<path d="M481 130L563 130" class="a"/>
+<circle cx="481" cy="130" r="3.5" class="pt"/>
+<circle cx="563" cy="130" r="3.5" class="pt"/>
+<text x="518" y="157">L</text>
+<path d="M515 78L440 78" class="a v"/>
+<text x="523" y="82">V</text>
+</svg>

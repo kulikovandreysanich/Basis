@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 280" width="295" height="280" role="img" aria-labelledby="title"><title id="title">Разложение радиус-вектора</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M167 53 C100 60 57 101 80 165 Q103 212 179 202 Q236 191 222 116 Q216 36 167 53Z" class="shade"/>
+<path d="M140 263L140 19" class="" marker-end="url(#m0)"/>
+<text x="149" y="29" class="">z</text>
+<ellipse cx="140" cy="222" rx="2.7" ry="2.7" transform="rotate(0 140 222)" class="a f1"/>
+<text x="117" y="244" class="">O</text>
+<path d="M140 222L194 130" class="a" marker-end="url(#m1)"/>
+<path d="M177 182L191 182" class="light"/>
+<path d="M187 179l4 3-4 3" class="light"/>
+<text x="177" y="199" class="b">r</text>
+<path d="M140 130L194 130" class="" marker-end="url(#m0)"/>
+<path d="M152 97L166 97" class="light"/>
+<path d="M162 94l4 3-4 3" class="light"/>
+<text x="152" y="114" class="b">r<tspan dy="5" class="sub">⊥</tspan></text>
+<ellipse cx="194" cy="130" rx="2.7" ry="2.7" transform="rotate(0 194 130)" class="a f1"/>
+<text x="233" y="129" class="">M</text>
+</svg>

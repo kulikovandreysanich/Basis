@@ -1,0 +1,621 @@
+{
+  "n": 4,
+  "title": "Функции и предел функции",
+  "html": "<p>Фото 28–35</p>\n<h2 id=\"sec0\">IV.1. Функции</h2>\n<p><strong>Определение.</strong> EQBASIS00000END, EQBASIS00001END; EQBASIS00002END — область определения; множество значений (образ) EQBASIS00003END. Способы задания: формулой (например, EQBASIS00004END), графически (EQBASIS00005END), таблично, параметрически, посредством обратной или неявной функции.</p>\n<p><strong>Определение (сужение).</strong> Если EQBASIS00006END, то EQBASIS00007END, то есть EQBASIS00008END при EQBASIS00009END. Пример: EQBASIS00010END на EQBASIS00011END и та же формула на EQBASIS00012END; графики — парабола и её правая ветвь. Также EQBASIS00013END.</p>\n<p><strong>Определение (сложная функция).</strong> При EQBASIS00014END определена композиция EQBASIS00015END при EQBASIS00016END.</p>\n<p><img alt=\"Функция и её сужение\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+PHRpdGxlIGlkPSJ0Ij7QpNGD0L3QutGG0LjRjyDQuCDQtdGRINGB0YPQttC10L3QuNC1PC90aXRsZT48c3R5bGU+cGF0aCxjaXJjbGV7c3Ryb2tlLXdpZHRoOjIuMn10ZXh0e2ZvbnQ6MTRweCBzeXN0ZW0tdWk7ZmlsbDpjdXJyZW50Q29sb3I7c3Ryb2tlOm5vbmV9PC9zdHlsZT48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM2NTlmZTIiPjxwYXRoIGQ9Ik0yMCA5MEgxNzAgTTk1IDE1VjExMCBNNDUgMjggUTk1IDE1MiAxNDUgMjggTTIxMCA5MEgzNjAgTTI3MCAxNVYxMTAgTTI3MCA5MCBRMjk1IDkwIDMyMiAyOCIvPjx0ZXh0IHg9IjMwIiB5PSIxMzUiPnkgPSB4wrIg0L3QsCDihJ08L3RleHQ+PHRleHQgeD0iMjEwIiB5PSIxMzUiPnkgPSB4wrIg0L3QsCBbMCwgK+KInik8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n<p><em>Функция и её сужение</em></p>\n<h2 id=\"sec1\">IV.2. Предел функции</h2>\n<p><strong>Определение.</strong> Проколотая окрестность фиксированной точки: EQBASIS00017END; для бесконечности EQBASIS00018END.</p>\n<p><strong>Определение предела (Коши).</strong> Пусть EQBASIS00019END при некотором EQBASIS00020END. Тогда EQBASIS00021END, если\nEQBASIS00022END</p>\n<p><strong>Определение.</strong> Последовательность EQBASIS00023END называется последовательностью Гейне точки EQBASIS00024END, если EQBASIS00025END при каждом EQBASIS00026END и EQBASIS00027END.</p>\n<p><strong>Определение предела (Гейне).</strong> EQBASIS00028END — предел EQBASIS00029END в точке EQBASIS00030END, если для каждой последовательности Гейне этой точки, состоящей из элементов EQBASIS00031END, выполняется EQBASIS00032END.</p>\n<p><strong>Теорема.</strong> Определения Коши и Гейне эквивалентны.</p>\n<p><strong>Доказательство, Коши EQBASIS00033END Гейне.</strong> Для данного EQBASIS00034END выбираем EQBASIS00035END по определению Коши. Поскольку EQBASIS00036END и EQBASIS00037END, при всех достаточно больших EQBASIS00038END имеем EQBASIS00039END; тогда EQBASIS00040END.</p>\n<p><img alt=\"Проколотая окрестность и окрестность в утверждении о пределе\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+PHRpdGxlIGlkPSJ0Ij7Qn9GA0L7QutC+0LvQvtGC0LDRjyDQvtC60YDQtdGB0YLQvdC+0YHRgtGMINC4INC+0LrRgNC10YHRgtC90L7RgdGC0Ywg0LIg0YPRgtCy0LXRgNC20LTQtdC90LjQuCDQviDQv9GA0LXQtNC10LvQtTwvdGl0bGU+PHN0eWxlPnBhdGgsY2lyY2xle3N0cm9rZS13aWR0aDoyLjJ9dGV4dHtmb250OjE0cHggc3lzdGVtLXVpO2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfTwvc3R5bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjU5ZmUyIj48cGF0aCBzdHJva2U9IiM5OTkiIGQ9Ik0yOCA2NUgzNTUgTTk5IDUxVjc5IE0yODMgNTFWNzkgTTI4IDExNUgzNTUiLz48cGF0aCBkPSJNOTkgNjVIMjgzIE05OSAxMTVIMjgzIi8+PGNpcmNsZSBmaWxsPSJ3aGl0ZSIgY3g9IjE5MSIgY3k9IjY1IiByPSI1Ii8+PGNpcmNsZSBmaWxsPSJ3aGl0ZSIgY3g9IjE5MSIgY3k9IjExNSIgcj0iNSIvPjx0ZXh0IHg9Ijc4IiB5PSI0OCI+eOKCgCDiiJIgzrQ8L3RleHQ+PHRleHQgeD0iMTg0IiB5PSI0OCI+eOKCgDwvdGV4dD48dGV4dCB4PSIyNjUiIHk9IjQ4Ij544oKAICsgzrQ8L3RleHQ+PHRleHQgeD0iMTAyIiB5PSIxMDQiPtGC0L7Rh9C60Lgg0L7QutGA0LXRgdGC0L3QvtGB0YLQuCwg0LrRgNC+0LzQtSB44oKAPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p><em>Проколотая окрестность и окрестность в утверждении о пределе</em></p>\n<p><strong>Доказательство, Гейне EQBASIS00041END Коши.</strong> Предположим, что условие Коши ложно: существует EQBASIS00042END, для которого в каждой проколотой окрестности найдётся точка EQBASIS00043END с EQBASIS00044END. Выберем EQBASIS00045END в исходной окрестности и затем EQBASIS00046END в проколотой окрестности радиуса EQBASIS00047END так, чтобы EQBASIS00048END. Имеем EQBASIS00049END, но EQBASIS00050END не стремится к EQBASIS00051END; противоречие с определением Гейне.</p>\n<p><strong>Пример (02.10).</strong> EQBASIS00052END при EQBASIS00053END, EQBASIS00054END. Тогда EQBASIS00055END.</p>\n<p><strong>Лемма.</strong> Если предел существует, он единственен (можно доказать по Гейне).</p>\n<p><strong>Лемма.</strong> Конечный предел EQBASIS00056END существует и равен EQBASIS00057END тогда и только тогда, когда для каждого EQBASIS00058END все точки некоторой проколотой окрестности EQBASIS00059END удовлетворяют EQBASIS00060END. Возможны и другие решения этого неравенства.</p>\n<h2 id=\"sec2\">IV.3. Критерий Коши для функций</h2>\n<p><strong>Теорема.</strong> При условиях определения Коши функция имеет конечный предел в EQBASIS00061END тогда и только тогда, когда\nEQBASIS00062END</p>\n<p><strong>Доказательство.</strong> Если предел равен EQBASIS00063END, берём окрестность, в которой EQBASIS00064END, и применяем неравенство треугольника. Обратно, для любой последовательности Гейне EQBASIS00065END последовательность EQBASIS00066END фундаментальна по условию и, следовательно, сходится. Для двух последовательностей Гейне составим третью, чередуя их члены. Она также является последовательностью Гейне; образы её членов сходятся. Значит, пределы двух исходных подпоследовательностей образов совпадают.</p>\n<p>Так как предел не зависит от выбора последовательности, выполняется определение Гейне.</p>\n<h2 id=\"sec3\">IV.4. Предел функции по множеству</h2>\n<p><strong>Определение.</strong> Точка EQBASIS00067END называется предельной точкой множества EQBASIS00068END, если существует последовательность Гейне точки EQBASIS00069END, состоящая из точек EQBASIS00070END. В расширенной прямой для EQBASIS00071END единственная предельная точка — EQBASIS00072END.</p>\n<p><strong>Определение (Коши).</strong> Пусть EQBASIS00073END — предельная точка EQBASIS00074END. Предел EQBASIS00075END по EQBASIS00076END означает\nEQBASIS00077END</p>\n<p><strong>Определение (Гейне).</strong> Для всякой последовательности Гейне EQBASIS00078END должно выполняться EQBASIS00079END с одним и тем же EQBASIS00080END.</p>\n<p><strong>Лемма.</strong> Определения Коши и Гейне равносильны.</p>\n<p><strong>Пример.</strong> Функция Дирихле EQBASIS00081END при EQBASIS00082END, EQBASIS00083END при EQBASIS00084END. Предел по рациональным равен EQBASIS00085END, по иррациональным — EQBASIS00086END.</p>\n<p><strong>Определение (предел слева).</strong> Пусть EQBASIS00087END и EQBASIS00088END. Тогда EQBASIS00089END — предел при EQBASIS00090END по множеству EQBASIS00091END.</p>\n<p>Предел справа EQBASIS00092END берётся по EQBASIS00093END. Обозначения: EQBASIS00094END и EQBASIS00095END. Например, для EQBASIS00096END при EQBASIS00097END и EQBASIS00098END при EQBASIS00099END имеем EQBASIS00100END, EQBASIS00101END.</p>\n<p><strong>Теорема.</strong> EQBASIS00102END тогда и только тогда, когда оба односторонних предела существуют и равны EQBASIS00103END.</p>\n<h2 id=\"sec4\">IV.5. Монотонные функции</h2>\n<p><strong>Определение.</strong> При EQBASIS00104END, EQBASIS00105END для возрастающей функции EQBASIS00106END, для неубывающей EQBASIS00107END. Убывание и невозрастание задаются противоположными знаками. Все четыре случая называют монотонностью. Пример: EQBASIS00108END строго возрастает на EQBASIS00109END и строго убывает на EQBASIS00110END.</p>\n<p><strong>Лемма (монотонность и арифметические операции).</strong> Если EQBASIS00111END на EQBASIS00112END имеют один тип монотонности, то EQBASIS00113END имеет тот же тип. При EQBASIS00114END произведение монотонно в том же направлении (для строгой монотонности нужно исключить вырождение). Если EQBASIS00115END сохраняет ненулевой знак, то EQBASIS00116END имеет противоположное направление монотонности; EQBASIS00117END также меняет направление. Для композиции EQBASIS00118END требуется EQBASIS00119END: одинаковые направления дают неубывание, противоположные — невозрастание.</p>\n<p><img alt=\"Односторонние пределы ступеньки\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+PHRpdGxlIGlkPSJ0Ij7QntC00L3QvtGB0YLQvtGA0L7QvdC90LjQtSDQv9GA0LXQtNC10LvRiyDRgdGC0YPQv9C10L3RjNC60Lg8L3RpdGxlPjxzdHlsZT5wYXRoLGNpcmNsZXtzdHJva2Utd2lkdGg6Mi4yfXRleHR7Zm9udDoxNHB4IHN5c3RlbS11aTtmaWxsOmN1cnJlbnRDb2xvcjtzdHJva2U6bm9uZX08L3N0eWxlPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY1OWZlMiI+PHBhdGggZD0iTTMwIDkxSDE4NSBNMTg1IDQ4SDM1MCBNMTg1IDIyVjExNSIvPjxjaXJjbGUgY3g9IjE4NSIgY3k9IjkxIiByPSI0IiBmaWxsPSIjNjU5ZmUyIi8+PGNpcmNsZSBjeD0iMTg1IiBjeT0iNDgiIHI9IjQiIGZpbGw9IndoaXRlIi8+PHRleHQgeD0iOTUiIHk9IjEzNSI+aCgw4oiSMCkgPSAwOyBoKDArMCkgPSAxPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p><em>Односторонние пределы ступеньки</em></p>\n<h2 id=\"sec5\">Точные грани функции и односторонние пределы</h2>\n<p><strong>Определение.</strong> EQBASIS00120END, EQBASIS00121END. Если значение EQBASIS00122END достигается, то это максимум; если достигается EQBASIS00123END, то это минимум.</p>\n<p><strong>Теорема.</strong> Для неубывающей EQBASIS00124END справедливо EQBASIS00125END и EQBASIS00126END. Для невозрастающей функции слева — супремум, справа — инфимум. Пределы допускаются бесконечные. [Сверка: в строке о правом пределе неубывающей функции написано «inf»; из графика, формулировки для противоположного случая и доказательства следует «sup».]</p>\n<p><strong>Доказательство</strong> для неубывающей EQBASIS00127END при EQBASIS00128END и конечном EQBASIS00129END. Для любого EQBASIS00130END найдётся EQBASIS00131END, такой что EQBASIS00132END. При EQBASIS00133END имеем EQBASIS00134END. Можно взять EQBASIS00135END.</p>\n<p><img alt=\"Односторонние пределы монотонных функций\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+PHRpdGxlIGlkPSJ0Ij7QntC00L3QvtGB0YLQvtGA0L7QvdC90LjQtSDQv9GA0LXQtNC10LvRiyDQvNC+0L3QvtGC0L7QvdC90YvRhSDRhNGD0L3QutGG0LjQuTwvdGl0bGU+PHN0eWxlPnBhdGgsY2lyY2xle3N0cm9rZS13aWR0aDoyLjJ9dGV4dHtmb250OjE0cHggc3lzdGVtLXVpO2ZpbGw6Y3VycmVudENvbG9yO3N0cm9rZTpub25lfTwvc3R5bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjU5ZmUyIj48cGF0aCBzdHJva2U9IiM5OTkiIGQ9Ik0xNiAxMTlIMTc0IE0zNiAyNFYxMzAgTTIwMyAxMTlIMzYxIE0yMjUgMjRWMTMwIE02MSA2MlYxMTkgTTE1MSAzM1YxMTkgTTI0NSAzOFYxMTkgTTMzNiA4OFYxMTkiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwYXRoIGQ9Ik02MSA3NEM5MyA1NyAxMTQgNTggMTUxIDM0IE0yNDUgMzlDMjg2IDU2IDI5NCA3NSAzMzYgODgiLz48Y2lyY2xlIGZpbGw9IndoaXRlIiBjeD0iNjEiIGN5PSI3NCIgcj0iNCIvPjxjaXJjbGUgZmlsbD0id2hpdGUiIGN4PSIxNTEiIGN5PSIzNCIgcj0iNCIvPjxjaXJjbGUgZmlsbD0id2hpdGUiIGN4PSIyNDUiIGN5PSIzOSIgcj0iNCIvPjxjaXJjbGUgZmlsbD0id2hpdGUiIGN4PSIzMzYiIGN5PSI4OCIgcj0iNCIvPjx0ZXh0IHg9IjUzIiB5PSIxNDUiPmE8L3RleHQ+PHRleHQgeD0iMTQ4IiB5PSIxNDUiPmI8L3RleHQ+PHRleHQgeD0iMjQzIiB5PSIxNDUiPmE8L3RleHQ+PHRleHQgeD0iMzM1IiB5PSIxNDUiPmI8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n<p><em>Односторонние пределы монотонных функций</em></p>\n<h2 id=\"sec6\">IV.7. Свойства пределов функций</h2>\n<p>Пусть EQBASIS00136END, EQBASIS00137END.</p>\n<ol>\n<li>При EQBASIS00138END в некоторой проколотой окрестности EQBASIS00139END выполнено EQBASIS00140END.</li>\n<li>Если в такой окрестности EQBASIS00141END, то EQBASIS00142END.</li>\n<li>Если там же EQBASIS00143END и EQBASIS00144END, то EQBASIS00145END.</li>\n<li>EQBASIS00146END.</li>\n<li>EQBASIS00147END.</li>\n<li>EQBASIS00148END.</li>\n<li>При EQBASIS00149END имеем EQBASIS00150END.</li>\n</ol>\n",
+  "text": "Фото 28–35 IV.1. Функции Определение.  ,  ;   — область определения; множество значений (образ)  . Способы задания: формулой (например,  ), графически ( ), таблично, параметрически, посредством обратной или неявной функции. Определение (сужение). Если  , то  , то есть   при  . Пример:   на   и та же формула на  ; графики — парабола и её правая ветвь. Также  . Определение (сложная функция). При   определена композиция   при  . Функция и её сужение IV.2. Предел функции Определение. Проколотая окрестность фиксированной точки:  ; для бесконечности  . Определение предела (Коши). Пусть   при некотором  . Тогда  , если\n  Определение. Последовательность   называется последовательностью Гейне точки  , если   при каждом   и  . Определение предела (Гейне).   — предел   в точке  , если для каждой последовательности Гейне этой точки, состоящей из элементов  , выполняется  . Теорема. Определения Коши и Гейне эквивалентны. Доказательство, Коши   Гейне. Для данного   выбираем   по определению Коши. Поскольку   и  , при всех достаточно больших   имеем  ; тогда  . Проколотая окрестность и окрестность в утверждении о пределе Доказательство, Гейне   Коши. Предположим, что условие Коши ложно: существует  , для которого в каждой проколотой окрестности найдётся точка   с  . Выберем   в исходной окрестности и затем   в проколотой окрестности радиуса   так, чтобы  . Имеем  , но   не стремится к  ; противоречие с определением Гейне. Пример (02.10).   при  ,  . Тогда  . Лемма. Если предел существует, он единственен (можно доказать по Гейне). Лемма. Конечный предел   существует и равен   тогда и только тогда, когда для каждого   все точки некоторой проколотой окрестности   удовлетворяют  . Возможны и другие решения этого неравенства. IV.3. Критерий Коши для функций Теорема. При условиях определения Коши функция имеет конечный предел в   тогда и только тогда, когда\n  Доказательство. Если предел равен  , берём окрестность, в которой  , и применяем неравенство треугольника. Обратно, для любой последовательности Гейне   последовательность   фундаментальна по условию и, следовательно, сходится. Для двух последовательностей Гейне составим третью, чередуя их члены. Она также является последовательностью Гейне; образы её членов сходятся. Значит, пределы двух исходных подпоследовательностей образов совпадают. Так как предел не зависит от выбора последовательности, выполняется определение Гейне. IV.4. Предел функции по множеству Определение. Точка   называется предельной точкой множества  , если существует последовательность Гейне точки  , состоящая из точек  . В расширенной прямой для   единственная предельная точка —  . Определение (Коши). Пусть   — предельная точка  . Предел   по   означает\n  Определение (Гейне). Для всякой последовательности Гейне   должно выполняться   с одним и тем же  . Лемма. Определения Коши и Гейне равносильны. Пример. Функция Дирихле   при  ,   при  . Предел по рациональным равен  , по иррациональным —  . Определение (предел слева). Пусть   и  . Тогда   — предел при   по множеству  . Предел справа   берётся по  . Обозначения:   и  . Например, для   при   и   при   имеем  ,  . Теорема.   тогда и только тогда, когда оба односторонних предела существуют и равны  . IV.5. Монотонные функции Определение. При  ,   для возрастающей функции  , для неубывающей  . Убывание и невозрастание задаются противоположными знаками. Все четыре случая называют монотонностью. Пример:   строго возрастает на   и строго убывает на  . Лемма (монотонность и арифметические операции). Если   на   имеют один тип монотонности, то   имеет тот же тип. При   произведение монотонно в том же направлении (для строгой монотонности нужно исключить вырождение). Если   сохраняет ненулевой знак, то   имеет противоположное направление монотонности;   также меняет направление. Для композиции   требуется  : одинаковые направления дают неубывание, противоположные — невозрастание. Односторонние пределы ступеньки Точные грани функции и односторонние пределы Определение.  ,  . Если значение   достигается, то это максимум; если достигается  , то это минимум. Теорема. Для неубывающей   справедливо   и  . Для невозрастающей функции слева — супремум, справа — инфимум. Пределы допускаются бесконечные. [Сверка: в строке о правом пределе неубывающей функции написано «inf»; из графика, формулировки для противоположного случая и доказательства следует «sup».] Доказательство для неубывающей   при   и конечном  . Для любого   найдётся  , такой что  . При   имеем  . Можно взять  . Односторонние пределы монотонных функций IV.7. Свойства пределов функций Пусть  ,  . При   в некоторой проколотой окрестности   выполнено  . Если в такой окрестности  , то  . Если там же   и  , то  .  .  .  . При   имеем  .",
+  "toc": [
+    "IV.1. Функции",
+    "IV.2. Предел функции",
+    "IV.3. Критерий Коши для функций",
+    "IV.4. Предел функции по множеству",
+    "IV.5. Монотонные функции",
+    "Точные грани функции и односторонние пределы",
+    "IV.7. Свойства пределов функций"
+  ],
+  "eq": [
+    [
+      "f:X\\to Y",
+      false
+    ],
+    [
+      "X,Y\\subset\\mathbb R",
+      false
+    ],
+    [
+      "X=D(f)",
+      false
+    ],
+    [
+      "\\operatorname{Im} f=\\{f(x):x\\in D(f)\\}",
+      false
+    ],
+    [
+      "y=\\sin x",
+      false
+    ],
+    [
+      "\\operatorname{Gr}(f)=\\{(x,f(x))\\in\\mathbb R^2:x\\in D(f)\\}",
+      false
+    ],
+    [
+      "X_1\\subset D(f)",
+      false
+    ],
+    [
+      "f_1=f|_{X_1}",
+      false
+    ],
+    [
+      "f_1(x)=f(x)",
+      false
+    ],
+    [
+      "x\\in X_1",
+      false
+    ],
+    [
+      "f(x)=x^2",
+      false
+    ],
+    [
+      "\\mathbb R",
+      false
+    ],
+    [
+      "[0,+\\infty)",
+      false
+    ],
+    [
+      "\\sin:\\mathbb R\\to[-1,1]",
+      false
+    ],
+    [
+      "\\operatorname{Im}f\\subset D(g)",
+      false
+    ],
+    [
+      "h(x)=g(f(x))=(g\\circ f)(x)",
+      false
+    ],
+    [
+      "x\\in D(f)",
+      false
+    ],
+    [
+      "\\mathring U_\\varepsilon(x_0)=U_\\varepsilon(x_0)\\setminus\\{x_0\\}",
+      false
+    ],
+    [
+      "\\mathring U_\\varepsilon(+\\infty)=U_\\varepsilon(+\\infty)",
+      false
+    ],
+    [
+      "\\mathring U_{\\delta_0}(x_0)\\subset D(f)",
+      false
+    ],
+    [
+      "\\delta_0>0",
+      false
+    ],
+    [
+      "A=\\lim_{x\\to x_0}f(x)",
+      false
+    ],
+    [
+      "\\forall\\varepsilon>0\\ \\exists\\delta\\in(0,\\delta_0)\\ \\forall x\\in\\mathring U_\\delta(x_0): f(x)\\in U_\\varepsilon(A).",
+      true
+    ],
+    [
+      "(x_n)",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "x_n\\ne x_0",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "x_n\\to x_0",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "D(f)",
+      false
+    ],
+    [
+      "f(x_n)\\to A",
+      false
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "\\delta",
+      false
+    ],
+    [
+      "x_n\\to x_0",
+      false
+    ],
+    [
+      "x_n\\ne x_0",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "x_n\\in\\mathring U_\\delta(x_0)",
+      false
+    ],
+    [
+      "f(x_n)\\in U_\\varepsilon(A)",
+      false
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\varepsilon>0",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "f(x)\\notin U_\\varepsilon(A)",
+      false
+    ],
+    [
+      "x_1",
+      false
+    ],
+    [
+      "x_n",
+      false
+    ],
+    [
+      "\\delta_n=|x_{n-1}-x_0|/2",
+      false
+    ],
+    [
+      "f(x_n)\\notin U_\\varepsilon(A)",
+      false
+    ],
+    [
+      "x_n\\to x_0",
+      false
+    ],
+    [
+      "f(x_n)",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "f(x)=0",
+      false
+    ],
+    [
+      "x\\ne0",
+      false
+    ],
+    [
+      "f(0)=1",
+      false
+    ],
+    [
+      "\\lim_{x\\to0}f(x)=0",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0}f(x)=a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "\\varepsilon>0",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "|f(x)-a|<\\varepsilon",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "\\forall\\varepsilon>0\\ \\exists\\delta\\in(0,\\delta_0)\\ \\forall x',x''\\in\\mathring U_\\delta(x_0):\\ |f(x')-f(x'')|<\\varepsilon.",
+      true
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "|f(x)-a|<\\varepsilon/2",
+      false
+    ],
+    [
+      "(x_n)",
+      false
+    ],
+    [
+      "(f(x_n))",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "X\\subset\\mathbb R",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "X=\\mathbb N",
+      false
+    ],
+    [
+      "+\\infty",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "X=D(f)",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "\\forall\\varepsilon>0\\ \\exists\\delta>0\\ \\forall x\\in \\mathring U_\\delta(x_0)\\cap X:\\ f(x)\\in U_\\varepsilon(a).",
+      true
+    ],
+    [
+      "(x_n)\\subset X",
+      false
+    ],
+    [
+      "\\lim f(x_n)=a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "D(x)=1",
+      false
+    ],
+    [
+      "x\\in\\mathbb Q",
+      false
+    ],
+    [
+      "D(x)=0",
+      false
+    ],
+    [
+      "x\\notin\\mathbb Q",
+      false
+    ],
+    [
+      "1",
+      false
+    ],
+    [
+      "0",
+      false
+    ],
+    [
+      "a<x_0<b",
+      false
+    ],
+    [
+      "(a,b)\\setminus\\{x_0\\}\\subset D(f)",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0-0}f(x)",
+      false
+    ],
+    [
+      "x\\to x_0",
+      false
+    ],
+    [
+      "(a,x_0)",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0+0}f(x)",
+      false
+    ],
+    [
+      "(x_0,b)",
+      false
+    ],
+    [
+      "f(x_0-0)",
+      false
+    ],
+    [
+      "f(x_0+0)",
+      false
+    ],
+    [
+      "h(x)=0",
+      false
+    ],
+    [
+      "x\\le0",
+      false
+    ],
+    [
+      "h(x)=1",
+      false
+    ],
+    [
+      "x>0",
+      false
+    ],
+    [
+      "h(0-0)=0",
+      false
+    ],
+    [
+      "h(0+0)=1",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0}f(x)=a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "x_1,x_2\\in X",
+      false
+    ],
+    [
+      "x_1<x_2",
+      false
+    ],
+    [
+      "f(x_1)<f(x_2)",
+      false
+    ],
+    [
+      "f(x_1)\\le f(x_2)",
+      false
+    ],
+    [
+      "\\sin x",
+      false
+    ],
+    [
+      "[-\\pi/2,\\pi/2]",
+      false
+    ],
+    [
+      "[\\pi/2,3\\pi/2]",
+      false
+    ],
+    [
+      "f,g",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "f+g",
+      false
+    ],
+    [
+      "f,g\\ge0",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "1/f",
+      false
+    ],
+    [
+      "-f",
+      false
+    ],
+    [
+      "g\\circ f",
+      false
+    ],
+    [
+      "\\operatorname{Im}f\\subset D(g)",
+      false
+    ],
+    [
+      "\\sup_X f=\\sup\\operatorname{Im}f",
+      false
+    ],
+    [
+      "\\inf_X f=\\inf\\operatorname{Im}f",
+      false
+    ],
+    [
+      "\\sup_X f",
+      false
+    ],
+    [
+      "\\inf_X f",
+      false
+    ],
+    [
+      "f:(a,b)\\to\\mathbb R",
+      false
+    ],
+    [
+      "f(a+0)=\\inf_{(a,b)}f",
+      false
+    ],
+    [
+      "f(b-0)=\\sup_{(a,b)}f",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "b\\in\\mathbb R",
+      false
+    ],
+    [
+      "M=\\sup f",
+      false
+    ],
+    [
+      "\\varepsilon>0",
+      false
+    ],
+    [
+      "x\\in(a,b)",
+      false
+    ],
+    [
+      "M-\\varepsilon<f(x)\\le M",
+      false
+    ],
+    [
+      "x'\\in(x,b)",
+      false
+    ],
+    [
+      "M-\\varepsilon<f(x)\\le f(x')\\le M",
+      false
+    ],
+    [
+      "\\delta=b-x",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0} f(x)=a\\in\\mathbb R",
+      false
+    ],
+    [
+      "\\lim_{x\\to x_0}g(x)=b\\in\\mathbb R",
+      false
+    ],
+    [
+      "a<b",
+      false
+    ],
+    [
+      "x_0",
+      false
+    ],
+    [
+      "f<g",
+      false
+    ],
+    [
+      "f\\le g",
+      false
+    ],
+    [
+      "a\\le b",
+      false
+    ],
+    [
+      "f\\le h\\le g",
+      false
+    ],
+    [
+      "a=b",
+      false
+    ],
+    [
+      "\\lim h=a",
+      false
+    ],
+    [
+      "\\lim |f(x)|=|a|",
+      false
+    ],
+    [
+      "\\lim(f(x)\\pm g(x))=a\\pm b",
+      false
+    ],
+    [
+      "\\lim(f(x)g(x))=ab",
+      false
+    ],
+    [
+      "b\\ne0",
+      false
+    ],
+    [
+      "\\lim f(x)/g(x)=a/b",
+      false
+    ]
+  ]
+}

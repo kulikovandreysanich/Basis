@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 337" width="428" height="337" role="img" aria-labelledby="title">
+<title id="title">Точки 1 и 2</title>
+<style>text{fill:#525e6e;font:italic 18px Georgia,"DejaVu Serif",serif}.sm{font-size:14px}.lab{font-style:normal;font-family:"DejaVu Sans",sans-serif;font-size:15px}path,circle,ellipse,rect{stroke:#697586;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;fill:none}.a{stroke:#487dae;stroke-width:2.2}.d{stroke-dasharray:5 5}.f{fill:#487dae22}.pt{stroke:#487dae;fill:#487dae}.v{marker-end:url(#v)}.w{marker-end:url(#w)}.aa{fill:#487dae}.gg{fill:#697586}@media(prefers-color-scheme:dark){text{fill:#c3c9d3}path,circle,ellipse,rect{stroke:#929baa}.a,.pt{stroke:#a8ceff}.pt,.aa{fill:#a8ceff}.gg{fill:#929baa}}</style>
+<defs><marker id="w" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse"><polygon points="0 1 10 5 0 9 2 5" class="gg"/></marker><marker id="v" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse"><polygon points="0 1 10 5 0 9 2 5" class="aa"/></marker></defs>
+<path d="M38 136L38 16" class="w"/>
+<path d="M38 136L402 136" class="w"/>
+<text x="44" y="20">y</text>
+<text x="400" y="157">x</text>
+<circle cx="111" cy="136" r="3.5" class="pt"/>
+<circle cx="315" cy="136" r="3.5" class="pt"/>
+<text x="106" y="160">1</text>
+<text x="310" y="160">2</text>
+<path d="M111 69L213 69" class="a v"/>
+<path d="M315 69L213 69" class="a v"/>
+<text x="156" y="59">c</text>
+<text x="262" y="59">c</text>
+<path d="M207 130l12 12M207 142l12-12" class="a"/>
+<path d="M211 120L174 120" class="a v"/>
+<path d="M215 120L252 120" class="a v"/>
+<text x="185" y="109">c</text>
+<text x="233" y="109">c</text>
+<text x="122" y="188">⇒ −u⃗</text>
+<path d="M38 277L38 181" class="w"/>
+<path d="M38 277L402 277" class="w"/>
+<circle cx="111" cy="277" r="3.5" class="pt"/>
+<circle cx="315" cy="277" r="3.5" class="pt"/>
+<text x="106" y="302">1</text>
+<text x="310" y="302">2</text>
+<path d="M207 271l12 12M207 283l12-12" class="a"/>
+<path d="M111 259L69 259" class="a v"/>
+<text x="88" y="249">u⃗</text>
+<path d="M315 259L273 259" class="a v"/>
+<text x="292" y="249">u⃗</text>
+<path d="M211 292L174 292" class="a v"/>
+<path d="M215 292L252 292" class="a v"/>
+<text x="185" y="313">c</text>
+<text x="233" y="313">c</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 535 234" width="535" height="234" role="img"><title>Системы отсчёта</title>
+<rect width="535" height="234" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M29 185L490 185" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M490 185L482.54 187.89 482.54 182.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="503" y="199" fill="#253f64" font-size="16" text-anchor="middle">x</text>
+<path d="M107 185L107 37" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M107 37L109.89 44.46 104.11 44.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="87" y="52" fill="#253f64" font-size="16" text-anchor="middle">K</text>
+<path d="M181 178L181 37" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M181 37L183.89 44.46 178.11 44.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="203" y="48" fill="#253f64" font-size="16" text-anchor="middle">K′</text>
+<path d="M181 178L419 178" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M419 178L411.54 180.89 411.54 175.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="435" y="169" fill="#253f64" font-size="16" text-anchor="middle">x′</text>
+<path d="M181 104L236 104" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M236 104L228.54 106.89 228.54 101.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="292" y="92" fill="#253f64" font-size="16" text-anchor="middle">V = const</text>
+<ellipse cx="267" cy="133" rx="7" ry="7" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M267 140 V162 L260 177 M267 162 L275 177 M255 151 L267 145 L282 152" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M293 150L336 150" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M336 150L328.54 152.89 328.54 147.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="351" y="151" fill="#253f64" font-size="16" text-anchor="middle">v′</text>
+</g></svg>

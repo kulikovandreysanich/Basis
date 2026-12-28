@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 393 316" width="393" height="316" role="img" aria-labelledby="title"><title id="title">Прецессия гироскопа</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="195" cy="193" rx="127" ry="37" transform="rotate(-35 195 193)" class="shade"/>
+<path d="M43 299L334 96" class=""/>
+<path d="M195 193L128 97" class="a" marker-end="url(#m1)"/>
+<path d="M135 71L149 71" class="light"/>
+<path d="M145 68l4 3-4 3" class="light"/>
+<text x="135" y="88" class="b">ω<tspan dy="5" class="sub">x</tspan></text>
+<path d="M195 193L334 96" class="a" marker-end="url(#m1)"/>
+<path d="M338 100L352 100" class="light"/>
+<path d="M348 97l4 3-4 3" class="light"/>
+<text x="338" y="117" class="b">ω<tspan dy="5" class="sub">z</tspan></text>
+<path d="M334 96L268 32" class="d light"/>
+<path d="M128 97L107 67" class="d light"/>
+<path d="M75 55L89 55" class="light"/>
+<path d="M85 52l4 3-4 3" class="light"/>
+<text x="75" y="72" class="b">L<tspan dy="5" class="sub">x</tspan></text>
+<path d="M107 67L231 21" class="d light"/>
+<path d="M195 193L231 21" class="" marker-end="url(#m0)"/>
+<path d="M203 13L217 13" class="light"/>
+<path d="M213 10l4 3-4 3" class="light"/>
+<text x="203" y="30" class="b">L</text>
+<path d="M195 193L268 32" class="a" marker-end="url(#m1)"/>
+<path d="M278 22L292 22" class="light"/>
+<path d="M288 19l4 3-4 3" class="light"/>
+<text x="278" y="39" class="b">ω</text>
+<text x="177" y="95" class="">Ω</text>
+<path d="M172 160 A40 40 0 0 1 203 154" class=""/>
+<text x="171" y="144" class="">α</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 260" width="455" height="260" role="img"><title>Элементы площади</title>
+<rect width="455" height="260" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M27 118L202 118" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M119 57L119 223" stroke="#657486" stroke-width="1.1" fill="none"/>
+<path d="M119 118L68 42" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M68 42L74.56 46.58 69.75 49.81Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M119 118L119 27" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M119 27L121.89 34.46 116.11 34.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M119 118L119 202" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M119 202L116.11 194.54 121.89 194.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M43 118L140 55" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M66.48 102.75A28 28 0 0 1 71.00 118.00" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M104.46 96.45A26 26 0 0 1 119.00 92.00" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M119 104h14v14" stroke="#657486" stroke-width="1.1" fill="none"/>
+<text x="54" y="31" fill="#253f64" font-size="16" text-anchor="middle">dS′′</text>
+<text x="142" y="43" fill="#253f64" font-size="16" text-anchor="middle">dS</text>
+<text x="175" y="184" fill="#253f64" font-size="16" text-anchor="middle">dS′ cos φ</text>
+<path d="M252 118L427 118" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M344 57L344 223" stroke="#657486" stroke-width="1.1" fill="none"/>
+<path d="M344 118L293 42" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M293 42L299.56 46.58 294.75 49.81Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M344 118L344 27" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M344 27L346.89 34.46 341.11 34.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M344 118L344 202" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M344 202L341.11 194.54 346.89 194.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M268 118L365 55" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M291.48 102.75A28 28 0 0 1 296.00 118.00" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M329.46 96.45A26 26 0 0 1 344.00 92.00" stroke="#253f64" stroke-width="1.5" fill="none"/>
+<path d="M344 104h14v14" stroke="#657486" stroke-width="1.1" fill="none"/>
+<text x="275" y="32" fill="#253f64" font-size="16" text-anchor="middle">dS′′</text>
+<text x="368" y="43" fill="#253f64" font-size="16" text-anchor="middle">dS</text>
+<path d="M293 42L344 27" stroke="#657486" stroke-width="1.2" fill="none" stroke-dasharray="4 5"/>
+</g></svg>

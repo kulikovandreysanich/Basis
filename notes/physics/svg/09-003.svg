@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="229" viewBox="0 0 264 229" role="img">
+<title>Дуга и векторы</title>
+<defs>
+<marker id="m0" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#23415b" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m1" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#176c91" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m2" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#b04c36" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m3" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#637186" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m4" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#557c66" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<pattern id="hat" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(32)"><rect width="9" height="9" fill="#e8f2f7"/><path stroke="#6e9aaf" stroke-width="2" d="M4 0V9"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M29 185Q91 48 234 80" fill="none" stroke="#637186" stroke-width="1.9"/>
+<path d="M128 194L109 89M128 194L122 80 111 24M109 89L123 84L127 94 113 99" fill="none" stroke="#23415b" stroke-width="1.65"/>
+<path d="M122 82L84 29L109 89" fill="none" stroke="#176c91" stroke-width="2"/>
+<ellipse cx="128" cy="194" rx="4" ry="4" stroke="#23415b" stroke-width="1.8" fill="none"/>
+<path d="M120 175L132 168M96 91L100 99" fill="none" stroke="#23415b" stroke-width="1.4"/>
+</g></svg>

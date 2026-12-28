@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="343" height="190" viewBox="0 0 343 190"><title>Скорости до и после столкновения</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M28 54L314 54" stroke="#758398" stroke-width="1.25" fill="none"/>
+<path d="M67 54L161 54" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="67" cy="54" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M279 54L224 54" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="279" cy="54" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M128 128L45 128" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="128" cy="128" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<path d="M204 128L257 128" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<ellipse cx="204" cy="128" rx="3.4" ry="3.4" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<text x="50" y="41" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="279" y="81" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="123" y="39" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁</text>
+<text x="238" y="39" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂</text>
+<text x="128" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="204" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="88" y="113" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁′</text>
+<text x="239" y="113" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂′</text>
+</g></svg>

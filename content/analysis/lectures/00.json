@@ -1,0 +1,365 @@
+{
+  "n": 0,
+  "title": "Введение, логика, множества и отображения",
+  "html": "<p>Фото 1–4</p>\n<p>К началу XVII века относятся работы Ферма и Декарта. Среди задач, с которых начинается анализ: движение, графики, касательные и площади. Касательные связаны с производной, площади — с интегрированием. Около 1700 года основы анализа связываются с Ньютоном и Лейбницем. В XVIII веке анализ быстро развивался. В начале XIX века Коши использует понятие предела; в середине века появляются работы Вейерштрасса о действительных числах; в конце XIX века — теория множеств Кантора и работы Гильберта. В начале XX века развивается математическая логика (Гёдель). [Неразборчиво: две даты в начальных строках.]</p>\n<h2 id=\"sec0\">0.2. Обозначения</h2>\n<ol>\n<li>EQBASIS00000END — «для любого», квантор всеобщности.</li>\n<li>EQBASIS00001END — «существует», квантор существования.</li>\n<li>EQBASIS00002END — «такой, что».</li>\n<li>EQBASIS00003END [Неразборчиво: точный вид стрелки в тетради] — «выполняется».</li>\n<li>EQBASIS00004END: из условия EQBASIS00005END следует утверждение EQBASIS00006END; EQBASIS00007END — необходимое условие для EQBASIS00008END, а EQBASIS00009END — достаточное для EQBASIS00010END.</li>\n<li>EQBASIS00011END: EQBASIS00012END и EQBASIS00013END равносильны.</li>\n<li>EQBASIS00014END — отрицание утверждения EQBASIS00015END.</li>\n<li>EQBASIS00016END: выполняются оба условия.</li>\n<li>EQBASIS00017END: выполняется хотя бы одно условие.</li>\n</ol>\n<p>EQBASIS00018END — EQBASIS00019END по определению задаётся через EQBASIS00020END. EQBASIS00021END — тождественное равенство при всех EQBASIS00022END. Запись EQBASIS00023END может выражать равенство двух значений при конкретном EQBASIS00024END.</p>\n<h2 id=\"sec1\">0.3. Основные понятия наивной теории множеств</h2>\n<p>Элемент EQBASIS00025END, множество EQBASIS00026END и отношение принадлежности EQBASIS00027END. Для заданного EQBASIS00028END выполняется либо EQBASIS00029END, либо EQBASIS00030END.</p>\n<p>EQBASIS00031END означает, что EQBASIS00032END — подмножество EQBASIS00033END; EQBASIS00034END — равенство множеств. Операции: объединение EQBASIS00035END, пересечение EQBASIS00036END, разность EQBASIS00037END. Если EQBASIS00038END, то EQBASIS00039END — дополнение EQBASIS00040END в EQBASIS00041END.</p>\n<p><strong>Определение. Декартово произведение.</strong></p>\n<p><img alt=\"Разность X∖Y: выделена часть X вне Y.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCg0LDQt9C90L7RgdGC0YwgWOKIllk6INCy0YvQtNC10LvQtdC90LAg0YfQsNGB0YLRjCBYINCy0L3QtSBZLjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48cGF0aCBjbGFzcz0iZiIgZD0iTTIyNiAzOGE0NCA0NCAwIDEgMCAwIDY0YTQ0IDQ0IDAgMCAxIDAtNjR6Ii8+PGNpcmNsZSBjeD0iMTk3IiBjeT0iNzAiIHI9IjQ0Ii8+PGNpcmNsZSBjeD0iMjU1IiBjeT0iNzAiIHI9IjQ0Ii8+PHRleHQgeD0iMTc2IiB5PSI2OCI+WDwvdGV4dD48dGV4dCB4PSIyNjgiIHk9IjY4Ij5ZPC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Разность X∖Y: выделена часть X вне Y.</em>\nEQBASIS00042END</p>\n<p>На рисунках: произведение отрезков изображено прямоугольником, EQBASIS00043END — тором, EQBASIS00044END для прямой EQBASIS00045END — цилиндром.</p>\n<p><img alt=\"Декартово произведение двух отрезков — прямоугольник.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCU0LXQutCw0YDRgtC+0LLQviDQv9GA0L7QuNC30LLQtdC00LXQvdC40LUg0LTQstGD0YUg0L7RgtGA0LXQt9C60L7QsiDigJQg0L/RgNGP0LzQvtGD0LPQvtC70YzQvdC40LouPC90aXRsZT48c3R5bGU+dGV4dHtmaWxsOiM1ODVkNjY7Zm9udDoxNXB4IHN5c3RlbS11aX0gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM2OTc1ODY7c3Ryb2tlLXdpZHRoOjEuNjtmaWxsOm5vbmV9IC5he3N0cm9rZTojNDg3ZGFlO3N0cm9rZS13aWR0aDoyLjV9IC5ke3N0cm9rZS1kYXNoYXJyYXk6NSAzfSAuZntmaWxsOiM0ODdkYWU1NX0gLnB0e2ZpbGw6IzQ4N2RhZX0gQG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfSBsaW5lLHBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0gLmEsLnB0e3N0cm9rZTojYThjZWZmfSAucHR7ZmlsbDojYThjZWZmfX08L3N0eWxlPjxwYXRoIGQ9Ik04MCAxMTRIMzk1TTEwNiAxMjRWMTciLz48cmVjdCBjbGFzcz0iZiIgeD0iMTcwIiB5PSIzMiIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI1NSIvPjxwYXRoIGNsYXNzPSJkIiBkPSJNMTcwIDg3VjExNG0xNDAtMjd2MjdNMTcwIDMySDEwNm02NCA1NUgxMDYiLz48Y2lyY2xlIGNsYXNzPSJwdCIgY3g9IjI0NyIgY3k9IjQ4IiByPSI0Ii8+PHRleHQgeD0iMjU1IiB5PSI1MCI+KHgseSk8L3RleHQ+PHRleHQgeD0iMTY1IiB5PSIxMzUiPmE8L3RleHQ+PHRleHQgeD0iMzA1IiB5PSIxMzUiPmI8L3RleHQ+PHRleHQgeD0iODciIHk9IjkxIj5jPC90ZXh0Pjx0ZXh0IHg9Ijg3IiB5PSIzOCI+ZDwvdGV4dD48dGV4dCB4PSIzODUiIHk9IjEwNiI+WDwvdGV4dD48dGV4dCB4PSIxMTMiIHk9IjIyIj5ZPC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Декартово произведение двух отрезков — прямоугольник.</em></p>\n<p>Если EQBASIS00046END, то</p>\n<p><img alt=\"Дополнения пересечения и объединения в объемлющем множестве Z.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCU0L7Qv9C+0LvQvdC10L3QuNGPINC/0LXRgNC10YHQtdGH0LXQvdC40Y8g0Lgg0L7QsdGK0LXQtNC40L3QtdC90LjRjyDQsiDQvtCx0YrQtdC80LvRjtGJ0LXQvCDQvNC90L7QttC10YHRgtCy0LUgWi48L3RpdGxlPjxzdHlsZT50ZXh0e2ZpbGw6IzU4NWQ2Njtmb250OjE1cHggc3lzdGVtLXVpfSBsaW5lLHBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzY5NzU4NjtzdHJva2Utd2lkdGg6MS42O2ZpbGw6bm9uZX0gLmF7c3Ryb2tlOiM0ODdkYWU7c3Ryb2tlLXdpZHRoOjIuNX0gLmR7c3Ryb2tlLWRhc2hhcnJheTo1IDN9IC5me2ZpbGw6IzQ4N2RhZTU1fSAucHR7ZmlsbDojNDg3ZGFlfSBAbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7dGV4dHtmaWxsOiNjM2M5ZDN9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojOTI5YmFhfSAuYSwucHR7c3Ryb2tlOiNhOGNlZmZ9IC5wdHtmaWxsOiNhOGNlZmZ9fTwvc3R5bGU+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI3IiBoZWlnaHQ9IjciIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDdMNyAwIiBzdHJva2Utb3BhY2l0eT0iLjM1Ii8+PC9wYXR0ZXJuPjxtYXNrIGlkPSJtMSI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIxNDIiIHN0eWxlPSJmaWxsOndoaXRlIi8+PHBhdGggZD0iTTExMiAzOGEzNiAzNiAwIDAgMSAwIDYwYTM2IDM2IDAgMCAxIDAtNjB6IiBzdHlsZT0iZmlsbDpibGFjayIvPjwvbWFzaz48bWFzayBpZD0ibTIiPjxyZWN0IHdpZHRoPSI0NjAiIGhlaWdodD0iMTQyIiBzdHlsZT0iZmlsbDp3aGl0ZSIvPjxjaXJjbGUgY3g9IjMxOSIgY3k9IjY4IiByPSIzNiIgc3R5bGU9ImZpbGw6YmxhY2siLz48Y2lyY2xlIGN4PSIzNTciIGN5PSI2OCIgcj0iMzYiIHN0eWxlPSJmaWxsOmJsYWNrIi8+PC9tYXNrPjwvZGVmcz48ZWxsaXBzZSBjeD0iMTEyIiBjeT0iNjciIHJ4PSI5MSIgcnk9IjUzIiBzdHlsZT0iZmlsbDp1cmwoI2gpIiBtYXNrPSJ1cmwoI20xKSIvPjxlbGxpcHNlIGN4PSIzMzgiIGN5PSI2NyIgcng9IjkxIiByeT0iNTMiIHN0eWxlPSJmaWxsOnVybCgjaCkiIG1hc2s9InVybCgjbTIpIi8+PGVsbGlwc2UgY3g9IjExMiIgY3k9IjY3IiByeD0iOTEiIHJ5PSI1MyIvPjxlbGxpcHNlIGN4PSIzMzgiIGN5PSI2NyIgcng9IjkxIiByeT0iNTMiLz48Y2lyY2xlIGN4PSI5MyIgY3k9IjY4IiByPSIzNiIvPjxjaXJjbGUgY3g9IjEzMSIgY3k9IjY4IiByPSIzNiIvPjxjaXJjbGUgY3g9IjMxOSIgY3k9IjY4IiByPSIzNiIvPjxjaXJjbGUgY3g9IjM1NyIgY3k9IjY4IiByPSIzNiIvPjx0ZXh0IHg9IjcwIiB5PSI2OSI+WDwvdGV4dD48dGV4dCB4PSIxNDMiIHk9IjY5Ij5ZPC90ZXh0Pjx0ZXh0IHg9IjMwMiIgeT0iNjkiPlg8L3RleHQ+PHRleHQgeD0iMzY4IiB5PSI2OSI+WTwvdGV4dD48dGV4dCB4PSIzMyIgeT0iMzEiPlo8L3RleHQ+PHRleHQgeD0iMjU3IiB5PSIzMSI+WjwvdGV4dD48L3N2Zz4=\"/></p>\n<p><em>Дополнения пересечения и объединения в объемлющем множестве Z.</em>\nEQBASIS00047END</p>\n<p><strong>Бинарные отношения.</strong> В EQBASIS00048END примером служит отношение порядка EQBASIS00049END; EQBASIS00050END тогда и только тогда, когда EQBASIS00051END и EQBASIS00052END. На прямой рассматривается отношение EQBASIS00053END-близости: две точки EQBASIS00054END EQBASIS00055END-близки, если EQBASIS00056END, где EQBASIS00057END. На плоскости для прямых рассматривается отношение параллельности.</p>\n<p>Три свойства отношения: рефлексивность, симметричность, транзитивность. Порядок EQBASIS00058END рефлексивен и транзитивен, но не симметричен; EQBASIS00059END-близость рефлексивна и симметрична, но не транзитивна.</p>\n<p><strong>Определение.</strong> Отношение эквивалентности — рефлексивное, симметричное и транзитивное бинарное отношение.</p>\n<p><strong>Теорема.</strong> Эквивалентность разбивает множество на попарно непересекающиеся классы. В один класс попадают все элементы, эквивалентные друг другу.</p>\n<h2 id=\"sec2\">0.4. Отображения</h2>\n<p><strong>Определение.</strong> Отображение EQBASIS00060END — правило, ставящее каждому элементу EQBASIS00061END в соответствие ровно один элемент EQBASIS00062END. EQBASIS00063END — область определения, а\nEQBASIS00064END\n— образ.</p>\n<ul>\n<li><strong>Инъекция:</strong> если EQBASIS00065END, то EQBASIS00066END.</li>\n<li><strong>Сюръекция:</strong> для любого EQBASIS00067END существует EQBASIS00068END с EQBASIS00069END; равносильно EQBASIS00070END.</li>\n<li><strong>Биекция:</strong> одновременно инъекция и сюръекция, то есть взаимно однозначное соответствие.</li>\n</ul>\n<p>Пример: EQBASIS00071END — инъекция, но не сюръекция; EQBASIS00072END — биекция. Отображение EQBASIS00073END сюръективно, а EQBASIS00074END биективно.</p>\n<p><strong>Лемма.</strong> Для биекции EQBASIS00075END существует единственное обратное отображение EQBASIS00076END:</p>\n<p><img alt=\"Ограничение синуса на [−π/2, π/2].\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCe0LPRgNCw0L3QuNGH0LXQvdC40LUg0YHQuNC90YPRgdCwINC90LAgW+KIks+ALzIsIM+ALzJdLjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48cGF0aCBkPSJNNjUgNzVIMzk1bS0xNjUgNTRWMTVNMTQwIDExOEgyMzBtMC04NkgzMjAiIGNsYXNzPSJkIi8+PHBhdGggY2xhc3M9ImEiIGQ9Ik03NSAxMDBRMTA1IDExOCAxNDAgMTE4QzE3OCAxMTggMjA3IDg3IDIzMCA3NUMyNTMgNjMgMjgyIDMyIDMyMCAzMlEzNTUgMzIgMzg1IDUwIi8+PGNpcmNsZSBjbGFzcz0icHQiIGN4PSIxNDAiIGN5PSIxMTgiIHI9IjQiLz48Y2lyY2xlIGNsYXNzPSJwdCIgY3g9IjMyMCIgY3k9IjMyIiByPSI0Ii8+PHRleHQgeD0iMTE1IiB5PSIxMzYiPuKIks+ALzI8L3RleHQ+PHRleHQgeD0iMzAxIiB5PSI5NyI+z4AvMjwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjMyIj4xPC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMTIwIj7iiJIxPC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Ограничение синуса на [−π/2, π/2].</em>\nEQBASIS00077END\nОтображения EQBASIS00078END и EQBASIS00079END взаимно обратны; EQBASIS00080END. Например, обратное к ограниченному синусу — EQBASIS00081END.</p>\n<p><strong>Определение.</strong> График EQBASIS00082END — подмножество\nEQBASIS00083END\nДля биекции это же множество записывается как EQBASIS00084END. График можно читать как график обратного отображения после перестановки ролей координат.</p>\n<p>На схеме изображены обратные функции EQBASIS00085END и EQBASIS00086END и прямая EQBASIS00087END.</p>\n<p><img alt=\"Графики y=eˣ и y=ln x симметричны относительно y=x.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCT0YDQsNGE0LjQutC4IHk9ZcujINC4IHk9bG4geCDRgdC40LzQvNC10YLRgNC40YfQvdGLINC+0YLQvdC+0YHQuNGC0LXQu9GM0L3QviB5PXguPC90aXRsZT48c3R5bGU+dGV4dHtmaWxsOiM1ODVkNjY7Zm9udDoxNXB4IHN5c3RlbS11aX0gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM2OTc1ODY7c3Ryb2tlLXdpZHRoOjEuNjtmaWxsOm5vbmV9IC5he3N0cm9rZTojNDg3ZGFlO3N0cm9rZS13aWR0aDoyLjV9IC5ke3N0cm9rZS1kYXNoYXJyYXk6NSAzfSAuZntmaWxsOiM0ODdkYWU1NX0gLnB0e2ZpbGw6IzQ4N2RhZX0gQG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfSBsaW5lLHBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0gLmEsLnB0e3N0cm9rZTojYThjZWZmfSAucHR7ZmlsbDojYThjZWZmfX08L3N0eWxlPjxwYXRoIGQ9Ik01MCAxMDVINDEwTTE5NSAxMzBWMTAiLz48cGF0aCBjbGFzcz0iZCIgZD0iTTE0NSAxMzBMMjY1IDEwIi8+PHBhdGggY2xhc3M9ImEiIGQ9Ik02NSAxMDRDMTUwIDEwNCAxODUgOTEgMjAwIDc0UTIyNiA0NyAyMzIgMTIiLz48cGF0aCBjbGFzcz0iYSIgZD0iTTIwMCAxMzFDMjA1IDg3IDIzMiA2NSAyOTAgNTVRMzQyIDQ2IDQxMCA0MiIvPjx0ZXh0IHg9IjI0NCIgeT0iMjgiPnk9ZcujPC90ZXh0Pjx0ZXh0IHg9IjM0MyIgeT0iMzkiPnk9bG4geDwvdGV4dD48dGV4dCB4PSIxMzUiIHk9IjEyOCI+eT14PC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Графики y=eˣ и y=ln x симметричны относительно y=x.</em></p>\n",
+  "text": "Фото 1–4 К началу XVII века относятся работы Ферма и Декарта. Среди задач, с которых начинается анализ: движение, графики, касательные и площади. Касательные связаны с производной, площади — с интегрированием. Около 1700 года основы анализа связываются с Ньютоном и Лейбницем. В XVIII веке анализ быстро развивался. В начале XIX века Коши использует понятие предела; в середине века появляются работы Вейерштрасса о действительных числах; в конце XIX века — теория множеств Кантора и работы Гильберта. В начале XX века развивается математическая логика (Гёдель). [Неразборчиво: две даты в начальных строках.] 0.2. Обозначения   — «для любого», квантор всеобщности.   — «существует», квантор существования.   — «такой, что».   [Неразборчиво: точный вид стрелки в тетради] — «выполняется».  : из условия   следует утверждение  ;   — необходимое условие для  , а   — достаточное для  .  :   и   равносильны.   — отрицание утверждения  .  : выполняются оба условия.  : выполняется хотя бы одно условие.   —   по определению задаётся через  .   — тождественное равенство при всех  . Запись   может выражать равенство двух значений при конкретном  . 0.3. Основные понятия наивной теории множеств Элемент  , множество   и отношение принадлежности  . Для заданного   выполняется либо  , либо  .   означает, что   — подмножество  ;   — равенство множеств. Операции: объединение  , пересечение  , разность  . Если  , то   — дополнение   в  . Определение. Декартово произведение. Разность X∖Y: выделена часть X вне Y.   На рисунках: произведение отрезков изображено прямоугольником,   — тором,   для прямой   — цилиндром. Декартово произведение двух отрезков — прямоугольник. Если  , то Дополнения пересечения и объединения в объемлющем множестве Z.   Бинарные отношения. В   примером служит отношение порядка  ;   тогда и только тогда, когда   и  . На прямой рассматривается отношение  -близости: две точки    -близки, если  , где  . На плоскости для прямых рассматривается отношение параллельности. Три свойства отношения: рефлексивность, симметричность, транзитивность. Порядок   рефлексивен и транзитивен, но не симметричен;  -близость рефлексивна и симметрична, но не транзитивна. Определение. Отношение эквивалентности — рефлексивное, симметричное и транзитивное бинарное отношение. Теорема. Эквивалентность разбивает множество на попарно непересекающиеся классы. В один класс попадают все элементы, эквивалентные друг другу. 0.4. Отображения Определение. Отображение   — правило, ставящее каждому элементу   в соответствие ровно один элемент  .   — область определения, а\n \n— образ. Инъекция: если  , то  . Сюръекция: для любого   существует   с  ; равносильно  . Биекция: одновременно инъекция и сюръекция, то есть взаимно однозначное соответствие. Пример:   — инъекция, но не сюръекция;   — биекция. Отображение   сюръективно, а   биективно. Лемма. Для биекции   существует единственное обратное отображение  : Ограничение синуса на [−π/2, π/2].  \nОтображения   и   взаимно обратны;  . Например, обратное к ограниченному синусу —  . Определение. График   — подмножество\n \nДля биекции это же множество записывается как  . График можно читать как график обратного отображения после перестановки ролей координат. На схеме изображены обратные функции   и   и прямая  . Графики y=eˣ и y=ln x симметричны относительно y=x.",
+  "toc": [
+    "0.2. Обозначения",
+    "0.3. Основные понятия наивной теории множеств",
+    "0.4. Отображения"
+  ],
+  "eq": [
+    [
+      "\\forall",
+      false
+    ],
+    [
+      "\\exists",
+      false
+    ],
+    [
+      ":",
+      false
+    ],
+    [
+      "\\mapsto",
+      false
+    ],
+    [
+      "A\\Rightarrow B",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "A\\Leftrightarrow B",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "\\neg A",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "A\\land B",
+      false
+    ],
+    [
+      "A\\lor B",
+      false
+    ],
+    [
+      "B:=F(A)",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "F(A)",
+      false
+    ],
+    [
+      "F(x)\\equiv g(x)",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "f(x)=g(x)",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "x\\notin X",
+      false
+    ],
+    [
+      "X\\subset Y",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "Y",
+      false
+    ],
+    [
+      "X=Y",
+      false
+    ],
+    [
+      "X\\cup Y",
+      false
+    ],
+    [
+      "X\\cap Y",
+      false
+    ],
+    [
+      "X\\setminus Y",
+      false
+    ],
+    [
+      "Y\\subset X",
+      false
+    ],
+    [
+      "X\\setminus Y=Y_X^c",
+      false
+    ],
+    [
+      "Y",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "X\\times Y=\\{(x,y):x\\in X,\\ y\\in Y\\}.",
+      true
+    ],
+    [
+      "S^1\\times S^1",
+      false
+    ],
+    [
+      "L\\times S^1",
+      false
+    ],
+    [
+      "L",
+      false
+    ],
+    [
+      "X,Y\\subset Z",
+      false
+    ],
+    [
+      "(X\\cap Y)_Z^c=X_Z^c\\cup Y_Z^c,\\qquad (X\\cup Y)_Z^c=X_Z^c\\cap Y_Z^c.",
+      true
+    ],
+    [
+      "\\mathbb N",
+      false
+    ],
+    [
+      "m\\le n",
+      false
+    ],
+    [
+      "m=n",
+      false
+    ],
+    [
+      "m\\le n",
+      false
+    ],
+    [
+      "n\\le m",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "x,y\\in L",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "\\rho(x,y)<\\varepsilon",
+      false
+    ],
+    [
+      "\\varepsilon>0",
+      false
+    ],
+    [
+      "\\le",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "f:X\\to Y",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "y=f(x)\\in Y",
+      false
+    ],
+    [
+      "D(f)=X",
+      false
+    ],
+    [
+      "\\operatorname{Im}f=\\{y\\in Y:\\ \\exists x\\in X,\\ y=f(x)\\}\\subset Y",
+      true
+    ],
+    [
+      "x_1\\ne x_2",
+      false
+    ],
+    [
+      "f(x_1)\\ne f(x_2)",
+      false
+    ],
+    [
+      "y\\in Y",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "f(x)=y",
+      false
+    ],
+    [
+      "\\operatorname{Im}f=Y",
+      false
+    ],
+    [
+      "2^x:\\mathbb R\\to\\mathbb R",
+      false
+    ],
+    [
+      "2^x:\\mathbb R\\to(0,+\\infty)",
+      false
+    ],
+    [
+      "\\sin:\\mathbb R\\to[-1,1]",
+      false
+    ],
+    [
+      "\\sin:[-\\pi/2,\\pi/2]\\to[-1,1]",
+      false
+    ],
+    [
+      "f:X\\to Y",
+      false
+    ],
+    [
+      "f^{-1}:Y\\to X",
+      false
+    ],
+    [
+      "D(f^{-1})=\\operatorname{Im} f,\\quad \\operatorname{Im}(f^{-1})=D(f),\\quad\nf^{-1}(f(x))=x,\\quad f(f^{-1}(y))=y.",
+      true
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "f^{-1}",
+      false
+    ],
+    [
+      "(f^{-1})^{-1}=f",
+      false
+    ],
+    [
+      "\\arcsin:[-1,1]\\to[-\\pi/2,\\pi/2]",
+      false
+    ],
+    [
+      "f",
+      false
+    ],
+    [
+      "\\Gamma(f)=\\{(x,y)\\in X\\times Y:y=f(x)\\}\n=\\{(x,f(x)):x\\in X\\}.",
+      true
+    ],
+    [
+      "\\{(f^{-1}(y),y):y\\in Y\\}",
+      false
+    ],
+    [
+      "y=e^x",
+      false
+    ],
+    [
+      "y=\\ln x",
+      false
+    ],
+    [
+      "y=x",
+      false
+    ]
+  ]
+}

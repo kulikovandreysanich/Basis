@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 361" width="344" height="361" role="img" aria-labelledby="title"><title id="title">Скорости точек O′ и M</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M87 131 C64 92 111 68 176 73 C230 75 250 120 224 164 C183 206 93 204 87 131Z" class="shade"/>
+<path d="M188 66L214 26" class="" marker-end="url(#m0)"/>
+<text x="222" y="32" class="">K′</text>
+<path d="M188 66L267 92" class="a" marker-end="url(#m1)"/>
+<path d="M240 60 L266 70 M242 55 L268 65" class="a light" marker-end="url(#m1)"/>
+<ellipse cx="164" cy="125" rx="2.7" ry="2.7" transform="rotate(0 164 125)" class="a f1"/>
+<text x="137" y="107" class="">O′</text>
+<ellipse cx="209" cy="170" rx="2.7" ry="2.7" transform="rotate(0 209 170)" class="a f1"/>
+<text x="249" y="177" class="">M</text>
+<ellipse cx="80" cy="324" rx="2.7" ry="2.7" transform="rotate(0 80 324)" class="a f1"/>
+<text x="59" y="348" class="">O</text>
+<path d="M80 324L164 125" class="" marker-end="url(#m0)"/>
+<path d="M80 324L209 170" class="" marker-end="url(#m0)"/>
+<path d="M164 125L209 170" class="" marker-end="url(#m0)"/>
+<path d="M102 203L116 203" class="light"/>
+<path d="M112 200l4 3-4 3" class="light"/>
+<text x="102" y="220" class="b">r</text>
+<path d="M162 163L176 163" class="light"/>
+<path d="M172 160l4 3-4 3" class="light"/>
+<text x="162" y="180" class="b">r′</text>
+<path d="M111 250 Q139 252 142 274" class="a" marker-end="url(#m1)"/>
+<path d="M150 269L164 269" class="light"/>
+<path d="M160 266l4 3-4 3" class="light"/>
+<text x="150" y="286" class="b">ω</text>
+<path d="M164 125L250 148" class="a" marker-end="url(#m1)"/>
+<path d="M255 123L269 123" class="light"/>
+<path d="M265 120l4 3-4 3" class="light"/>
+<text x="255" y="140" class="b">v<tspan dy="5" class="sub">O′</tspan></text>
+<path d="M209 170L265 223" class="a" marker-end="url(#m1)"/>
+<path d="M275 207L289 207" class="light"/>
+<path d="M285 204l4 3-4 3" class="light"/>
+<text x="275" y="224" class="b">v</text>
+</svg>

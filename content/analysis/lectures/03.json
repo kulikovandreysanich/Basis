@@ -1,0 +1,364 @@
+{
+  "n": 3,
+  "title": "Частичные пределы, вложенные отрезки и критерий Коши",
+  "html": "<p>Фото 21–28</p>\n<h2 id=\"sec0\">Частичный предел</h2>\n<p><img alt=\"При выборе подпоследовательности окрестности точки a уменьшаются.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCf0YDQuCDQstGL0LHQvtGA0LUg0L/QvtC00L/QvtGB0LvQtdC00L7QstCw0YLQtdC70YzQvdC+0YHRgtC4INC+0LrRgNC10YHRgtC90L7RgdGC0Lgg0YLQvtGH0LrQuCBhINGD0LzQtdC90YzRiNCw0Y7RgtGB0Y8uPC90aXRsZT48c3R5bGU+dGV4dHtmaWxsOiM1ODVkNjY7Zm9udDoxNXB4IHN5c3RlbS11aX0gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM2OTc1ODY7c3Ryb2tlLXdpZHRoOjEuNjtmaWxsOm5vbmV9IC5he3N0cm9rZTojNDg3ZGFlO3N0cm9rZS13aWR0aDoyLjV9IC5ke3N0cm9rZS1kYXNoYXJyYXk6NSAzfSAuZntmaWxsOiM0ODdkYWU1NX0gLnB0e2ZpbGw6IzQ4N2RhZX0gQG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspe3RleHR7ZmlsbDojYzNjOWQzfSBsaW5lLHBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzkyOWJhYX0gLmEsLnB0e3N0cm9rZTojYThjZWZmfSAucHR7ZmlsbDojYThjZWZmfX08L3N0eWxlPjxwYXRoIGQ9Ik0zMiA2MUg0MzBNMTU1IDMydjltNzUtOXYzNW03NS0zNXY5TTkwIDUxdjE4bTI4MC0xOHYxOCIvPjxwYXRoIGNsYXNzPSJhIiBkPSJNOTAgNjFIMzcwTTE1NSAzNkgzMDUiLz48Y2lyY2xlIGNsYXNzPSJwdCIgY3g9IjExOSIgY3k9IjYxIiByPSI0Ii8+PGNpcmNsZSBjbGFzcz0icHQiIGN4PSIxODIiIGN5PSIzNiIgcj0iNCIvPjx0ZXh0IHg9Ijc0IiB5PSI5MSI+YeKIkjE8L3RleHQ+PHRleHQgeD0iMjI0IiB5PSI5MiI+YTwvdGV4dD48dGV4dCB4PSIzNTYiIHk9IjkxIj5hKzE8L3RleHQ+PHRleHQgeD0iMTM5IiB5PSIyNCI+YeKIksK9PC90ZXh0Pjx0ZXh0IHg9IjI4NyIgeT0iMjQiPmErwr08L3RleHQ+PHRleHQgeD0iMTAyIiB5PSIxMTciPmHigpnigoE8L3RleHQ+PHRleHQgeD0iMTcwIiB5PSIyNCI+YeKCmeKCgjwvdGV4dD48L3N2Zz4=\"/></p>\n<p><em>При выборе подпоследовательности окрестности точки a уменьшаются.</em></p>\n<p><strong>Определение.</strong> Если EQBASIS00000END — натуральные номера, то EQBASIS00001END называется подпоследовательностью EQBASIS00002END. Частичный предел — предел некоторой подпоследовательности. Например, у EQBASIS00003END ровно два частичных предела: EQBASIS00004END по чётным номерам и EQBASIS00005END по нечётным.</p>\n<p><strong>Лемма. Геометрический критерий.</strong> EQBASIS00006END — частичный предел последовательности тогда и только тогда, когда в каждой его окрестности лежат значения бесконечного числа её членов. Здесь считаются члены с разными номерами, даже если значения совпали. Для обычного предела, напротив, вне каждой окрестности должно быть лишь конечное число членов.</p>\n<p><strong>Доказательство.</strong> У сходящейся к EQBASIS00007END подпоследовательности в каждой окрестности лежат все члены начиная с некоторого номера. Обратно, последовательно выбираем EQBASIS00008END с EQBASIS00009END. Такой выбор возможен, поскольку номеров в каждой окрестности бесконечно много. Тогда EQBASIS00010END для конечного EQBASIS00011END.</p>\n<p><strong>Лемма.</strong> Если EQBASIS00012END, то любая подпоследовательность имеет предел EQBASIS00013END.</p>\n<h2 id=\"sec1\">Вложенные отрезки</h2>\n<p><img alt=\"Вложенные отрезки при дихотомии.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCS0LvQvtC20LXQvdC90YvQtSDQvtGC0YDQtdC30LrQuCDQv9GA0Lgg0LTQuNGF0L7RgtC+0LzQuNC4LjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48cGF0aCBkPSJNMzAgMTEwSDQzMCIvPjxwYXRoIGNsYXNzPSJhIiBkPSJNNzAgMjVIMzkwbS0zMjAtNXYxMG0zMjAtMTB2MTBNNzAgNTVIMjMwbS0xNjAtNXYxMG0xNjAtMTB2MTBNMTUwIDg1SDIzMG0tODAtNXYxMG04MC0xMHYxMCIvPjxwYXRoIGNsYXNzPSJkIiBkPSJNMTkyIDE4VjExMiIvPjx0ZXh0IHg9IjE4MyIgeT0iMTM1Ij5hKjwvdGV4dD48dGV4dCB4PSI1NiIgeT0iMTM1Ij5hPC90ZXh0Pjx0ZXh0IHg9IjM4MCIgeT0iMTM1Ij5iPC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Вложенные отрезки при дихотомии.</em></p>\n<p><strong>Определение.</strong> Отрезки EQBASIS00014END вложены, если EQBASIS00015END для всех EQBASIS00016END. Они стягиваются, если EQBASIS00017END.</p>\n<p><strong>Теорема Кантора о вложенных отрезках.</strong> Пусть EQBASIS00018END и EQBASIS00019END. Тогда\nEQBASIS00020END\nЕсли отрезки стягиваются, пересечение состоит из единственной точки EQBASIS00021END. Для полуинтервалов утверждение вообще неверно: EQBASIS00022END.</p>\n<p><strong>Доказательство.</strong> Вложенность даёт EQBASIS00023END при любых EQBASIS00024END. По теореме о разделении EQBASIS00025END, поэтому весь отрезок EQBASIS00026END содержится в пересечении. Если EQBASIS00027END, найдётся EQBASIS00028END и EQBASIS00029END исключается из EQBASIS00030END-го отрезка; для EQBASIS00031END аналогично. Если отрезки стягиваются, то EQBASIS00032END.</p>\n<h2 id=\"sec2\">Теорема Больцано — Вейерштрасса</h2>\n<p><strong>Определение.</strong> Предельное множество EQBASIS00033END состоит из всех частичных пределов последовательности. Для сходящейся последовательности EQBASIS00034END, для EQBASIS00035END — EQBASIS00036END; при перечислении всех рациональных без повторений любая действительная точка является частичным пределом.</p>\n<p><strong>Теорема.</strong> У всякой ограниченной последовательности есть конечный частичный предел. Если последовательность не ограничена сверху, то EQBASIS00037END является частичным пределом, а если не ограничена снизу, то EQBASIS00038END является частичным пределом. Если учитываются эти бесконечные пределы, EQBASIS00039END всегда непусто.</p>\n<p><strong>Доказательство ограниченного случая: дихотомия.</strong> Берём отрезок со всеми членами, делим пополам, выбираем половину, содержащую бесконечно много членов, и повторяем. Получаем последовательность вложенных отрезков длины EQBASIS00040END и их общую точку EQBASIS00041END.</p>\n<p>При достаточно большом EQBASIS00042END выбранный отрезок целиком помещается в EQBASIS00043END и содержит бесконечно много членов; следовательно, EQBASIS00044END — частичный предел.</p>\n<p><strong>Критерий существования предела через EQBASIS00045END.</strong> Последовательность имеет предел EQBASIS00046END, если и только если EQBASIS00047END (с учётом бесконечных частичных пределов). Необходимость следует из свойства подпоследовательностей. Если EQBASIS00048END не предел, найдётся окрестность EQBASIS00049END, вне которой лежат бесконечно многие члены. Они образуют подпоследовательность, у которой по теореме Больцано — Вейерштрасса есть частичный предел вне этой окрестности. Он является частичным пределом и исходной последовательности и не равен EQBASIS00050END, противоречие.</p>\n<h2 id=\"sec3\">3.3. Верхний и нижний пределы</h2>\n<p><strong>Определение.</strong>\nEQBASIS00051END\n<strong>Утверждение.</strong> Верхний и нижний пределы сами являются частичными пределами, то есть это EQBASIS00052END и EQBASIS00053END.</p>\n<p><strong>Доказательство для конечного EQBASIS00054END.</strong> В любой окрестности EQBASIS00055END выбираем EQBASIS00056END; можно взять достаточно малую окрестность EQBASIS00057END, целиком лежащую в исходной окрестности. В ней бесконечно много членов, значит, EQBASIS00058END — частичный предел. Для EQBASIS00059END аналогично. Каждый частичный предел находится между нижним и верхним; обычный предел существует тогда и только тогда, когда они совпадают.</p>\n<h2 id=\"sec4\">3.5. Критерий Коши</h2>\n<p><strong>Определение.</strong> Последовательность фундаментальна, если\nEQBASIS00060END\nРавносильно: EQBASIS00061END при любых EQBASIS00062END.</p>\n<h2 id=\"sec5\">Критерий Коши для последовательности</h2>\n<p><strong>Теорема (критерий Коши).</strong> Числовая последовательность сходится тогда и только тогда, когда она фундаментальна.</p>\n<p><strong>Доказательство.</strong> Если EQBASIS00063END, то для любого EQBASIS00064END при EQBASIS00065END имеем EQBASIS00066END и EQBASIS00067END, откуда EQBASIS00068END.</p>\n<p>Обратно, пусть последовательность фундаментальна. Возьмём EQBASIS00069END: найдётся EQBASIS00070END, такое что при EQBASIS00071END верно EQBASIS00072END. Вне EQBASIS00073END могут находиться лишь члены конечного начального отрезка. Следовательно, последовательность ограничена, например, по модулю числом EQBASIS00074END. По теореме Больцано — Вейерштрасса у неё есть частичный предел EQBASIS00075END.</p>\n<p>Если последовательность не сходится к EQBASIS00076END, то некоторый бесконечный набор её членов остаётся вне окрестности EQBASIS00077END. Из него можно выделить сходящуюся подпоследовательность с пределом EQBASIS00078END. Возьмём EQBASIS00079END. Сколь угодно далеко в последовательности найдутся члены в EQBASIS00080END и EQBASIS00081END; расстояние между ними больше EQBASIS00082END. Противоречие с фундаментальностью.</p>\n<p>Отрицание фундаментальности (меняется порядок кванторов):\nEQBASIS00083END</p>\n<p><img alt=\"Три числовые прямые к критерию Коши\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MTAgNDEwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPtCi0YDQuCDRh9C40YHQu9C+0LLRi9C1INC/0YDRj9C80YvQtSDQuiDQutGA0LjRgtC10YDQuNGOINCa0L7RiNC4PC90aXRsZT4KPGRlc2MgaWQ9ImRlc2MiPtCd0LAg0L/QtdGA0LLQvtC5INGC0L7Rh9C60LggYSBuINC4IGEgbSDQvdCw0YXQvtC00Y/RgtGB0Y8g0LHQu9C40LfQutC+INC6IGEuINCd0LAg0LLRgtC+0YDQvtC5INGF0LLQvtGB0YIg0L/QvtGB0LvQtdC00L7QstCw0YLQtdC70YzQvdC+0YHRgtC4INC70LXQttC40YIg0LIg0LXQtNC40L3QuNGH0L3QvtC5INC+0LrRgNC10YHRgtC90L7RgdGC0LggYSBOLiDQndCwINGC0YDQtdGC0YzQtdC5INC/0L7QutCw0LfQsNC90Ysg0LTQstC1INC90LXQv9C10YDQtdGB0LXQutCw0Y7RidC40LXRgdGPINC+0LrRgNC10YHRgtC90L7RgdGC0Lgg0L7QutC+0LvQviBBMSDQuCBBLjwvZGVzYz4KPGRlZnM+PG1hcmtlciBpZD0iYXJyb3ciIHZpZXdCb3g9IjAgMCA4IDgiIHJlZlg9IjciIHJlZlk9IjQiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTEgMUw3IDRMMSA3IiBmaWxsPSJub25lIiBzdHJva2U9IiMyODM5NTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iNjA4IiBoZWlnaHQ9IjQwOCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNjYmQ1ZTEiLz4KPGcgc3Ryb2tlPSIjMjgzOTUxIiBzdHJva2Utd2lkdGg9IjEuNyIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiPjxwYXRoIGQ9Ik03MiA4OEg1NTAiLz48cGF0aCBkPSJNNzIgMjEwSDU1MCIvPjxwYXRoIGQ9Ik03MiAzMzhINTUwIi8+PC9nPgo8ZyBzdHJva2U9IiM1ZDdlYWUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTkwIDg4SDQ0MSIvPjxwYXRoIGQ9Ik0xNzkgMjEwSDQ1MyIvPjxwYXRoIGQ9Ik0xMTQgMzM4SDI1ME0zNjggMzM4SDUwNCIvPjwvZz4KPGcgc3Ryb2tlPSIjMjgzOTUxIiBzdHJva2Utd2lkdGg9IjEuNCI+PHBhdGggZD0iTTE5MCA4MHYxNk0zMTYgODB2MTZNNDQxIDgwdjE2TTE3OSAyMDJ2MTZNMzE2IDIwMnYxNk00NTMgMjAydjE2TTExNCAzMzB2MTZNMTgyIDMzMHYxNk0yNTAgMzMwdjE2TTM2OCAzMzB2MTZNNDM2IDMzMHYxNk01MDQgMzMwdjE2Ii8+PC9nPgo8ZyBmaWxsPSIjMzg1YzkxIj48Y2lyY2xlIGN4PSIyNzEiIGN5PSI4OCIgcj0iNCIvPjxjaXJjbGUgY3g9IjM3MiIgY3k9Ijg4IiByPSI0Ii8+PGNpcmNsZSBjeD0iMjM2IiBjeT0iMjEwIiByPSI0Ii8+PGNpcmNsZSBjeD0iMzk1IiBjeT0iMjEwIiByPSI0Ii8+PGNpcmNsZSBjeD0iMjA3IiBjeT0iMzM4IiByPSI0Ii8+PGNpcmNsZSBjeD0iNDEwIiBjeT0iMzM4IiByPSI0Ii8+PC9nPgo8ZyBmaWxsPSIjMjgzOTUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiI+Cjx0ZXh0IHg9IjMwNiIgeT0iMzUiIGZvbnQtd2VpZ2h0PSJib2xkIj7QodGF0L7QtNC40LzQvtGB0YLRjCDih5Ig0YTRg9C90LTQsNC80LXQvdGC0LDQu9GM0L3QvtGB0YLRjDwvdGV4dD4KPHRleHQgeD0iMjcxIiB5PSI3NCI+YeKCmTwvdGV4dD48dGV4dCB4PSIzNzIiIHk9Ijc0Ij5h4oKYPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTE4Ij5hIOKIkiDOtS8yPC90ZXh0Pjx0ZXh0IHg9IjMxNiIgeT0iMTE4Ij5hPC90ZXh0Pjx0ZXh0IHg9IjQ0MSIgeT0iMTE4Ij5hICsgzrUvMjwvdGV4dD4KPHRleHQgeD0iMzA2IiB5PSIxNTgiIGZvbnQtd2VpZ2h0PSJib2xkIj7QntCz0YDQsNC90LjRh9C10L3QvdC+0YHRgtGMINGE0YPQvdC00LDQvNC10L3RgtCw0LvRjNC90L7QuSDQv9C+0YHQu9C10LTQvtCy0LDRgtC10LvRjNC90L7RgdGC0Lg8L3RleHQ+Cjx0ZXh0IHg9IjE3OSIgeT0iMjM4Ij5hPHRzcGFuIGJhc2VsaW5lLXNoaWZ0PSJzdWIiIGZvbnQtc2l6ZT0iMTIiPk48L3RzcGFuPiDiiJIgMTwvdGV4dD48dGV4dCB4PSIzMTYiIHk9IjIzOCI+YTx0c3BhbiBiYXNlbGluZS1zaGlmdD0ic3ViIiBmb250LXNpemU9IjEyIj5OPC90c3Bhbj48L3RleHQ+PHRleHQgeD0iNDUzIiB5PSIyMzgiPmE8dHNwYW4gYmFzZWxpbmUtc2hpZnQ9InN1YiIgZm9udC1zaXplPSIxMiI+TjwvdHNwYW4+ICsgMTwvdGV4dD4KPHRleHQgeD0iMzA2IiB5PSIyODAiIGZvbnQtd2VpZ2h0PSJib2xkIj7QlNCy0LAg0YDQsNC30LvQuNGH0L3Ri9GFINGH0LDRgdGC0LjRh9C90YvRhSDQv9GA0LXQtNC10LvQsDwvdGV4dD4KPHRleHQgeD0iMjA3IiB5PSIzMjEiPmHigpg8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSIzMjEiPmHigpk8L3RleHQ+PHRleHQgeD0iMTgyIiB5PSIzNjciPkHigoE8L3RleHQ+PHRleHQgeD0iNDM2IiB5PSIzNjciPkE8L3RleHQ+PHRleHQgeD0iMTgyIiB5PSIzOTMiPlXOtShB4oKBKTwvdGV4dD48dGV4dCB4PSI0MzYiIHk9IjM5MyI+Vc61KEEpPC90ZXh0Pgo8L2c+PC9zdmc+\"/></p>\n<p><em>Числовые прямые к доказательству критерия Коши.</em></p>\n<p><strong>Теорема (критерий отсутствия сходимости по Коши).</strong> Последовательность не является сходящейся тогда и только тогда, когда она не фундаментальна. Пример: EQBASIS00084END; для проверки берут EQBASIS00085END и EQBASIS00086END. [На фото оценка не выписана.]</p>\n",
+  "text": "Фото 21–28 Частичный предел При выборе подпоследовательности окрестности точки a уменьшаются. Определение. Если   — натуральные номера, то   называется подпоследовательностью  . Частичный предел — предел некоторой подпоследовательности. Например, у   ровно два частичных предела:   по чётным номерам и   по нечётным. Лемма. Геометрический критерий.   — частичный предел последовательности тогда и только тогда, когда в каждой его окрестности лежат значения бесконечного числа её членов. Здесь считаются члены с разными номерами, даже если значения совпали. Для обычного предела, напротив, вне каждой окрестности должно быть лишь конечное число членов. Доказательство. У сходящейся к   подпоследовательности в каждой окрестности лежат все члены начиная с некоторого номера. Обратно, последовательно выбираем   с  . Такой выбор возможен, поскольку номеров в каждой окрестности бесконечно много. Тогда   для конечного  . Лемма. Если  , то любая подпоследовательность имеет предел  . Вложенные отрезки Вложенные отрезки при дихотомии. Определение. Отрезки   вложены, если   для всех  . Они стягиваются, если  . Теорема Кантора о вложенных отрезках. Пусть   и  . Тогда\n \nЕсли отрезки стягиваются, пересечение состоит из единственной точки  . Для полуинтервалов утверждение вообще неверно:  . Доказательство. Вложенность даёт   при любых  . По теореме о разделении  , поэтому весь отрезок   содержится в пересечении. Если  , найдётся   и   исключается из  -го отрезка; для   аналогично. Если отрезки стягиваются, то  . Теорема Больцано — Вейерштрасса Определение. Предельное множество   состоит из всех частичных пределов последовательности. Для сходящейся последовательности  , для   —  ; при перечислении всех рациональных без повторений любая действительная точка является частичным пределом. Теорема. У всякой ограниченной последовательности есть конечный частичный предел. Если последовательность не ограничена сверху, то   является частичным пределом, а если не ограничена снизу, то   является частичным пределом. Если учитываются эти бесконечные пределы,   всегда непусто. Доказательство ограниченного случая: дихотомия. Берём отрезок со всеми членами, делим пополам, выбираем половину, содержащую бесконечно много членов, и повторяем. Получаем последовательность вложенных отрезков длины   и их общую точку  . При достаточно большом   выбранный отрезок целиком помещается в   и содержит бесконечно много членов; следовательно,   — частичный предел. Критерий существования предела через  . Последовательность имеет предел  , если и только если   (с учётом бесконечных частичных пределов). Необходимость следует из свойства подпоследовательностей. Если   не предел, найдётся окрестность  , вне которой лежат бесконечно многие члены. Они образуют подпоследовательность, у которой по теореме Больцано — Вейерштрасса есть частичный предел вне этой окрестности. Он является частичным пределом и исходной последовательности и не равен  , противоречие. 3.3. Верхний и нижний пределы Определение.   Утверждение. Верхний и нижний пределы сами являются частичными пределами, то есть это   и  . Доказательство для конечного  . В любой окрестности   выбираем  ; можно взять достаточно малую окрестность  , целиком лежащую в исходной окрестности. В ней бесконечно много членов, значит,   — частичный предел. Для   аналогично. Каждый частичный предел находится между нижним и верхним; обычный предел существует тогда и только тогда, когда они совпадают. 3.5. Критерий Коши Определение. Последовательность фундаментальна, если\n \nРавносильно:   при любых  . Критерий Коши для последовательности Теорема (критерий Коши). Числовая последовательность сходится тогда и только тогда, когда она фундаментальна. Доказательство. Если  , то для любого   при   имеем   и  , откуда  . Обратно, пусть последовательность фундаментальна. Возьмём  : найдётся  , такое что при   верно  . Вне   могут находиться лишь члены конечного начального отрезка. Следовательно, последовательность ограничена, например, по модулю числом  . По теореме Больцано — Вейерштрасса у неё есть частичный предел  . Если последовательность не сходится к  , то некоторый бесконечный набор её членов остаётся вне окрестности  . Из него можно выделить сходящуюся подпоследовательность с пределом  . Возьмём  . Сколь угодно далеко в последовательности найдутся члены в   и  ; расстояние между ними больше  . Противоречие с фундаментальностью. Отрицание фундаментальности (меняется порядок кванторов):\n  Числовые прямые к доказательству критерия Коши. Теорема (критерий отсутствия сходимости по Коши). Последовательность не является сходящейся тогда и только тогда, когда она не фундаментальна. Пример:  ; для проверки берут   и  . [На фото оценка не выписана.]",
+  "toc": [
+    "Частичный предел",
+    "Вложенные отрезки",
+    "Теорема Больцано — Вейерштрасса",
+    "3.3. Верхний и нижний пределы",
+    "3.5. Критерий Коши",
+    "Критерий Коши для последовательности"
+  ],
+  "eq": [
+    [
+      "n_1<n_2<\\cdots",
+      false
+    ],
+    [
+      "b_k=a_{n_k}",
+      false
+    ],
+    [
+      "a_n",
+      false
+    ],
+    [
+      "a_n=(-1)^n",
+      false
+    ],
+    [
+      "1",
+      false
+    ],
+    [
+      "-1",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "n_k>n_{k-1}",
+      false
+    ],
+    [
+      "a_{n_k}\\in U_{1/k}(a)",
+      false
+    ],
+    [
+      "|a_{n_k}-a|<1/k\\to0",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "a_n\\to a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "[a_n,b_n]",
+      false
+    ],
+    [
+      "[a_{n+1},b_{n+1}]\\subset[a_n,b_n]",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "b_n-a_n\\to0",
+      false
+    ],
+    [
+      "A=\\{a_n:n\\in\\mathbb N\\}",
+      false
+    ],
+    [
+      "B=\\{b_n:n\\in\\mathbb N\\}",
+      false
+    ],
+    [
+      "\\bigcap_{n=1}^\\infty[a_n,b_n]=[\\sup A,\\inf B]\\ne\\varnothing.",
+      true
+    ],
+    [
+      "\\sup A=\\inf B=\\lim a_n=\\lim b_n",
+      false
+    ],
+    [
+      "\\bigcap_{n=1}^\\infty(0,1/n]=\\varnothing",
+      false
+    ],
+    [
+      "a_k\\le b_n",
+      false
+    ],
+    [
+      "k,n",
+      false
+    ],
+    [
+      "a_n\\le\\sup A\\le\\inf B\\le b_n",
+      false
+    ],
+    [
+      "[\\sup A,\\inf B]",
+      false
+    ],
+    [
+      "x<\\sup A",
+      false
+    ],
+    [
+      "a_n>x",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "x>\\inf B",
+      false
+    ],
+    [
+      "0\\le\\inf B-\\sup A\\le b_n-a_n\\to0",
+      false
+    ],
+    [
+      "L(\\{a_n\\})",
+      false
+    ],
+    [
+      "L=\\{a\\}",
+      false
+    ],
+    [
+      "(-1)^n",
+      false
+    ],
+    [
+      "L=\\{-1,1\\}",
+      false
+    ],
+    [
+      "+\\infty",
+      false
+    ],
+    [
+      "-\\infty",
+      false
+    ],
+    [
+      "L",
+      false
+    ],
+    [
+      "(b-a)/2^n",
+      false
+    ],
+    [
+      "a_*",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "(a_*-\\varepsilon,a_*+\\varepsilon)",
+      false
+    ],
+    [
+      "a_*",
+      false
+    ],
+    [
+      "L",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "L=\\{a\\}",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "\\varlimsup_{n\\to\\infty}a_n=\\sup L,\\qquad\n\\varliminf_{n\\to\\infty}a_n=\\inf L.",
+      true
+    ],
+    [
+      "\\max L",
+      false
+    ],
+    [
+      "\\min L",
+      false
+    ],
+    [
+      "\\sup L",
+      false
+    ],
+    [
+      "\\sup L",
+      false
+    ],
+    [
+      "a\\in L",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "\\sup L",
+      false
+    ],
+    [
+      "\\inf L",
+      false
+    ],
+    [
+      "\\forall\\varepsilon>0\\ \\exists N\\in\\mathbb N:\\ \n\\forall n\\ge N\\ \\forall p\\in\\mathbb N,\\quad |a_{n+p}-a_n|<\\varepsilon.",
+      true
+    ],
+    [
+      "|a_{n'}-a_n|<\\varepsilon",
+      false
+    ],
+    [
+      "n',n\\ge N",
+      false
+    ],
+    [
+      "a_n\\to a",
+      false
+    ],
+    [
+      "\\varepsilon>0",
+      false
+    ],
+    [
+      "n,m\\ge N(\\varepsilon)",
+      false
+    ],
+    [
+      "|a_n-a|<\\varepsilon/2",
+      false
+    ],
+    [
+      "|a_m-a|<\\varepsilon/2",
+      false
+    ],
+    [
+      "|a_n-a_m|\\le |a_n-a|+|a-a_m|<\\varepsilon",
+      false
+    ],
+    [
+      "\\varepsilon=1",
+      false
+    ],
+    [
+      "N",
+      false
+    ],
+    [
+      "n\\ge N",
+      false
+    ],
+    [
+      "|a_n-a_N|<1",
+      false
+    ],
+    [
+      "(a_N-1,a_N+1)",
+      false
+    ],
+    [
+      "C=\\max\\{|a_1|,\\dots,|a_{N-1}|,|a_N-1|,|a_N+1|\\}",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "A_1\\ne A",
+      false
+    ],
+    [
+      "\\varepsilon=|A-A_1|/3",
+      false
+    ],
+    [
+      "U_\\varepsilon(A_1)",
+      false
+    ],
+    [
+      "U_\\varepsilon(A)",
+      false
+    ],
+    [
+      "\\varepsilon",
+      false
+    ],
+    [
+      "\\exists\\varepsilon>0\\quad \\forall N\\in\\mathbb N\\quad\\exists n,m\\ge N:\\ |a_n-a_m|\\ge \\varepsilon.",
+      true
+    ],
+    [
+      "S_n=\\sum_{k=1}^{n}1/k",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "2n",
+      false
+    ]
+  ]
+}

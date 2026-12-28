@@ -1,0 +1,97 @@
+{
+  "n": 4,
+  "title": "Элементы гидродинамики. Уравнение Бернулли",
+  "html": "<p>Фото 7</p>\n<h2 id=\"sec0\">Элементы гидродинамики</h2>\n<p>(Идеальная, несжимаемая жидкость.)</p>\n<p>Ламинарное течение.</p>\n<p><img alt=\"Трубка тока\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgd2lkdGg9IjM2MCIgaGVpZ2h0PSIyMDIiIHZpZXdCb3g9IjAgMCAzNjAgMjAyIj48dGl0bGU+0KLRgNGD0LHQutCwINGC0L7QutCwPC90aXRsZT4KPGRlZnM+CjxtYXJrZXIgaWQ9ImEwIiB2aWV3Qm94PSIwIDAgMTAgOCIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNiIgcmVmWD0iOSIgcmVmWT0iNCIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDAgTDEwIDQgTDAgOCBMMi43IDQgWiIgZmlsbD0iIzIyMzM0YiIvPjwvbWFya2VyPgo8bWFya2VyIGlkPSJhMSIgdmlld0JveD0iMCAwIDEwIDgiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjYiIHJlZlg9IjkiIHJlZlk9IjQiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAwIEwxMCA0IEwwIDggTDIuNyA0IFoiIGZpbGw9IiMyOTVhOTEiLz48L21hcmtlcj4KPG1hcmtlciBpZD0iYTIiIHZpZXdCb3g9IjAgMCAxMCA4IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI5IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMCBMMTAgNCBMMCA4IEwyLjcgNCBaIiBmaWxsPSIjNzU4Mzk4Ii8+PC9tYXJrZXI+CjxtYXJrZXIgaWQ9ImEzIiB2aWV3Qm94PSIwIDAgMTAgOCIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNiIgcmVmWD0iOSIgcmVmWT0iNCIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDAgTDEwIDQgTDAgOCBMMi43IDQgWiIgZmlsbD0iIzIxNmY3NSIvPjwvbWFya2VyPgo8L2RlZnM+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPHBhdGggZD0iTTQ3IDEwMSBRMTQwIDIzIDI2OCAyM0wyNzkgMTMwIFExNTMgMTI5IDY2IDE4NFoiIHN0cm9rZT0iIzc1ODM5OCIgc3Ryb2tlLXdpZHRoPSIxLjI1IiBmaWxsPSIjZjZmOWZjIi8+CjxwYXRoIGQ9Ik01NCAxMTggUTE0MiA0NSAyMzAgNDQiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjMiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik01OSAxMzUgUTE0NCA2NiAyMzIgNjUiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjMiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik02NCAxNTIgUTE0NiA4NyAyMzQgODYiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjMiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik02OSAxNjkgUTE0OCAxMDggMjM2IDEwNyIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMyIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhMSkiLz4KPHBhdGggZD0iTTQ3IDEwMUM1IDExOCA1NCAyMDYgNzQgMTc5QzEwMSAxNTEgNzAgMTA2IDQ3IDEwMVogTTI2OCAyM0MyNDIgNDEgMjUxIDEzMyAyNzkgMTMwQzMwNCAxMjcgMjg5IDU1IDI2OCAyM1oiIHN0cm9rZT0iIzIyMzM0YiIgc3Ryb2tlLXdpZHRoPSIxLjciIGZpbGw9IiNmZmYiLz4KPHBhdGggZD0iTTE2IDE4M0wzOSAxNjEiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2ExKSIvPgo8cGF0aCBkPSJNMjkxIDc1TDMzOSA2MiIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+Cjx0ZXh0IHg9IjI1IiB5PSIxNTYiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMzM0YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+duKCgTwvdGV4dD4KPHRleHQgeD0iNTciIHk9IjE0NSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5T4oKBPC90ZXh0Pgo8dGV4dCB4PSIyNzIiIHk9Ijg2IiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMyMjMzNGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlPigoI8L3RleHQ+Cjx0ZXh0IHg9IjMxNyIgeT0iNTMiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMzM0YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+duKCgjwvdGV4dD4KPC9nPjwvc3ZnPgo=\"/></p>\n<p><em>Трубка тока</em></p>\n<p>EQBASIS00000END — плотность.</p>\n<p>За EQBASIS00001END:</p>\n<p>EQBASIS00002END</p>\n<p><strong>Ур-е непрерывности</strong></p>\n<p>EQBASIS00003END</p>\n<p>Если EQBASIS00004END, то EQBASIS00005END (т. е. жидкость не сжимается).</p>\n<h2 id=\"sec1\">Уравнение Бернулли</h2>\n<p><img alt=\"Уравнение Бернулли\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgd2lkdGg9IjQ1OSIgaGVpZ2h0PSIyNTIiIHZpZXdCb3g9IjAgMCA0NTkgMjUyIj48dGl0bGU+0KPRgNCw0LLQvdC10L3QuNC1INCR0LXRgNC90YPQu9C70Lg8L3RpdGxlPgo8ZGVmcz4KPG1hcmtlciBpZD0iYTAiIHZpZXdCb3g9IjAgMCAxMCA4IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI5IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMCBMMTAgNCBMMCA4IEwyLjcgNCBaIiBmaWxsPSIjMjIzMzRiIi8+PC9tYXJrZXI+CjxtYXJrZXIgaWQ9ImExIiB2aWV3Qm94PSIwIDAgMTAgOCIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNiIgcmVmWD0iOSIgcmVmWT0iNCIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDAgTDEwIDQgTDAgOCBMMi43IDQgWiIgZmlsbD0iIzI5NWE5MSIvPjwvbWFya2VyPgo8bWFya2VyIGlkPSJhMiIgdmlld0JveD0iMCAwIDEwIDgiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjYiIHJlZlg9IjkiIHJlZlk9IjQiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAwIEwxMCA0IEwwIDggTDIuNyA0IFoiIGZpbGw9IiM3NTgzOTgiLz48L21hcmtlcj4KPG1hcmtlciBpZD0iYTMiIHZpZXdCb3g9IjAgMCAxMCA4IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI5IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMCBMMTAgNCBMMCA4IEwyLjcgNCBaIiBmaWxsPSIjMjE2Zjc1Ii8+PC9tYXJrZXI+CjwvZGVmcz48ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNODAgMTIxIFExOTIgMjkgMzM5IDMyIEwzNDMgMTA0IFEyMjMgMTA2IDEzNCAyMDNaIiBzdHJva2U9IiMyMjMzNGIiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSIjZjlmYmZkIi8+CjxwYXRoIGQ9Ik04MCAxMjFDMzIgMTUxIDExMSAyMzggMTM0IDIwM0MxNTkgMTc0IDExNCAxMDcgODAgMTIxWiBNMzM5IDMyQzMxNyAzNyAzMjYgMTEzIDM0MyAxMDRDMzYzIDk4IDM1MyAzMCAzMzkgMzJaIiBzdHJva2U9IiMyMjMzNGIiIHN0cm9rZS13aWR0aD0iMS41IiBmaWxsPSIjZmZmIi8+CjxwYXRoIGQ9Ik0xMjMgOTFRMTc1IDkwIDE3NCAxNjQgTTI4OCAzNVEyNzYgNjYgMjkyIDEwOSIgc3Ryb2tlPSIjNzU4Mzk4IiBzdHJva2Utd2lkdGg9IjEuNyIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNMjggMTkxTDcwIDE2NSIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik0zNDQgNzhMNDAyIDc4IiBzdHJva2U9IiMyOTVhOTEiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhMSkiLz4KPHBhdGggZD0iTTg1IDE0NUwxMjMgMTE3IiBzdHJva2U9IiMyMTZmNzUiIHN0cm9rZS13aWR0aD0iMS4zNSIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhMykiLz4KPHBhdGggZD0iTTEwNCAxNjlMMTQyIDE0MSIgc3Ryb2tlPSIjMjE2Zjc1IiBzdHJva2Utd2lkdGg9IjEuMzUiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTMpIi8+CjxwYXRoIGQ9Ik03OSAxMjdRMzQgMTAxIDQyIDc0IE0zNDggOTVRMzk4IDk5IDQxMiAxMjAiIHN0cm9rZT0iIzc1ODM5OCIgc3Ryb2tlLXdpZHRoPSIxLjM1IiBmaWxsPSJub25lIi8+CjxwYXRoIGQ9Ik0xNDkgMjEyTDE4NyAxNzMiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjQiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIiBtYXJrZXItc3RhcnQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik0yOTQgMTI3TDM0MiAxMjEiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjQiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIiBtYXJrZXItc3RhcnQ9InVybCgjYTEpIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyMTEiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMzM0YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+duKCgTwvdGV4dD4KPHRleHQgeD0iODEiIHk9IjIyNiIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Q4oKBPC90ZXh0Pgo8dGV4dCB4PSIxMDIiIHk9IjE4NCIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5T4oKBPC90ZXh0Pgo8dGV4dCB4PSIzNyIgeT0iNjMiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMzM0YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ZFbigoE8L3RleHQ+Cjx0ZXh0IHg9IjgzIiB5PSI5OCIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5kbTwvdGV4dD4KPHRleHQgeD0iMzYxIiB5PSIzOSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5T4oKCPC90ZXh0Pgo8dGV4dCB4PSI0MDYiIHk9IjUzIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMyMjMzNGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlDigoI8L3RleHQ+Cjx0ZXh0IHg9IjQxMSIgeT0iMTQwIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMyMjMzNGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmRW4oKCPC90ZXh0Pgo8dGV4dCB4PSIzMjEiIHk9IjE0NiIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE1IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj524oKCIGR0PC90ZXh0Pgo8dGV4dCB4PSIyMTMiIHk9IjIxOCIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5keOKCgSA9IHbigoEgZHQ8L3RleHQ+CjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00006END</p>\n<p>EQBASIS00007END</p>\n<p>EQBASIS00008END</p>\n<p>EQBASIS00009END — плотность энергии (удельная энергия).</p>\n<p>EQBASIS00010END</p>\n<p>(EQBASIS00011END — внутр. энергия), если сжимаема.</p>\n<p>EQBASIS00012END</p>\n<p>EQBASIS00013END</p>\n<p>Если жидкость идеальная (несжимаемая) EQBASIS00014END.</p>\n<p><strong>Ур-е Бернулли</strong></p>\n<p>EQBASIS00015END</p>\n<p>Пусть EQBASIS00016END, тогда</p>\n<p>EQBASIS00017END</p>\n<h2 id=\"sec2\">Формула Торричелли</h2>\n<p><img alt=\"Формула Торричелли\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyMjUiIHZpZXdCb3g9IjAgMCAzMjAgMjI1Ij48dGl0bGU+0KTQvtGA0LzRg9C70LAg0KLQvtGA0YDQuNGH0LXQu9C70Lg8L3RpdGxlPgo8ZGVmcz4KPG1hcmtlciBpZD0iYTAiIHZpZXdCb3g9IjAgMCAxMCA4IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI5IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMCBMMTAgNCBMMCA4IEwyLjcgNCBaIiBmaWxsPSIjMjIzMzRiIi8+PC9tYXJrZXI+CjxtYXJrZXIgaWQ9ImExIiB2aWV3Qm94PSIwIDAgMTAgOCIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNiIgcmVmWD0iOSIgcmVmWT0iNCIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDAgTDEwIDQgTDAgOCBMMi43IDQgWiIgZmlsbD0iIzI5NWE5MSIvPjwvbWFya2VyPgo8bWFya2VyIGlkPSJhMiIgdmlld0JveD0iMCAwIDEwIDgiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjYiIHJlZlg9IjkiIHJlZlk9IjQiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAwIEwxMCA0IEwwIDggTDIuNyA0IFoiIGZpbGw9IiM3NTgzOTgiLz48L21hcmtlcj4KPG1hcmtlciBpZD0iYTMiIHZpZXdCb3g9IjAgMCAxMCA4IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI5IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMCBMMTAgNCBMMCA4IEwyLjcgNCBaIiBmaWxsPSIjMjE2Zjc1Ii8+PC9tYXJrZXI+CjwvZGVmcz48ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNNzggMjkgVjE3NyBIMjA0VjE2NSBNMjA0IDE2MVYyOSIgc3Ryb2tlPSIjMjIzMzRiIiBzdHJva2Utd2lkdGg9IjIuMSIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNNzkgNTRIMjAzVjE3NUg3OVoiIHN0cm9rZT0iI2VkZjZmZCIgc3Ryb2tlLXdpZHRoPSIwLjQiIGZpbGw9IiNlZGY2ZmQiLz4KPHBhdGggZD0iTTc5IDU0TDIwMyA1NCIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuNyIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNNTYgNTRMNTYgMTc2IiBzdHJva2U9IiM3NTgzOTgiIHN0cm9rZS13aWR0aD0iMS4zNSIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhMikiIG1hcmtlci1zdGFydD0idXJsKCNhMikiLz4KPHBhdGggZD0iTTIwNCAxNjdMMjg5IDE2NyIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CjxwYXRoIGQ9Ik0yMDQgMTczUTIyMCAxNzcgMjYwIDE3MU0yMDQgMTYxUTIyMiAxNTYgMjU4IDE2MyIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMSIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNMTAwIDcxTDExMiA3MSIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMSIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNMTYzIDg2TDE3NSA4NiIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMSIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNMTIxIDEwMkwxMzMgMTAyIiBzdHJva2U9IiMyOTVhOTEiIHN0cm9rZS13aWR0aD0iMS4xIiBmaWxsPSJub25lIi8+CjxwYXRoIGQ9Ik0xNzEgMTM0TDE4MyAxMzQiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjEiIGZpbGw9Im5vbmUiLz4KPHBhdGggZD0iTTkyIDEyNUwxMDQgMTI1IiBzdHJva2U9IiMyOTVhOTEiIHN0cm9rZS13aWR0aD0iMS4xIiBmaWxsPSJub25lIi8+CjxwYXRoIGQ9Ik0xMjIgMTUzTDEzNCAxNTMiIHN0cm9rZT0iIzI5NWE5MSIgc3Ryb2tlLXdpZHRoPSIxLjEiIGZpbGw9Im5vbmUiLz4KPHBhdGggZD0iTTE0MiAxMjNMMTU0IDEyMyIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMSIgZmlsbD0ibm9uZSIvPgo8cGF0aCBkPSJNMTA4IDg1TDEyMCA4NSIgc3Ryb2tlPSIjMjk1YTkxIiBzdHJva2Utd2lkdGg9IjEuMSIgZmlsbD0ibm9uZSIvPgo8dGV4dCB4PSIzNiIgeT0iMTIxIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMyMjMzNGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmg8L3RleHQ+Cjx0ZXh0IHg9IjEyOSIgeT0iNDIiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzIyMzM0YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UOKCgDwvdGV4dD4KPHRleHQgeD0iMTgwIiB5PSI0MiIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5T4oKAPC90ZXh0Pgo8dGV4dCB4PSIyMjEiIHk9IjE5NCIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5T4oKBPC90ZXh0Pgo8dGV4dCB4PSIyNzgiIHk9IjE5NCIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Q4oKAPC90ZXh0Pgo8dGV4dCB4PSIyNDAiIHk9IjE0NiIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMjIzMzRiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj52ID88L3RleHQ+CjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00018END</p>\n<p>EQBASIS00019END, тогда скоростью EQBASIS00020END пренебрегаем.</p>\n",
+  "text": "Фото 7 Элементы гидродинамики (Идеальная, несжимаемая жидкость.) Ламинарное течение. Трубка тока   — плотность. За  :   Ур-е непрерывности   Если  , то   (т. е. жидкость не сжимается). Уравнение Бернулли         — плотность энергии (удельная энергия).   (  — внутр. энергия), если сжимаема.     Если жидкость идеальная (несжимаемая)  . Ур-е Бернулли   Пусть  , тогда   Формула Торричелли    , тогда скоростью   пренебрегаем.",
+  "toc": [
+    "Элементы гидродинамики",
+    "Уравнение Бернулли",
+    "Формула Торричелли"
+  ],
+  "eq": [
+    [
+      "\\rho",
+      false
+    ],
+    [
+      "dt",
+      false
+    ],
+    [
+      "dm:\\quad S_1V_1\\,dt\\cdot\\rho_1=S_2V_2\\,dt\\cdot\\rho_2.",
+      true
+    ],
+    [
+      "SV\\rho=\\mathrm{const}.",
+      true
+    ],
+    [
+      "\\rho=\\mathrm{const}",
+      false
+    ],
+    [
+      "SV=\\mathrm{const}",
+      false
+    ],
+    [
+      "dx_1=V_1\\,dt,\\qquad dm=\\rho\\cdot S_1\\cdot V_1\\,dt.",
+      true
+    ],
+    [
+      "\\begin{aligned}\nA&=P_1S_1\\,dx_1-P_2S_2\\,dx_2\\\\\n&=P_1\\,dV_1-P_2\\,dV_2\n=\\left(\\frac{P_1}{\\rho_1}-\\frac{P_2}{\\rho_2}\\right)\\cdot dm.\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\Delta K=\\varepsilon_2\\,dm-\\varepsilon_1\\,dm.",
+      true
+    ],
+    [
+      "\\varepsilon=\\dfrac{dK}{dm}",
+      false
+    ],
+    [
+      "\\varepsilon=\\underbrace{\\frac{V^2}{2}}_{E_\\text{к}}+\n\\underbrace{gh}_{E_\\text{п}}+u.",
+      true
+    ],
+    [
+      "u",
+      false
+    ],
+    [
+      "\\varepsilon_2-\\varepsilon_1=\\frac{P_1}{\\rho_1}-\\frac{P_2}{\\rho_2},\n\\qquad \\varepsilon+\\frac P\\rho=\\mathrm{const}.",
+      true
+    ],
+    [
+      "\\frac{V^2}{2}+gh+u+\\frac P\\rho=\\mathrm{const}.",
+      true
+    ],
+    [
+      "\\Rightarrow u=\\mathrm{const}",
+      false
+    ],
+    [
+      "\\frac{V^2}{2}+gh+\\frac P\\rho=\\mathrm{const}.",
+      true
+    ],
+    [
+      "gh=\\mathrm{const}",
+      false
+    ],
+    [
+      "\\frac{V^2}{2}+\\frac P\\rho=\\mathrm{const}.",
+      true
+    ],
+    [
+      "\\underbrace{\\frac{V_0^2}{2}}_{\\to0}+gh=\\frac{V^2}{2}\n\\quad\\Rightarrow\\quad V=\\sqrt{2gh}.",
+      true
+    ],
+    [
+      "S_0\\gg S_1",
+      false
+    ],
+    [
+      "V_0",
+      false
+    ]
+  ]
+}

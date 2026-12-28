@@ -1,0 +1,492 @@
+{
+  "n": 15,
+  "title": "Комплексные числа и разложение многочленов",
+  "html": "<p>Фото 120–127</p>\n<h2 id=\"sec0\">15. Комплексные числа. 15.1. Алгебраическая форма</h2>\n<p>EQBASIS00000END.</p>\n<p><strong>Определение.</strong> Комплексное число EQBASIS00001END, где EQBASIS00002END, EQBASIS00003END — мнимая единица. EQBASIS00004END тогда и только тогда, когда EQBASIS00005END, EQBASIS00006END.</p>\n<p>Числа EQBASIS00007END и EQBASIS00008END называются действительной и мнимой частями соответственно.\nEQBASIS00009END\nВ частности, EQBASIS00010END. Вычитание обратно сложению, деление на EQBASIS00011END обратно умножению: EQBASIS00012END. При EQBASIS00013END сравнение частей даёт EQBASIS00014END, EQBASIS00015END. [Неразборчиво: в конце записи системы решения явно не выписаны.]</p>\n<p><strong>Определения.</strong> Модуль EQBASIS00016END; сопряжённое число EQBASIS00017END.</p>\n<p><strong>Свойства модуля и сопряжения.</strong>\nEQBASIS00018END</p>\n<h2 id=\"sec1\">Действия, сопряжение и изображение на плоскости</h2>\n<p><em>11.12.</em> Сложение и умножение комплексных чисел удовлетворяют тем же алгебраическим свойствам, что и соответствующие операции для действительных чисел. Для чисел с EQBASIS00019END действия сводятся к действиям с действительными числами.</p>\n<p><strong>Свойства.</strong> Сопряжение перестановочно с операциями:\nEQBASIS00020END\nКроме того, EQBASIS00021END, EQBASIS00022END.</p>\n<h2 id=\"sec2\">15.2. Тригонометрическая форма комплексного числа</h2>\n<p>Числу EQBASIS00023END соответствует точка EQBASIS00024END, или радиус-вектор EQBASIS00025END. Горизонтальная ось — действительная, вертикальная — мнимая; точка EQBASIS00026END соответствует EQBASIS00027END. Сложение и вычитание чисел соответствуют сложению и вычитанию радиус-векторов. Сопряжение — осевая симметрия относительно действительной оси. Модуль EQBASIS00028END — расстояние EQBASIS00029END.</p>\n<p><img alt=\"Комплексная плоскость, сопряжение и сложение векторов\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjIwIiByb2xlPSJpbWciPjx0aXRsZT7Qn9C70L7RgdC60L7RgdGC0Ywg0LrQvtC80L/Qu9C10LrRgdC90YvRhSDRh9C40YHQtdC7INC4INGB0LvQvtC20LXQvdC40LU8L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMzgiIGhlaWdodD0iMjE4IiByeD0iMTQiIGZpbGw9IiNmYWZhZjciIHN0cm9rZT0iI2Q0ZGVkOSIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTcgMTAzSDE1NSBNNjMgMTc2VjI2IE0xODAgMTU2SDMyNSBNMjA3IDE4MlYyMiIgc3Ryb2tlPSIjNjU3Mjc0IiAvPjxwYXRoIGQ9Ik02MyAxMDNMMTIwIDU1bS0xMCAxIDEwLTEtMyA5IE02MyAxMDNMMTIwIDE1MW0tMy05IDMgOS0xMC0xIE0yMDcgMTU2TDI3NiAxMjUgTTIwNyAxNTZMMjMyIDkzIE0yMDcgMTU2TDMwMSA2MiIgc3Ryb2tlPSIjMTc2NDUyIiAvPjxwYXRoIGQ9Ik0yNzYgMTI1TDMwMSA2MiAyMzIgOTMiIHN0cm9rZT0iIzYzN2VhMyIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0Ii8+PHRleHQgeD0iMTI1IiB5PSI1NSI+ejwvdGV4dD48dGV4dCB4PSIxMjUiIHk9IjE1MSI+esyEPC90ZXh0Pjx0ZXh0IHg9IjE0MSIgeT0iOTYiPlJlPC90ZXh0Pjx0ZXh0IHg9IjcyIiB5PSIzNiI+SW08L3RleHQ+PHRleHQgeD0iMjczIiB5PSIxNDAiPnrigoE8L3RleHQ+PHRleHQgeD0iMjE2IiB5PSI4NCI+euKCgjwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjQ0Ij564oKBICsgeuKCgjwvdGV4dD48L2c+PHN0eWxlPnRleHR7Zm9udDoxNHB4IHN5c3RlbS11aSxzYW5zLXNlcmlmO2ZpbGw6IzE3M2EzNDtzdHJva2U6bm9uZX08L3N0eWxlPjwvc3ZnPg==\"/></p>\n<p><em>Комплексная плоскость, сопряжение и сложение векторов</em></p>\n<p><strong>Определение.</strong> Аргумент числа EQBASIS00030END — ориентированный угол между положительным направлением действительной оси и радиус-вектором EQBASIS00031END. Он определён с точностью до EQBASIS00032END:\nEQBASIS00033END\n<img alt=\"Аргумент комплексного числа\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjIwIiByb2xlPSJpbWciPjx0aXRsZT7QkNGA0LPRg9C80LXQvdGCINC60L7QvNC/0LvQtdC60YHQvdC+0LPQviDRh9C40YHQu9CwPC90aXRsZT48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzM4IiBoZWlnaHQ9IjIxOCIgcng9IjE0IiBmaWxsPSIjZmFmYWY3IiBzdHJva2U9IiNkNGRlZDkiLz48ZyBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTI1IDE0NUgyOTVtLTggLTUgOCA1LTggNSBNMTIwIDE4NVYyNW0tNSA4IDUtOCA1IDgiIHN0cm9rZT0iIzY1NzI3NCIgLz48cGF0aCBkPSJNMTIwIDE0NUwyNTQgNzNtLTEwIDEgMTAtMS01IDkiIHN0cm9rZT0iIzE3NjQ1MiIgLz48cGF0aCBkPSJNMTYzIDE0NSBBNDMgNDMgMCAwIDAgMTU4IDEyNSIgc3Ryb2tlPSIjYTg2YjNkIiAvPjx0ZXh0IHg9IjI1MyIgeT0iNjYiPno8L3RleHQ+PHRleHQgeD0iMTY0IiB5PSIxMzUiPs+GPC90ZXh0Pjx0ZXh0IHg9IjIyMSIgeT0iMTcxIj7PhiA9IGFyZyB6PC90ZXh0PjwvZz48c3R5bGU+dGV4dHtmb250OjE0cHggc3lzdGVtLXVpLHNhbnMtc2VyaWY7ZmlsbDojMTczYTM0O3N0cm9rZTpub25lfTwvc3R5bGU+PC9zdmc+\"/></p>\n<p><em>Аргумент комплексного числа</em></p>\n<p>Если EQBASIS00034END, то EQBASIS00035END, EQBASIS00036END.</p>\n<p><strong>Определение.</strong> Запись EQBASIS00037END называется тригонометрической формой. Для ненулевых EQBASIS00038END равенство EQBASIS00039END эквивалентно равенству модулей и разности аргументов, кратной EQBASIS00040END. Кроме того, EQBASIS00041END.</p>\n<p><strong>Теорема.</strong> При умножении ненулевых комплексных чисел модули перемножаются и аргументы складываются; при делении модули делятся и аргументы вычитаются (аргументы по модулю EQBASIS00042END).</p>\n<p><strong>Доказательство.</strong> Раскрывая произведение и используя формулы сложения углов, получаем\nEQBASIS00043END\nДля частного применяем правило произведения к EQBASIS00044END.</p>\n<p><strong>Следствие (формула Муавра).</strong> Если EQBASIS00045END и EQBASIS00046END, то\nEQBASIS00047END</p>\n<p><strong>Определение.</strong> Для EQBASIS00048END, EQBASIS00049END корни степени EQBASIS00050END из EQBASIS00051END — множество EQBASIS00052END. При EQBASIS00053END единственный корень — EQBASIS00054END. При EQBASIS00055END корни расположены в вершинах правильного EQBASIS00056END-угольника на окружности с центром в EQBASIS00057END и радиусом EQBASIS00058END.</p>\n<p><strong>Доказательство.</strong> Пусть EQBASIS00059END и EQBASIS00060END. По формуле Муавра и критерию равенства EQBASIS00061END тогда и только тогда, когда EQBASIS00062END и EQBASIS00063END. Поэтому\nEQBASIS00064END\n<img alt=\"Шесть корней на окружности\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjIwIiByb2xlPSJpbWciPjx0aXRsZT7QmtC+0YDQvdC4INGI0LXRgdGC0L7QuSDRgdGC0LXQv9C10L3QuCDQvdCwINC+0LrRgNGD0LbQvdC+0YHRgtC4PC90aXRsZT48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzM4IiBoZWlnaHQ9IjIxOCIgcng9IjE0IiBmaWxsPSIjZmFmYWY3IiBzdHJva2U9IiNkNGRlZDkiLz48ZyBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTI5IDExM0gyNzcgTTE1MCAxOTJWMzEiIHN0cm9rZT0iIzY1NzI3NCIgLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTMiIHI9IjY4IiBzdHJva2U9IiM2NTcyNzQiLz48cGF0aCBkPSJNMjEyLjgyIDg2Ljk4IEwxNTguODggNDUuNTggTDk2LjA1IDcxLjYwIEw4Ny4xOCAxMzkuMDIgTDE0MS4xMiAxODAuNDIgTDIwMy45NSAxNTQuNDAgTDIxMi44MiA4Ni45OCIgc3Ryb2tlPSIjMTc2NDUyIiAvPjxjaXJjbGUgY3g9IjIxMi44MjM4MDgyMTA3Njc0OCIgY3k9Ijg2Ljk3NzUyNjU5OTE3MzkiIHI9IjMiIGZpbGw9IiMxNzY0NTIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjE1OC44NzU3ODEwNzA5NjM1IiBjeT0iNDUuNTgxNzQ5NDI2NTgwOSIgcj0iMyIgZmlsbD0iIzE3NjQ1MiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iOTYuMDUxOTcyODYwMTk2MDIiIGN5PSI3MS42MDQyMjI4Mjc0MDY5NyIgcj0iMyIgZmlsbD0iIzE3NjQ1MiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iODcuMTc2MTkxNzg5MjMyNDkiIGN5PSIxMzkuMDIyNDczNDAwODI2MSIgcj0iMyIgZmlsbD0iIzE3NjQ1MiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iMTQxLjEyNDIxODkyOTAzNjQzIiBjeT0iMTgwLjQxODI1MDU3MzQxOTEiIHI9IjMiIGZpbGw9IiMxNzY0NTIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjIwMy45NDgwMjcxMzk4MDM5NyIgY3k9IjE1NC4zOTU3NzcxNzI1OTMwMyIgcj0iMyIgZmlsbD0iIzE3NjQ1MiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTE1MCAxMTNMMjEyLjgyIDg2Ljk4IiBzdHJva2U9IiNhODZiM2QiIC8+PHRleHQgeD0iMjE1IiB5PSI4NyI+z4gvNjwvdGV4dD48dGV4dCB4PSIyMjQiIHk9IjEzNiI+4oG24oiafHd8PC90ZXh0PjwvZz48c3R5bGU+dGV4dHtmb250OjE0cHggc3lzdGVtLXVpLHNhbnMtc2VyaWY7ZmlsbDojMTczYTM0O3N0cm9rZTpub25lfTwvc3R5bGU+PC9zdmc+\"/></p>\n<p><em>Шесть корней на окружности</em></p>\n<h2 id=\"sec3\">15.3. Экспонента комплексного числа</h2>\n<p><strong>Определение.</strong> Если EQBASIS00065END, то\nEQBASIS00066END</p>\n<p>EQBASIS00067END; EQBASIS00068END является аргументом EQBASIS00069END.\nПри EQBASIS00070END получаем <strong>формулу Эйлера</strong> EQBASIS00071END, а при EQBASIS00072END — EQBASIS00073END.</p>\n<p><strong>Определение.</strong> Запись EQBASIS00074END, где EQBASIS00075END, называется показательной формой комплексного числа.</p>\n<p><strong>Свойства экспоненты.</strong>\nEQBASIS00076END\n<strong>Определения.</strong>\nEQBASIS00077END\nEQBASIS00078END, EQBASIS00079END. Эти определения продолжают соответствующие определения для действительных чисел.</p>\n<h2 id=\"sec4\">15.4. Разложение многочлена на множители</h2>\n<p><strong>Определение.</strong> EQBASIS00080END, где EQBASIS00081END, EQBASIS00082END, EQBASIS00083END, называется многочленом степени EQBASIS00084END.</p>\n<p><strong>Предложение (деление на линейный множитель).</strong> Для всякого EQBASIS00085END имеем EQBASIS00086END, где частное EQBASIS00087END и остаток EQBASIS00088END определены единственным образом.</p>\n<p><strong>Доказательство.</strong> Подставим EQBASIS00089END и соберём степени EQBASIS00090END:\nEQBASIS00091END\nПодстановка EQBASIS00092END однозначно даёт EQBASIS00093END, а затем однозначно определяется частное.</p>\n<p><strong>Следствие.</strong> EQBASIS00094END — корень EQBASIS00095END тогда и только тогда, когда остаток равен нулю. Если EQBASIS00096END также является корнем частного, деление можно повторить. В записи EQBASIS00097END, EQBASIS00098END, число EQBASIS00099END — кратность корня.</p>\n<p><strong>Основная теорема алгебры.</strong> Всякий многочлен положительной степени над EQBASIS00100END имеет хотя бы один комплексный корень.</p>\n<p><strong>Теорема о разложении многочлена.</strong> С точностью до порядка множителей разложение единственно:\nEQBASIS00101END\n<strong>Следствие.</strong> Старший коэффициент, корни и их кратности однозначно задают многочлен. В конспекте далее отмечена связь с формулами Виета.</p>\n<h2 id=\"sec5\">Действительный многочлен</h2>\n<p><strong>Определение.</strong> Если EQBASIS00102END для EQBASIS00103END и переменная EQBASIS00104END действительна, то EQBASIS00105END принимает действительные значения.</p>\n<p><strong>Теорема о корнях действительного многочлена.</strong> Если EQBASIS00106END — его корень кратности EQBASIS00107END и EQBASIS00108END, то EQBASIS00109END — корень той же кратности.</p>\n<p><img alt=\"Сопряжённая пара комплексных корней\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjIwIiByb2xlPSJpbWciPjx0aXRsZT7QmtC+0LzQv9C70LXQutGB0L3Qvi3RgdC+0L/RgNGP0LbRkdC90L3Ri9C1INC60L7RgNC90Lg8L3RpdGxlPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMzgiIGhlaWdodD0iMjE4IiByeD0iMTQiIGZpbGw9IiNmYWZhZjciIHN0cm9rZT0iI2Q0ZGVkOSIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMzkgMTEySDMwNCBNMTE0IDE5MVYyNSIgc3Ryb2tlPSIjNjU3Mjc0IiAvPjxwYXRoIGQ9Ik0yMTMgNTZWMTY4IiBzdHJva2U9IiM2MzdlYTMiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNiIvPjxjaXJjbGUgY3g9IjIxMyIgY3k9IjU2IiByPSIzIiBmaWxsPSIjMTc2NDUyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIyMTMiIGN5PSIxNjgiIHI9IjMiIGZpbGw9IiMxNzY0NTIiIHN0cm9rZT0ibm9uZSIvPjx0ZXh0IHg9IjIyNSIgeT0iNTYiPnrigoAgPSBhICsgaWI8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIxNjgiPnrMhOKCgCA9IGEg4oiSIGliPC90ZXh0Pjx0ZXh0IHg9IjI4OCIgeT0iMTAzIj5SZTwvdGV4dD48dGV4dCB4PSIxMjQiIHk9IjMwIj5JbTwvdGV4dD48L2c+PHN0eWxlPnRleHR7Zm9udDoxNHB4IHN5c3RlbS11aSxzYW5zLXNlcmlmO2ZpbGw6IzE3M2EzNDtzdHJva2U6bm9uZX08L3N0eWxlPjwvc3ZnPg==\"/></p>\n<p><em>Сопряжённая пара комплексных корней</em></p>\n<p>Если действительные корни EQBASIS00110END имеют кратности EQBASIS00111END, а сопряжённые пары EQBASIS00112END — кратности EQBASIS00113END, то EQBASIS00114END.</p>\n<p>Пусть EQBASIS00115END, EQBASIS00116END. Тогда\nEQBASIS00117END\nПоэтому полученный действительный квадратный множитель неприводим над EQBASIS00118END.</p>\n",
+  "text": "Фото 120–127 15. Комплексные числа. 15.1. Алгебраическая форма  . Определение. Комплексное число  , где  ,   — мнимая единица.   тогда и только тогда, когда  ,  . Числа   и   называются действительной и мнимой частями соответственно.\n \nВ частности,  . Вычитание обратно сложению, деление на   обратно умножению:  . При   сравнение частей даёт  ,  . [Неразборчиво: в конце записи системы решения явно не выписаны.] Определения. Модуль  ; сопряжённое число  . Свойства модуля и сопряжения.   Действия, сопряжение и изображение на плоскости 11.12. Сложение и умножение комплексных чисел удовлетворяют тем же алгебраическим свойствам, что и соответствующие операции для действительных чисел. Для чисел с   действия сводятся к действиям с действительными числами. Свойства. Сопряжение перестановочно с операциями:\n \nКроме того,  ,  . 15.2. Тригонометрическая форма комплексного числа Числу   соответствует точка  , или радиус-вектор  . Горизонтальная ось — действительная, вертикальная — мнимая; точка   соответствует  . Сложение и вычитание чисел соответствуют сложению и вычитанию радиус-векторов. Сопряжение — осевая симметрия относительно действительной оси. Модуль   — расстояние  . Комплексная плоскость, сопряжение и сложение векторов Определение. Аргумент числа   — ориентированный угол между положительным направлением действительной оси и радиус-вектором  . Он определён с точностью до  :\n  Аргумент комплексного числа Если  , то  ,  . Определение. Запись   называется тригонометрической формой. Для ненулевых   равенство   эквивалентно равенству модулей и разности аргументов, кратной  . Кроме того,  . Теорема. При умножении ненулевых комплексных чисел модули перемножаются и аргументы складываются; при делении модули делятся и аргументы вычитаются (аргументы по модулю  ). Доказательство. Раскрывая произведение и используя формулы сложения углов, получаем\n \nДля частного применяем правило произведения к  . Следствие (формула Муавра). Если   и  , то\n  Определение. Для  ,   корни степени   из   — множество  . При   единственный корень —  . При   корни расположены в вершинах правильного  -угольника на окружности с центром в   и радиусом  . Доказательство. Пусть   и  . По формуле Муавра и критерию равенства   тогда и только тогда, когда   и  . Поэтому\n  Шесть корней на окружности 15.3. Экспонента комплексного числа Определение. Если  , то\n   ;   является аргументом  .\nПри   получаем формулу Эйлера  , а при   —  . Определение. Запись  , где  , называется показательной формой комплексного числа. Свойства экспоненты.   Определения.  \n ,  . Эти определения продолжают соответствующие определения для действительных чисел. 15.4. Разложение многочлена на множители Определение.  , где  ,  ,  , называется многочленом степени  . Предложение (деление на линейный множитель). Для всякого   имеем  , где частное   и остаток   определены единственным образом. Доказательство. Подставим   и соберём степени  :\n \nПодстановка   однозначно даёт  , а затем однозначно определяется частное. Следствие.   — корень   тогда и только тогда, когда остаток равен нулю. Если   также является корнем частного, деление можно повторить. В записи  ,  , число   — кратность корня. Основная теорема алгебры. Всякий многочлен положительной степени над   имеет хотя бы один комплексный корень. Теорема о разложении многочлена. С точностью до порядка множителей разложение единственно:\n  Следствие. Старший коэффициент, корни и их кратности однозначно задают многочлен. В конспекте далее отмечена связь с формулами Виета. Действительный многочлен Определение. Если   для   и переменная   действительна, то   принимает действительные значения. Теорема о корнях действительного многочлена. Если   — его корень кратности   и  , то   — корень той же кратности. Сопряжённая пара комплексных корней Если действительные корни   имеют кратности  , а сопряжённые пары   — кратности  , то  . Пусть  ,  . Тогда\n \nПоэтому полученный действительный квадратный множитель неприводим над  .",
+  "toc": [
+    "15. Комплексные числа. 15.1. Алгебраическая форма",
+    "Действия, сопряжение и изображение на плоскости",
+    "15.2. Тригонометрическая форма комплексного числа",
+    "15.3. Экспонента комплексного числа",
+    "15.4. Разложение многочлена на множители",
+    "Действительный многочлен"
+  ],
+  "eq": [
+    [
+      "\\mathbb N\\subset\\mathbb Z\\subset\\mathbb Q\\subset\\mathbb R\\subset\\mathbb C",
+      false
+    ],
+    [
+      "z=a+ib",
+      false
+    ],
+    [
+      "a,b\\in\\mathbb R",
+      false
+    ],
+    [
+      "i",
+      false
+    ],
+    [
+      "z_1=z_2",
+      false
+    ],
+    [
+      "a_1=a_2",
+      false
+    ],
+    [
+      "b_1=b_2",
+      false
+    ],
+    [
+      "a=\\operatorname{Re}z",
+      false
+    ],
+    [
+      "b=\\operatorname{Im}z",
+      false
+    ],
+    [
+      "\\begin{aligned}\nz_1+z_2&=(a_1+a_2)+i(b_1+b_2),\\\\\nz_1z_2&=(a_1a_2-b_1b_2)+i(a_1b_2+a_2b_1).\n\\end{aligned}",
+      true
+    ],
+    [
+      "i^2=-1",
+      false
+    ],
+    [
+      "z_2\\ne0",
+      false
+    ],
+    [
+      "z_1/z_2=w\\iff z_1=wz_2",
+      false
+    ],
+    [
+      "w=x+iy",
+      false
+    ],
+    [
+      "a_1=a_2x-b_2y",
+      false
+    ],
+    [
+      "b_1=b_2x+a_2y",
+      false
+    ],
+    [
+      "|z|=\\sqrt{a^2+b^2}",
+      false
+    ],
+    [
+      "\\bar z=a-ib",
+      false
+    ],
+    [
+      "\\begin{aligned}\n|z|^2&=z\\bar z,&|z_1z_2|&=|z_1||z_2|,&|z_1+z_2|&\\le |z_1|+|z_2|,\\\\\n\\left|\\frac{z_1}{z_2}\\right|&=\\frac{|z_1|}{|z_2|},&\n\\frac{z_1}{z_2}&=\\frac{z_1\\bar z_2}{z_2\\bar z_2}=\\frac{z_1\\bar z_2}{|z_2|^2}\\quad(z_2\\ne0).\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\operatorname{Im}z=0",
+      false
+    ],
+    [
+      "\\overline{z_1+z_2}=\\bar z_1+\\bar z_2,\\qquad\n\\overline{z_1z_2}=\\bar z_1\\bar z_2,\\qquad\n\\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\frac{\\bar z_1}{\\bar z_2}\\quad(z_2\\ne0).",
+      true
+    ],
+    [
+      "|z|=|\\bar z|",
+      false
+    ],
+    [
+      "\\overline{\\bar z}=z",
+      false
+    ],
+    [
+      "z=x+iy",
+      false
+    ],
+    [
+      "A=(x,y)\\in\\mathbb R^2",
+      false
+    ],
+    [
+      "\\overrightarrow{OA}=(x,y)^T\\in V^2",
+      false
+    ],
+    [
+      "(0,1)",
+      false
+    ],
+    [
+      "i",
+      false
+    ],
+    [
+      "|z|",
+      false
+    ],
+    [
+      "|OA|",
+      false
+    ],
+    [
+      "z\\ne0",
+      false
+    ],
+    [
+      "\\overrightarrow{OA}",
+      false
+    ],
+    [
+      "2\\pi",
+      false
+    ],
+    [
+      "\\operatorname{Arg} z=\\{\\arg z+2\\pi k:\\ k\\in\\mathbb Z\\}.",
+      true
+    ],
+    [
+      "\\varphi=\\arg z",
+      false
+    ],
+    [
+      "x=|z|\\cos\\varphi",
+      false
+    ],
+    [
+      "y=|z|\\sin\\varphi",
+      false
+    ],
+    [
+      "z=|z|(\\cos\\varphi+i\\sin\\varphi)",
+      false
+    ],
+    [
+      "z_1,z_2",
+      false
+    ],
+    [
+      "z_1=z_2",
+      false
+    ],
+    [
+      "2\\pi",
+      false
+    ],
+    [
+      "z=0\\iff |z|=0",
+      false
+    ],
+    [
+      "2\\pi",
+      false
+    ],
+    [
+      "\\begin{aligned}\nz_1z_2&=|z_1||z_2|[(\\cos\\varphi_1\\cos\\varphi_2-\\sin\\varphi_1\\sin\\varphi_2)\\\\\n&\\quad+i(\\cos\\varphi_1\\sin\\varphi_2+\\sin\\varphi_1\\cos\\varphi_2)]\\\\\n&=|z_1||z_2|[\\cos(\\varphi_1+\\varphi_2)+i\\sin(\\varphi_1+\\varphi_2)].\n\\end{aligned}",
+      true
+    ],
+    [
+      "(z_1/z_2)z_2=z_1",
+      false
+    ],
+    [
+      "z\\ne0",
+      false
+    ],
+    [
+      "n\\in\\mathbb Z",
+      false
+    ],
+    [
+      "z^n=|z|^n(\\cos n\\varphi+i\\sin n\\varphi).",
+      true
+    ],
+    [
+      "w\\in\\mathbb C",
+      false
+    ],
+    [
+      "n\\in\\mathbb N",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "w",
+      false
+    ],
+    [
+      "\\{z\\in\\mathbb C:z^n=w\\}",
+      false
+    ],
+    [
+      "w=0",
+      false
+    ],
+    [
+      "0",
+      false
+    ],
+    [
+      "w\\ne0",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "0",
+      false
+    ],
+    [
+      "\\sqrt[n]{|w|}",
+      false
+    ],
+    [
+      "z=|z|(\\cos\\varphi+i\\sin\\varphi)",
+      false
+    ],
+    [
+      "w=|w|(\\cos\\psi+i\\sin\\psi)",
+      false
+    ],
+    [
+      "z^n=w",
+      false
+    ],
+    [
+      "|z|^n=|w|",
+      false
+    ],
+    [
+      "n\\varphi=\\psi+2\\pi k",
+      false
+    ],
+    [
+      "|z|=\\sqrt[n]{|w|},\\qquad \\varphi=\\frac{\\psi}{n}+\\frac{2\\pi k}{n},\\quad k=0,1,\\ldots,n-1.",
+      true
+    ],
+    [
+      "z=x+iy",
+      false
+    ],
+    [
+      "e^z=e^x(\\cos y+i\\sin y).",
+      true
+    ],
+    [
+      "|e^z|=e^x=e^{\\operatorname{Re}z}",
+      false
+    ],
+    [
+      "\\operatorname{Im}z=y",
+      false
+    ],
+    [
+      "e^z",
+      false
+    ],
+    [
+      "z=i\\varphi",
+      false
+    ],
+    [
+      "e^{i\\varphi}=\\cos\\varphi+i\\sin\\varphi",
+      false
+    ],
+    [
+      "\\varphi=\\pi",
+      false
+    ],
+    [
+      "e^{i\\pi}+1=0",
+      false
+    ],
+    [
+      "z=|z|e^{i\\varphi}",
+      false
+    ],
+    [
+      "\\varphi=\\arg z",
+      false
+    ],
+    [
+      "e^{z_1+z_2}=e^{z_1}e^{z_2},\\qquad\ne^{z_1-z_2}=\\frac{e^{z_1}}{e^{z_2}}.",
+      true
+    ],
+    [
+      "\\begin{aligned}\n\\operatorname{ch}z&=\\frac{e^z+e^{-z}}2,&\\operatorname{sh}z&=\\frac{e^z-e^{-z}}2,\\\\\n\\cos z&=\\frac{e^{iz}+e^{-iz}}2,&\\sin z&=\\frac{e^{iz}-e^{-iz}}{2i}.\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\operatorname{ch}(iz)=\\cos z",
+      false
+    ],
+    [
+      "\\operatorname{sh}(iz)=i\\sin z",
+      false
+    ],
+    [
+      "P_n(z)=a_nz^n+\\dots+a_1z+a_0",
+      false
+    ],
+    [
+      "n\\in\\mathbb N",
+      false
+    ],
+    [
+      "a_0,\\ldots,a_n\\in\\mathbb C",
+      false
+    ],
+    [
+      "a_n\\ne0",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "z_0\\in\\mathbb C",
+      false
+    ],
+    [
+      "P_n(z)=Q_{n-1}(z)(z-z_0)+r",
+      false
+    ],
+    [
+      "Q_{n-1}",
+      false
+    ],
+    [
+      "r",
+      false
+    ],
+    [
+      "z=(z-z_0)+z_0",
+      false
+    ],
+    [
+      "z-z_0",
+      false
+    ],
+    [
+      "\\begin{aligned}\nP_n(z)&=a_n(z-z_0)^n+b_{n-1}(z-z_0)^{n-1}+\\dots+b_1(z-z_0)+P_n(z_0)\\\\\n&=(z-z_0)\\big[a_n(z-z_0)^{n-1}+\\dots+b_1\\big]+P_n(z_0).\n\\end{aligned}",
+      true
+    ],
+    [
+      "z=z_0",
+      false
+    ],
+    [
+      "r=P_n(z_0)",
+      false
+    ],
+    [
+      "z_0",
+      false
+    ],
+    [
+      "P_n",
+      false
+    ],
+    [
+      "z_0",
+      false
+    ],
+    [
+      "P_n(z)=(z-z_0)^kQ_{n-k}(z)",
+      false
+    ],
+    [
+      "Q_{n-k}(z_0)\\ne0",
+      false
+    ],
+    [
+      "k",
+      false
+    ],
+    [
+      "\\mathbb C",
+      false
+    ],
+    [
+      "P_n(z)=a_n(z-z_1)^{k_1}\\cdots(z-z_m)^{k_m},\\qquad k_1+\\dots+k_m=n.",
+      true
+    ],
+    [
+      "a_k\\in\\mathbb R",
+      false
+    ],
+    [
+      "k=0,\\ldots,n",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "P_n(x)",
+      false
+    ],
+    [
+      "z_0",
+      false
+    ],
+    [
+      "k",
+      false
+    ],
+    [
+      "\\operatorname{Im}z_0\\ne0",
+      false
+    ],
+    [
+      "\\bar z_0",
+      false
+    ],
+    [
+      "x_1,\\ldots,x_r",
+      false
+    ],
+    [
+      "k_1,\\ldots,k_r",
+      false
+    ],
+    [
+      "z_1,\\bar z_1,\\ldots,z_s,\\bar z_s",
+      false
+    ],
+    [
+      "m_1,\\ldots,m_s",
+      false
+    ],
+    [
+      "n=k_1+\\dots+k_r+2(m_1+\\dots+m_s)",
+      false
+    ],
+    [
+      "z_0=a+ib",
+      false
+    ],
+    [
+      "b\\ne0",
+      false
+    ],
+    [
+      "(x-z_0)(x-\\bar z_0)=x^2-2ax+a^2+b^2,\\qquad\nD=4a^2-4(a^2+b^2)=-4b^2<0.",
+      true
+    ],
+    [
+      "\\mathbb R",
+      false
+    ]
+  ]
+}

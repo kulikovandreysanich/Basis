@@ -1,0 +1,153 @@
+{
+  "n": 21,
+  "title": "Неинерциальные системы отсчёта и маятник Фуко",
+  "html": "<p>Фото 59–62</p>\n<h2 id=\"sec0\">Неинерциальные СО</h2>\n<p><img alt=\"Неинерциальные СО\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTAgMzY5IiB3aWR0aD0iNDkwIiBoZWlnaHQ9IjM2OSIgcm9sZT0iaW1nIj48dGl0bGU+0J3QtdC40L3QtdGA0YbQuNCw0LvRjNC90YvQtSDQodCePC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTM3IDIyN1YzOCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48cGF0aCBkPSJNMTM3IDIyN0gzNTAiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjciIG1hcmtlci1lbmQ9InVybCgjbTApIi8+PHBhdGggZD0iTTEzNyAyMjdMMzQgMzMyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS43IiBtYXJrZXItZW5kPSJ1cmwoI20wKSIvPjx0ZXh0IHg9IjEyMSIgeT0iMzMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+0JvQodCePC90ZXh0PjxwYXRoIGQ9Ik0xMzcgMjI3TDIwOCA5OCIgc3Ryb2tlPSIjMWY2ODhjIiBzdHJva2Utd2lkdGg9IjIuNSIgbWFya2VyLWVuZD0idXJsKCNtMSkiLz48cGF0aCBkPSJNMTM3IDIyN0wzNTAgOTgiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyLjUiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PHBhdGggZD0iTTM1MCA5OEgyMDgiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyLjUiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PGNpcmNsZSBjeD0iMTM3IiBjeT0iMjI3IiByPSIzIiBzdHJva2U9IiMyNTNjNTIiIGZpbGw9IiMyNTNjNTIiLz48Y2lyY2xlIGN4PSIyMDgiIGN5PSI5OCIgcj0iMyIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSIjMjUzYzUyIi8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iOTgiIHI9IjMiIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0iIzI1M2M1MiIvPjx0ZXh0IHg9IjIwMSIgeT0iODciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj5NPC90ZXh0Pjx0ZXh0IHg9IjM2NyIgeT0iMTE4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+TzwvdGV4dD48dGV4dCB4PSIxNTgiIHk9IjE1MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPlLig5c8L3RleHQ+PHRleHQgeD0iMjQ5IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj5S4oOX4oKAPC90ZXh0Pjx0ZXh0IHg9IjI2OCIgeT0iODUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj5y4oOXPC90ZXh0PjxwYXRoIGQ9Ik0zNTAgOThWMTcyIiBzdHJva2U9IiMxZjY4OGMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMSkiLz48cGF0aCBkPSJNMzUwIDk4TDQyNyA1NyIgc3Ryb2tlPSIjMWY2ODhjIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PHBhdGggZD0iTTM1MCA5OEwzMTQgMzQiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0zNTAgOThMMzc5IDE5IiBzdHJva2U9IiNiYjRkMzciIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMikiLz48dGV4dCB4PSIzOTciIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiNiYjRkMzciIHN0cm9rZT0ibm9uZSI+z4k8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSI0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPmvig5c8L3RleHQ+PHRleHQgeD0iNDI1IiB5PSI0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPmrig5c8L3RleHQ+PHRleHQgeD0iMzMyIiB5PSIxNTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj5p4oOXPC90ZXh0Pjx0ZXh0IHg9IjM2OSIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+eDwvdGV4dD48dGV4dCB4PSI0NDMiIHk9IjYzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+eTwvdGV4dD48L2c+PC9zdmc+Cg==\"/></p>\n<p>EQBASIS00000END — единичные орты.</p>\n<p>EQBASIS00001END — координаты в движущейся СО.</p>\n<p>EQBASIS00002END</p>\n<ol>\n<li>EQBASIS00003END — относительно ЛСО.</li>\n</ol>\n<p>EQBASIS00004END</p>\n<p>Пусть СО вращается со скоростью EQBASIS00005END. EQBASIS00006END</p>\n<p>EQBASIS00007END</p>\n<p>Тогда</p>\n<p>EQBASIS00008END</p>\n<p>EQBASIS00009END</p>\n<p>EQBASIS00010END</p>\n<p>EQBASIS00011END</p>\n<p>И т. д. EQBASIS00012END</p>\n<p>EQBASIS00013END</p>\n<p>EQBASIS00014END</p>\n<p>EQBASIS00015END — угл. уск.</p>\n<p>EQBASIS00016END</p>\n<p>EQBASIS00017END</p>\n<p>EQBASIS00018END</p>\n<p>EQBASIS00019END</p>\n<p>EQBASIS00020END</p>\n<h2 id=\"sec1\">II з. Н. в ЛСО</h2>\n<p>EQBASIS00021END</p>\n<p>EQBASIS00022END</p>\n<p>EQBASIS00023END</p>\n<p>EQBASIS00024END</p>\n<p>EQBASIS00025END</p>\n<p>EQBASIS00026END</p>\n<h2 id=\"sec2\">Маятник Фуко</h2>\n<ol>\n<li>На полюсе (Северном).</li>\n</ol>\n<p><img alt=\"На полюсе (Северном)\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjc1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI3NSIgcm9sZT0iaW1nIj48dGl0bGU+0JzQsNGP0YLQvdC40Log0KTRg9C60L4uINCd0LAg0L/QvtC70Y7RgdC1ICjQodC10LLQtdGA0L3QvtC8KTwvdGl0bGU+PGRlZnM+PG1hcmtlciBpZD0ibTAiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzI1M2M1MiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0xIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMxZjY4OGMiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMiIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjYmI0ZDM3Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTMiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzVmODE2NiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByeD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxnIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMTQ0IiBjeT0iMTU1IiByPSI5NyIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iMTQ0IiBjeT0iMTU1IiByPSIxLjQiIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0iIzI1M2M1MiIvPjxwYXRoIGQ9Ik0xNDQgNThWMTZMMTE1IDQ1IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS43Ii8+PGNpcmNsZSBjeD0iMTE1IiBjeT0iNDUiIHI9IjQiIHN0cm9rZT0iIzFmNjg4YyIgZmlsbD0iIzFmNjg4YyIvPjxwYXRoIGQ9Ik03NyA4MiBRMTUxIDEzMyAyMTkgNjciIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjx0ZXh0IHg9IjI0NSIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj7PidC3PC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00027END</p>\n<p>Земля относительно него будет прокручиваться.</p>\n<p>EQBASIS00028END</p>\n<ol start=\"2\">\n<li>На широте EQBASIS00029END:</li>\n</ol>\n<p><img alt=\"На широте φ\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjUgMzA3IiB3aWR0aD0iNDY1IiBoZWlnaHQ9IjMwNyIgcm9sZT0iaW1nIj48dGl0bGU+0J3QsCDRiNC40YDQvtGC0LUgz4Y8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9Im0wIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMyNTNjNTIiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMWY2ODhjIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iI2JiNGQzNyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0zIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiM1ZjgxNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjgiIGZpbGw9IiNmZmZmZmYiLz48ZyBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00MCAxNjggUTE0MCAyMTAgMjI2IDE4NCBMMTQzIDI0VjI0OSBNMTQzIDc2IFExNTUgNzcgMTY2IDY4IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS43Ii8+PHRleHQgeD0iMTYwIiB5PSI5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPs6xPC90ZXh0PjxwYXRoIGQ9Ik0xODggMjQ3SDMwMEwzNDUgMTc0IE0zMDAgMjQ3VjEyOCBNMTg4IDI0N0wyMjYgMTg0IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4xNSIgc3Ryb2tlLWRhc2hhcnJheT0iNSA1Ii8+PHBhdGggZD0iTTIyNiAxODRWNzkiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0yMjYgMTg0TDMwNSAxMjYiIHN0cm9rZT0iI2JiNGQzNyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20yKSIvPjxwYXRoIGQ9Ik0yMjYgMTg0TDM0OCAxNzQiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0yMjYgMTg0TDMwMCAyNDciIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0yMjYgMTg0TDE4OCAyNDciIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxjaXJjbGUgY3g9IjIyNiIgY3k9IjE4NCIgcj0iNSIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSIjMjUzYzUyIi8+PHRleHQgeD0iMjI0IiB5PSI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPs+J4oOX0LI8L3RleHQ+PHRleHQgeD0iMzMxIiB5PSIxMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj7PieKDl9C3PC90ZXh0Pjx0ZXh0IHg9IjM3OSIgeT0iMTc5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+z4nig5fiiKU8L3RleHQ+PHRleHQgeD0iMzA5IiB5PSIyNjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj7PieKDl9CzPC90ZXh0Pjx0ZXh0IHg9IjE3OSIgeT0iMjcxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+z4nig5fiiqU8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00030END</p>\n<p>EQBASIS00031END — знакопеременное, усредняется.</p>\n<p>EQBASIS00032END — вдоль нити EQBASIS00033END немного меняет период.</p>\n<p><img alt=\"Центробежная сила\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDIgMzUwIiB3aWR0aD0iNDQyIiBoZWlnaHQ9IjM1MCIgcm9sZT0iaW1nIj48dGl0bGU+0KbQtdC90YLRgNC+0LHQtdC20L3QsNGPINGB0LjQu9CwPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxNjIiIGN5PSIxOTYiIHI9IjEyMyIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTE2MiAyMFYzMzIgTTE2MiAxOTZMMzA3IDk0IE0xNjIgOTRIMzA3IE0yNDQgMTQ3SDI4OUwzNjMgOTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjE1IiBzdHJva2UtZGFzaGFycmF5PSI1IDUiLz48cGF0aCBkPSJNMTUxIDMzIEMxMjggNTIgMTYxIDc5IDE4NCA0MiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNjUiIG1hcmtlci1lbmQ9InVybCgjbTApIi8+PHRleHQgeD0iMjAxIiB5PSIzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPs+JPC90ZXh0Pjx0ZXh0IHg9IjEzNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+cuKDl+KKpTwvdGV4dD48cGF0aCBkPSJNMzA3IDk0TDI0NCAxNDciIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyLjQ1IiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0zMDcgOTRIMzYzIiBzdHJva2U9IiNiYjRkMzciIHN0cm9rZS13aWR0aD0iMi40NSIgbWFya2VyLWVuZD0idXJsKCNtMikiLz48cGF0aCBkPSJNMzA3IDk0TDI4OSAxNDciIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjx0ZXh0IHg9IjIxMiIgeT0iMTI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+Rjx0c3BhbiBiYXNlbGluZS1zaGlmdD0ic3ViIiBmb250LXNpemU9IjEzIj7Qs9GAPC90c3Bhbj48L3RleHQ+PHRleHQgeD0iMzc4IiB5PSI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjYmI0ZDM3IiBzdHJva2U9Im5vbmUiPs+JwrJy4oqlwrdtPC90ZXh0Pjx0ZXh0IHg9IjMxMiIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+bWfig5c8L3RleHQ+PGNpcmNsZSBjeD0iMzA3IiBjeT0iOTQiIHI9IjMiIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0iIzI1M2M1MiIvPjwvZz48L3N2Zz4K\"/></p>\n<p>Центробежная сила всегда направлена <strong>от оси</strong>.</p>\n<p>EQBASIS00034END</p>\n<p><strong>08.12. Холин</strong></p>\n<p><img alt=\"Путь\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NzYgMzA3IiB3aWR0aD0iNjc2IiBoZWlnaHQ9IjMwNyIgcm9sZT0iaW1nIj48dGl0bGU+0J/Rg9GC0Yw8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9Im0wIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMyNTNjNTIiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMWY2ODhjIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iI2JiNGQzNyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0zIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiM1ZjgxNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjgiIGZpbGw9IiNmZmZmZmYiLz48ZyBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjE3NSIgY3k9IjE3NSIgcj0iMTE2IiBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNNTkgMTc1UTE3MyAxODUgMjkxIDE3NSIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik0xNzUgMTc4VjE2IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48dGV4dCB4PSIxOTYiIHk9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+z4k8L3RleHQ+PHBhdGggZD0iTTE0OCA3NlExMDAgMTA3IDg0IDE1NCIgc3Ryb2tlPSIjMWY2ODhjIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PHBhdGggZD0iTTEwNyAxNThRMTI1IDExNSAxNDYgOTgiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0yNiAxNTBMODQgMTU0IiBzdHJva2U9IiNiYjRkMzciIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMikiLz48cGF0aCBkPSJNMTYxIDEyN0wxNDYgOTgiIHN0cm9rZT0iI2JiNGQzNyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20yKSIvPjx0ZXh0IHg9IjI1IiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5G4oOX0Lo8L3RleHQ+PHRleHQgeD0iMTk4IiB5PSIxMTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5G4oOX0Lo8L3RleHQ+PHRleHQgeD0iNjkiIHk9IjEyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPlbig5c8L3RleHQ+PHRleHQgeD0iMTQ1IiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj5W4oOXPC90ZXh0PjxwYXRoIGQ9Ik0zMTcgMTM0UTM4MCA5NiA0MzYgMTE1IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS40NSIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48dGV4dCB4PSIzNjEiIHk9IjE1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPtC/0YPRgtGMPC90ZXh0PjxjaXJjbGUgY3g9IjUzNiIgY3k9IjE1NCIgcj0iOTQiIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjUzNiIgY3k9IjE1NCIgcj0iMyIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSIjMjUzYzUyIi8+PGNpcmNsZSBjeD0iNTM2IiBjeT0iMTgwIiByPSI4IiBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSI1MzYiIGN5PSIxODAiIHI9IjEuOCIgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSIjMjUzYzUyIi8+PHRleHQgeD0iNTU5IiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj7PieKDlzwvdGV4dD48cGF0aCBkPSJNNTM2IDE1NEw1MDYgMTA5IiBzdHJva2U9IiMxZjY4OGMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMSkiLz48dGV4dCB4PSI1MzQiIHk9IjEwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPlbig5c8L3RleHQ+PHBhdGggZD0iTTUwNiAxMDlMNDc1IDE1MCIgc3Ryb2tlPSIjYmI0ZDM3IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTIpIi8+PHRleHQgeD0iNDczIiB5PSIxNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5G4oOX0Lo8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n",
+  "text": "Фото 59–62 Неинерциальные СО   — единичные орты.   — координаты в движущейся СО.     — относительно ЛСО.   Пусть СО вращается со скоростью  .     Тогда         И т. д.         — угл. уск.           II з. Н. в ЛСО             Маятник Фуко На полюсе (Северном).   Земля относительно него будет прокручиваться.   На широте  :     — знакопеременное, усредняется.   — вдоль нити   немного меняет период. Центробежная сила всегда направлена от оси .   08.12. Холин",
+  "toc": [
+    "Неинерциальные СО",
+    "II з. Н. в ЛСО",
+    "Маятник Фуко"
+  ],
+  "eq": [
+    [
+      "\\vec i,\\ \\vec j,\\ \\vec k",
+      false
+    ],
+    [
+      "x,\\ y,\\ z",
+      false
+    ],
+    [
+      "\\vec R=\\vec r+\\vec R_0=\\vec R_0+\\underbrace{x\\vec i+y\\cdot\\vec j+z\\cdot\\vec k}_{\\vec r}",
+      true
+    ],
+    [
+      "\\vec V_{\\text{абс}}=\\dot{\\vec R}",
+      false
+    ],
+    [
+      "\\begin{aligned}\nV_{\\text{абс}}=\\dot{\\vec R}\n&=\\underbrace{\\dot{\\vec R}_0}_{\\vec V_0}\n+\\underbrace{(\\dot x\\vec i+\\dot y\\vec j+\\dot z\\vec k)}_{\\vec V_{\\text{отн}}}\\\\\n&\\quad +(x\\dot{\\vec i}+y\\dot{\\vec j}+z\\dot{\\vec k})\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\omega",
+      false
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\dot{\\vec i}=[\\vec\\omega\\times\\vec i]\\qquad\n\\dot{\\vec j}=[\\vec\\omega\\times\\vec j]\\qquad\n\\dot{\\vec k}=[\\vec\\omega\\times\\vec k]",
+      true
+    ],
+    [
+      "\\begin{aligned}\nV_{\\text{абс}}&=\\dot{\\vec R}_0+(\\dot x\\vec i+\\dot y\\vec j+\\dot z\\vec k)\n+\\left[\\vec\\omega\\times\\underbrace{(x\\vec i+y\\vec j+z\\vec k)}_{\\vec r}\\right]\\\\\n&=\\vec V_0+\\vec V_{\\text{отн}}+[\\vec\\omega\\times\\vec r]\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\vec V_{\\text{отн}}\\ne\\dot{\\vec r}",
+      true
+    ],
+    [
+      "\\begin{aligned}\na_{\\text{абс}}=\\dot{\\vec V}_{\\text{абс}}\n&=\\dot{\\vec V}_0+\\underbrace{(\\ddot x\\vec i+\\ddot y\\vec j+\\ddot z\\vec k)}_{a_{\\text{отн}}}\\\\\n&\\quad +2(\\dot x\\cdot\\dot{\\vec i}+\\dot y\\cdot\\dot{\\vec j}+\\dot z\\dot{\\vec k})\\\\\n&\\quad +(x\\cdot\\ddot{\\vec i}+y\\cdot\\ddot{\\vec j}+z\\cdot\\ddot{\\vec k})\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\dot x\\cdot\\dot{\\vec i}=\\dot x\\cdot[\\vec\\omega\\times\\vec i]\n=[\\vec\\omega\\times(\\dot x\\cdot\\vec i)]",
+      true
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\dot x\\dot{\\vec i}+\\dot y\\dot{\\vec j}+\\dot z\\dot{\\vec k}\n=[\\vec\\omega\\times\\vec V_{\\text{отн}}]",
+      true
+    ],
+    [
+      "\\begin{aligned}\nx\\cdot\\ddot{\\vec i}\n&=x\\frac{d}{dt}[\\vec\\omega\\times\\vec i]\\\\\n&=x\\cdot[\\dot{\\vec\\omega}\\times\\vec i]\n+x\\cdot[\\vec\\omega\\times[\\vec\\omega\\times\\vec i]]\\\\\n&=x\\cdot[\\vec\\varepsilon\\times\\vec i]+x\\cdot\\vec\\omega\\cdot\n\\underbrace{(\\vec\\omega\\cdot\\vec i)}_{\\omega_i}-x\\cdot\\vec i\\,\\omega^2\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\vec\\varepsilon=\\dot{\\vec\\omega}",
+      false
+    ],
+    [
+      "\\begin{aligned}\n\\Rightarrow\\quad x\\cdot\\ddot{\\vec i}+y\\cdot\\ddot{\\vec j}+z\\cdot\\ddot{\\vec k}\n&=[\\vec\\varepsilon\\times(\\vec i x+\\vec j\\cdot y+z\\cdot\\vec k)]\\\\\n&\\quad+\\vec\\omega\\cdot\\left(\\vec\\omega\\cdot\n\\underbrace{(x\\vec i+y\\vec j+z\\vec k)}_{\\vec r}\\right)\\\\\n&\\quad-\\underbrace{(x\\vec i+y\\vec j+z\\vec k)}_{\\vec r}\\cdot\\omega^2\\\\\n&=\\left[\\vec\\varepsilon\\times\n\\underbrace{(\\vec i x+\\vec j y+z\\vec k)}_{\\vec r}\\right]+\n\\underbrace{\\omega^2\\cdot\\vec r_{\\parallel}-\\vec r\\,\\omega^2}_{-\\omega^2\\vec r_{\\perp}}\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\boxed{a_{\\text{абс}}=\\vec a_0+a_{\\text{отн}}+\n2[\\vec\\omega\\times\\vec V_{\\text{отн}}]+[\\vec\\varepsilon\\times\\vec r]-\\omega^2\\vec r_\\perp}",
+      true
+    ],
+    [
+      "\\vec a_{\\text{абс}}=\\vec a_{\\text{отн}}+\\vec a_{\\text{пер}}+\\vec a_{\\text{кор}}",
+      true
+    ],
+    [
+      "\\vec a_{\\text{пер}}=\n\\underbrace{\\vec a_0}_{\\text{ускорение }O}+\n\\underbrace{[\\vec\\varepsilon\\times\\vec r]}_{\\text{ускорение вращения СО}}\n\\underbrace{-\\omega^2\\vec r_{\\perp}}_{\\text{центростремительное ускорение}}",
+      true
+    ],
+    [
+      "a_{\\text{кор}}=2[\\vec\\omega\\times\\vec V_{\\text{отн}}]",
+      true
+    ],
+    [
+      "m\\vec a_{\\text{абс}}=\\vec F",
+      true
+    ],
+    [
+      "\\begin{aligned}\nm\\vec a_{\\text{отн}}&=\\vec F-m\\vec a_0-m[\\vec\\varepsilon\\times\\vec r]\\\\\n&\\quad +m\\omega^2\\vec r_{\\perp}-2m\\cdot[\\vec\\omega\\times\\vec V_{\\text{отн}}]\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\vec F_{\\text{ин пост}}=-m\\vec a_0",
+      true
+    ],
+    [
+      "\\vec F_{\\text{вр}}=-m[\\vec\\varepsilon\\times\\vec r]",
+      true
+    ],
+    [
+      "\\vec F_{\\text{центробежная}}=m\\omega^2\\vec r_{\\perp}",
+      true
+    ],
+    [
+      "\\vec F_{\\text{Кориолиса}}=-2m[\\vec\\omega\\times\\vec V_{\\text{отн}}]",
+      true
+    ],
+    [
+      "\\vec\\Omega=-\\vec\\omega_{\\text{з}}",
+      true
+    ],
+    [
+      "\\Omega=\\frac{2\\pi}{T}",
+      true
+    ],
+    [
+      "\\varphi",
+      false
+    ],
+    [
+      "\\begin{aligned}\nF_{\\text{кор}}&=-2m[\\vec\\omega\\times\\vec V]\\\\\n&=-2m[\\omega_{\\text{в}}\\cdot\\vec V]-2m[\\vec\\omega_{\\parallel}\\times\\vec V]\\\\\n&\\quad-2m[\\vec\\omega_{\\perp}\\times\\vec V]\n\\end{aligned}",
+      true
+    ],
+    [
+      "-2m[\\vec\\omega_{\\parallel}\\times\\vec V]",
+      false
+    ],
+    [
+      "-2m[\\vec\\omega_{\\perp}\\times\\vec V]",
+      false
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\Omega=-\\omega_{\\text{верт}}=-\\omega_{\\text{з}}\\sin\\varphi",
+      true
+    ]
+  ]
+}

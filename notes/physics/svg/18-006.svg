@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 216" width="492" height="216" role="img" aria-labelledby="title"><title id="title">Параллельные оси</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M22 193L470 193" class=""/>
+<path d="M123 193L123 79" class="a" marker-end="url(#m1)"/>
+<path d="M233 193L233 29" class="a" marker-end="url(#m1)"/>
+<path d="M378 193L378 96" class="a" marker-end="url(#m1)"/>
+<path d="M85 63L99 63" class="light"/>
+<path d="M95 60l4 3-4 3" class="light"/>
+<text x="85" y="80" class="b">ω<tspan dy="5" class="sub">1</tspan></text>
+<path d="M246 21L260 21" class="light"/>
+<path d="M256 18l4 3-4 3" class="light"/>
+<text x="246" y="38" class="b">ω</text>
+<path d="M388 88L402 88" class="light"/>
+<path d="M398 85l4 3-4 3" class="light"/>
+<text x="388" y="105" class="b">ω<tspan dy="5" class="sub">2</tspan></text>
+<text x="166" y="181" class="">h<tspan dy="5" class="sub">1</tspan></text>
+<text x="292" y="181" class="">h<tspan dy="5" class="sub">2</tspan></text>
+<path d="M233 178h15v15" class="light"/>
+</svg>

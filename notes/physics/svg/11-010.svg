@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 260" width="406" height="260" role="img"><title>Большая и малая полуоси</title>
+<rect width="406" height="260" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="218" cy="113" rx="148" ry="86" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="130" cy="113" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="130" y="138" fill="#253f64" font-size="16" text-anchor="middle">F₁</text>
+<ellipse cx="306" cy="113" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="306" y="138" fill="#253f64" font-size="16" text-anchor="middle">F₂</text>
+<path d="M29 27L218 27" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M29 199L218 199" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M70 113L70 233" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M366 113L366 233" stroke="#657486" stroke-width="1" fill="none"/>
+<path d="M39 27L39 199" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M39 199L36.83 193.41 41.17 193.41Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M39 27L41.17 32.59 36.83 32.59Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="20" y="119" fill="#253f64" font-size="16" text-anchor="middle">2b</text>
+<path d="M70 226L366 226" stroke="#253f64" stroke-width="1.4" fill="none"/>
+<path d="M366 226L360.41 228.17 360.41 223.83Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M70 226L75.59 223.83 75.59 228.17Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="218" y="248" fill="#253f64" font-size="16" text-anchor="middle">2a</text>
+</g></svg>

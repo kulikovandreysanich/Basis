@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 313 300" width="313" height="300" role="img" aria-labelledby="title"><title id="title">Вращение элемента массы</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M150 79 C88 75 57 112 77 155 C82 176 106 237 150 230 Q237 219 232 143 Q232 82 150 79Z" class="shade"/>
+<path d="M150 264L150 18" class="" marker-end="url(#m0)"/>
+<path d="M136 38 C106 65 192 74 182 41" class="a" marker-end="url(#m1)"/>
+<text x="196" y="52" class="">ω</text>
+<ellipse cx="150" cy="200" rx="2.7" ry="2.7" transform="rotate(0 150 200)" class="a f1"/>
+<path d="M150 200L203 143" class="a" marker-end="url(#m1)"/>
+<path d="M184 177L198 177" class="light"/>
+<path d="M194 174l4 3-4 3" class="light"/>
+<text x="184" y="194" class="b">r</text>
+<path d="M150 143L203 143" class="" marker-end="url(#m0)"/>
+<path d="M153 111L167 111" class="light"/>
+<path d="M163 108l4 3-4 3" class="light"/>
+<text x="153" y="128" class="b">r<tspan dy="5" class="sub">⊥</tspan></text>
+<rect x="199" y="139" width="8" height="8" class="a"/>
+<text x="235" y="136" class="">dm</text>
+<path d="M63 272L63 199" class="a" marker-end="url(#m1)"/>
+<path d="M34 223L48 223" class="light"/>
+<path d="M44 220l4 3-4 3" class="light"/>
+<text x="34" y="240" class="b">ω</text>
+</svg>

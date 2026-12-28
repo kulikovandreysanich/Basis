@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="356" height="135" viewBox="0 0 356 135"><title>Абсолютно неупругий удар</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 103L335 103" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<rect x="63" y="51" width="52" height="52" stroke="#22334b" stroke-width="1.7" fill="#f1f5fa"/>
+<rect x="243" y="51" width="52" height="52" stroke="#22334b" stroke-width="1.7" fill="#f1f5fa"/>
+<path d="M93 78L150 78" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M269 78L206 78" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="89" y="40" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₁</text>
+<text x="271" y="40" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">m₂</text>
+<text x="136" y="62" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₁</text>
+<text x="222" y="62" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">V₂</text>
+</g></svg>

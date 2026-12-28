@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 222" width="330" height="222" role="img"><title>Фокусы</title>
+<rect width="330" height="222" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="179" cy="94" rx="128" ry="63" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<ellipse cx="86" cy="94" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="269" cy="94" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="147" cy="33" rx="2.6" ry="2.6" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M147 33L86 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M86 94L89.23 86.68 93.32 90.77Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M147 33L269 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M269 94L261.04 93.25 263.62 88.08Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="219" cy="33" rx="2.6" ry="2.6" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M219 33L86 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M86 94L91.57 88.26 93.99 93.52Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M219 33L269 94" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M269 94L262.03 90.07 266.51 86.40Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M62 184L86 97" stroke="#657486" stroke-width="1.3" fill="none"/>
+<path d="M62 184L269 97" stroke="#657486" stroke-width="1.3" fill="none"/>
+<text x="66" y="204" fill="#253f64" font-size="16" text-anchor="middle">фокусы</text>
+</g></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605 264" width="605" height="264" role="img"><title>Направления ускорения</title>
+<rect width="605" height="264" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M37 225 Q248 92 458 232" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M60 211.28273932103747L50 225.28273932103747" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M86 197.73858193081736L76 211.73858193081736" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M112 186.27687724623536L102 200.27687724623536" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M138 176.8976252672914L128 190.8976252672914" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M164 169.60082599398558L154 183.60082599398558" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M190 164.38647942631786L180 178.38647942631786" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M216 161.25458556428816L206 175.25458556428816" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M242 160.20514440789657L232 174.20514440789657" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M268 161.2381559571431L258 175.2381559571431" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M294 164.3536202120277L284 178.3536202120277" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M320 169.55153717255038L310 183.55153717255038" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M346 176.83190683871115L336 190.83190683871115" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M372 186.19472921051L362 200.19472921051" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M398 197.6400042879469L388 211.6400042879469" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M424 211.1677320710219L414 225.1677320710219" stroke="#657486" stroke-width="1.2" fill="none"/>
+<path d="M450 226.77791255973506L440 240.77791255973506" stroke="#657486" stroke-width="1.2" fill="none"/>
+<ellipse cx="230" cy="54" rx="6" ry="6" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M236 54L338 54" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M338 54L330.54 56.89 330.54 51.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="285" y="37" fill="#253f64" font-size="17" text-anchor="middle">V</text>
+<path d="M280 21L291 21" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M291 21L287.27 22.45 287.27 19.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M338 54 Q478 90 563 228" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M563 228L556.63 223.17 561.55 220.13Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M225 64L225 151" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M225 151L222.11 143.54 227.89 143.54Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="210" y="113" fill="#253f64" font-size="16" text-anchor="middle">h</text>
+<path d="M120 62L143 168" stroke="#105e8c" stroke-width="1.8" fill="none"/>
+<path d="M143 168L138.59 161.32 144.25 160.10Z" stroke="#105e8c" stroke-width="1" fill="#105e8c"/>
+<text x="139" y="82" fill="#253f64" font-size="16" text-anchor="middle">g′</text>
+<text x="158" y="159" fill="#253f64" font-size="16" text-anchor="middle">g</text>
+<path d="M289 64L276 151" stroke="#105e8c" stroke-width="1.8" fill="none"/>
+<path d="M276 151L274.24 143.20 279.96 144.05Z" stroke="#105e8c" stroke-width="1" fill="#105e8c"/>
+<text x="308" y="84" fill="#253f64" font-size="16" text-anchor="middle">g′</text>
+<text x="291" y="142" fill="#253f64" font-size="16" text-anchor="middle">g</text>
+<path d="M446 108L395 180" stroke="#105e8c" stroke-width="1.8" fill="none"/>
+<path d="M395 180L396.95 172.24 401.67 175.59Z" stroke="#105e8c" stroke-width="1" fill="#105e8c"/>
+<text x="465" y="148" fill="#253f64" font-size="16" text-anchor="middle">g′</text>
+<text x="410" y="171" fill="#253f64" font-size="16" text-anchor="middle">g</text>
+</g></svg>

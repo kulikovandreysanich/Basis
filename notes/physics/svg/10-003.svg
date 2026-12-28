@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 260" width="315" height="260" role="img"><title>Сила при движении по окружности</title>
+<rect width="315" height="260" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<ellipse cx="150" cy="130" rx="112" ry="112" stroke="#253f64" fill="none" stroke-width="1.6"/>
+<path d="M244 69L150 130" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M150 130L154.68 123.51 157.83 128.37Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<ellipse cx="244" cy="69" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<ellipse cx="150" cy="130" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<text x="183" y="85" fill="#253f64" font-size="19" text-anchor="middle">F</text>
+</g></svg>

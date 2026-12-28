@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="317" height="280" viewBox="0 0 317 280"><title>Вращение точек 1, 2, 3</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="148" cy="144" rx="37" ry="37" stroke="#758398" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<ellipse cx="148" cy="144" rx="74" ry="74" stroke="#758398" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<ellipse cx="148" cy="144" rx="111" ry="111" stroke="#758398" stroke-width="1.3" fill="none" stroke-dasharray="5 5"/>
+<path d="M148 144L148 33" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<ellipse cx="148" cy="144" rx="5" ry="5" stroke="#22334b" stroke-width="0.6" fill="#22334b"/>
+<ellipse cx="148" cy="107" rx="4" ry="4" stroke="#22334b" stroke-width="1.7" fill="#fff"/>
+<path d="M153 107L182 107" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="197" y="112" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">1</text>
+<ellipse cx="148" cy="70" rx="4" ry="4" stroke="#22334b" stroke-width="1.7" fill="#fff"/>
+<path d="M153 70L205 70" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="220" y="75" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">2</text>
+<ellipse cx="148" cy="33" rx="4" ry="4" stroke="#22334b" stroke-width="1.7" fill="#fff"/>
+<path d="M153 33L228 33" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="243" y="38" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">3</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 255" width="446" height="255" role="img"><title>Площадь сектора</title>
+<rect width="446" height="255" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M417 49 C282 49 220 39 154 56 C-5 88 -10 195 117 211 L309 232" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<ellipse cx="108" cy="151" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M108 151L154 56" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M154 56L153.35 63.97 148.15 61.45Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M108 151L239 48" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M239 48L234.92 54.88 231.35 50.34Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M154 56L239 48" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M239 48L231.85 51.58 231.30 45.82Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="191" y="37" fill="#253f64" font-size="16" text-anchor="middle">dr</text>
+<path d="M191 19L202 19" stroke="#253f64" stroke-width="1" fill="none"/>
+<path d="M202 19L198.27 20.45 198.27 17.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="243" y="145" fill="#253f64" font-size="16" text-anchor="middle">dS</text>
+<path d="M228 138 Q236 109 188 87" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M188 87L195.99 87.48 193.58 92.74Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+</g></svg>

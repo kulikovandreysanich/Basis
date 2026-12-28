@@ -1,0 +1,293 @@
+{
+  "n": 22,
+  "title": "Элементы теории упругости и скорость звука в стержне",
+  "html": "<p>Фото 62–66</p>\n<h2 id=\"sec0\">Элементы теории упругости</h2>\n<p><img alt=\"Относительная деформация\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTYgMTQyIiB3aWR0aD0iNDk2IiBoZWlnaHQ9IjE0MiIgcm9sZT0iaW1nIj48dGl0bGU+0J7RgtC90L7RgdC40YLQtdC70YzQvdCw0Y8g0LTQtdGE0L7RgNC80LDRhtC40Y88L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9Im0wIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMyNTNjNTIiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMWY2ODhjIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iI2JiNGQzNyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0zIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiM1ZjgxNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjgiIGZpbGw9IiNmZmZmZmYiLz48ZyBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01NiAyNFYxMjQgTTU2IDM4SDMwM1YxMDdINTYgTTU2IDM2bC0xMyAtMTMgTTU2IDU0TDQzIDQxIE01NiA3Mkw0MyA1OSBNNTYgOTBMNDMgNzcgTTU2IDEwOEw0MyA5NSBNNTYgMTI0TDQzIDExMSIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik0zMDMgMzhIMzgwVjEwN0gzMDMiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjE1IiBzdHJva2UtZGFzaGFycmF5PSI1IDUiLz48cGF0aCBkPSJNMzAzIDczSDQ1MSIgc3Ryb2tlPSIjYmI0ZDM3IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTIpIi8+PHRleHQgeD0iMTgyIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPkw8L3RleHQ+PHRleHQgeD0iMzQyIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPs6UTDwvdGV4dD48dGV4dCB4PSIyNCIgeT0iODEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj5TPC90ZXh0Pjx0ZXh0IHg9IjQ2OSIgeT0iNjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5GPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00000END — отн. деформация, %.</p>\n<p>EQBASIS00001END</p>\n<p>В Па.</p>\n<p>EQBASIS00002END — по з. Гука.</p>\n<p>EQBASIS00003END — модуль Юнга.</p>\n<p>EQBASIS00004END</p>\n<p>EQBASIS00005END</p>\n<p>Если EQBASIS00006END меняется, то</p>\n<p>EQBASIS00007END</p>\n<p>но поправки к площади малы EQBASIS00008END EQBASIS00009END пренебрегаем.</p>\n<h2 id=\"sec1\">Область применимости</h2>\n<p>Предел текучести (сталь) EQBASIS00010END.</p>\n<p>Предел прочности EQBASIS00011END–EQBASIS00012END.</p>\n<h2 id=\"sec2\">Коэффициент Пуассона — EQBASIS00013END</h2>\n<p><img alt=\"Коэффициент Пуассона\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODEgMTcwIiB3aWR0aD0iNDgxIiBoZWlnaHQ9IjE3MCIgcm9sZT0iaW1nIj48dGl0bGU+0JrQvtGN0YTRhNC40YbQuNC10L3RgiDQn9GD0LDRgdGB0L7QvdCwPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNTEgNTRIMzAyVjEyMEg1MSBRNDQgODkgNTEgNTRaIE01MSA1NCBDMjIgNDcgMjIgMTI3IDUxIDEyMCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik01MiAzM0gzMDEiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjbTApIiBtYXJrZXItc3RhcnQ9InVybCgjbTApIi8+PHBhdGggZD0iTTMyMiA1NFYxMjAiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjbTApIiBtYXJrZXItc3RhcnQ9InVybCgjbTApIi8+PHBhdGggZD0iTTMwMiA4N0g0MzgiIHN0cm9rZT0iI2JiNGQzNyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20yKSIvPjx0ZXh0IHg9IjE3MiIgeT0iMjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj5M4oKTPC90ZXh0Pjx0ZXh0IHg9IjMyNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+TOG1pzwvdGV4dD48dGV4dCB4PSIxOCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj5TPC90ZXh0Pjx0ZXh0IHg9IjQ1MSIgeT0iNzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5GPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00014END</p>\n<p>EQBASIS00015END</p>\n<h2 id=\"sec3\">Принцип суперпозиции малых деформаций</h2>\n<p><img alt=\"Принцип суперпозиции малых деформаций\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MTIgMjA0IiB3aWR0aD0iNDEyIiBoZWlnaHQ9IjIwNCIgcm9sZT0iaW1nIj48dGl0bGU+0J/RgNC40L3RhtC40L8g0YHRg9C/0LXRgNC/0L7Qt9C40YbQuNC4INC80LDQu9GL0YUg0LTQtdGE0L7RgNC80LDRhtC40Lk8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9Im0wIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMyNTNjNTIiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMWY2ODhjIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iI2JiNGQzNyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0zIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiM1ZjgxNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjgiIGZpbGw9IiNmZmZmZmYiLz48ZyBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00NCAyNFYxNTcgTTQ0IDQ2SDI1NVYxMTZINDQgTTQ0IDQwbC0xNSAtMTUgTTQ0IDY0bC0xNSAtMTUgTTQ0IDg4bC0xNSAtMTUgTTQ0IDExMmwtMTUgLTE1IE00NCAxMzZsLTE1IC0xNSBNNDQgMTU3bC0xNSAtMTUiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjciLz48cGF0aCBkPSJNMjU1IDgxSDM3OCIgc3Ryb2tlPSIjYmI0ZDM3IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTIpIi8+PHBhdGggZD0iTTI0NiAxMTZMMzM5IDE4MyIgc3Ryb2tlPSIjYmI0ZDM3IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTIpIi8+PHRleHQgeD0iMzY3IiB5PSI2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjYmI0ZDM3IiBzdHJva2U9Im5vbmUiPkbig5figoE8L3RleHQ+PHRleHQgeD0iMzUzIiB5PSIxNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2JiNGQzNyIgc3Ryb2tlPSJub25lIj5G4oOX4oKCPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00016END</p>\n<p>Следствие линейности закона Гука.</p>\n<p><img alt=\"Напряжения\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDUgMzQ4IiB3aWR0aD0iNDA1IiBoZWlnaHQ9IjM0OCIgcm9sZT0iaW1nIj48dGl0bGU+0J3QsNC/0YDRj9C20LXQvdC40Y88L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9Im0wIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMyNTNjNTIiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMWY2ODhjIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iI2JiNGQzNyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0zIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiM1ZjgxNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjgiIGZpbGw9IiNmZmZmZmYiLz48ZyBzdHJva2U9IiMyNTNjNTIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik02MiAxMTlIMjUzVjI3OEg2MlogTTYyIDExOUwxMDMgODBIMjk0VjIzOUwyNTMgMjc4IE0yOTQgODBMMjUzIDExOSIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik0xMDMgODBWMjM5SDI5NCBNMTAzIDIzOUw2MiAyNzgiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjE1IiBzdHJva2UtZGFzaGFycmF5PSI1IDUiLz48cGF0aCBkPSJNMTkwIDgwVjIyIiBzdHJva2U9IiMxZjY4OGMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMSkiLz48cGF0aCBkPSJNMjcyIDE4NkgzNjIiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjxwYXRoIGQ9Ik0xNDUgMjA1TDI4IDMxOSIgc3Ryb2tlPSIjMWY2ODhjIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PGNpcmNsZSBjeD0iMTQ1IiBjeT0iMjA1IiByPSIyIiBzdHJva2U9IiMyNTNjNTIiIGZpbGw9IiMyNTNjNTIiLz48dGV4dCB4PSIyMTciIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+z4PigpM8L3RleHQ+PHRleHQgeD0iMzc5IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj7Pg+G1pzwvdGV4dD48dGV4dCB4PSI1NCIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+z4M8dHNwYW4gYmFzZWxpbmUtc2hpZnQ9InN1YiIgZm9udC1zaXplPSIxMyI+ejwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjE5NiIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+RSwgzrw8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00017END</p>\n<p>EQBASIS00018END</p>\n<h2 id=\"sec4\">Одностороннее сжатие (растяжение)</h2>\n<p><img alt=\"Одностороннее сжатие\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMTk2IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjE5NiIgcm9sZT0iaW1nIj48dGl0bGU+0J7QtNC90L7RgdGC0L7RgNC+0L3QvdC10LUg0YHQttCw0YLQuNC1PC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTcxIDc0SDQ2OVYxNTZIMTcxVjE0NEg0NTdWODZIMTcxWiBNMjAxIDg2VjE0NCBNNDU4IDg2TDQ2OSA3NSBNNDU4IDEwNUw0NjkgOTQgTTQ1OCAxMjRMNDY5IDExMyBNNDU4IDE0M0w0NjkgMTMyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS43Ii8+PHBhdGggZD0iTTE3MSA4NmwxMiAtMTIgTTE3MSAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0xODkgODZsMTIgLTEyIE0xODkgMTU2bDEyIC0xMiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMjA3IDg2bDEyIC0xMiBNMjA3IDE1NmwxMiAtMTIiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTIyNSA4NmwxMiAtMTIgTTIyNSAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0yNDMgODZsMTIgLTEyIE0yNDMgMTU2bDEyIC0xMiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMjYxIDg2bDEyIC0xMiBNMjYxIDE1NmwxMiAtMTIiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTI3OSA4NmwxMiAtMTIgTTI3OSAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0yOTcgODZsMTIgLTEyIE0yOTcgMTU2bDEyIC0xMiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMzE1IDg2bDEyIC0xMiBNMzE1IDE1NmwxMiAtMTIiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTMzMyA4NmwxMiAtMTIgTTMzMyAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0zNTEgODZsMTIgLTEyIE0zNTEgMTU2bDEyIC0xMiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMzY5IDg2bDEyIC0xMiBNMzY5IDE1NmwxMiAtMTIiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTM4NyA4NmwxMiAtMTIgTTM4NyAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik00MDUgODZsMTIgLTEyIE00MDUgMTU2bDEyIC0xMiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNNDIzIDg2bDEyIC0xMiBNNDIzIDE1NmwxMiAtMTIiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTQ0MSA4NmwxMiAtMTIgTTQ0MSAxNTZsMTIgLTEyIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0zOCA4NEgxMTUiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20wKSIvPjxwYXRoIGQ9Ik0zOCA4NFYyMCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTApIi8+PHBhdGggZD0iTTM4IDg0TDg4IDUxIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48dGV4dCB4PSI1NCIgeT0iMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj56PC90ZXh0Pjx0ZXh0IHg9IjEwNiIgeT0iNTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj55PC90ZXh0Pjx0ZXh0IHg9IjEyMSIgeT0iMTA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+eDwvdGV4dD48cGF0aCBkPSJNMTE1IDExNEgyMDEiIHN0cm9rZT0iI2JiNGQzNyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20yKSIvPjx0ZXh0IHg9IjEzNiIgeT0iMTM5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiNiYjRkMzciIHN0cm9rZT0ibm9uZSI+RjwvdGV4dD48L2c+PC9zdmc+Cg==\"/></p>\n<p>EQBASIS00019END</p>\n<p>EQBASIS00020END</p>\n<p>EQBASIS00021END</p>\n<p>EQBASIS00022END</p>\n<p>EQBASIS00023END</p>\n<p>EQBASIS00024END</p>\n<p>EQBASIS00025END — коэффициент одностороннего сжатия.</p>\n<p>EQBASIS00026END</p>\n<h2 id=\"sec5\">Изменение объёма при деформации</h2>\n<p>EQBASIS00027END</p>\n<p>EQBASIS00028END</p>\n<p>EQBASIS00029END</p>\n<h2 id=\"sec6\">Всестороннее сжатие (растяжение)</h2>\n<p>EQBASIS00030END</p>\n<p>EQBASIS00031END (давление).</p>\n<p>EQBASIS00032END</p>\n<p>EQBASIS00033END</p>\n<p>EQBASIS00034END</p>\n<p>Снова EQBASIS00035END, т. к. при EQBASIS00036END тело становится несжимаемым.</p>\n<p>EQBASIS00037END</p>\n<h2 id=\"sec7\">Изменение объёма при всестороннем сжатии</h2>\n<p>EQBASIS00038END</p>\n<h2 id=\"sec8\">Плотность энергии</h2>\n<p><img alt=\"Плотность энергии\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MTkgMTM4IiB3aWR0aD0iNDE5IiBoZWlnaHQ9IjEzOCIgcm9sZT0iaW1nIj48dGl0bGU+0J/Qu9C+0YLQvdC+0YHRgtGMINGN0L3QtdGA0LPQuNC4PC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNDMgMTVWMTIzIE00MyA0NEgyNTNWOTdINDMiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjciLz48cGF0aCBkPSJNMjUzIDcwSDM4NyIgc3Ryb2tlPSIjYmI0ZDM3IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTIpIi8+PHRleHQgeD0iMzY4IiB5PSI1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjYmI0ZDM3IiBzdHJva2U9Im5vbmUiPkY8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n<p>EQBASIS00039END</p>\n<p>EQBASIS00040END</p>\n<p><strong>Плотность энергии</strong></p>\n<p>EQBASIS00041END</p>\n<h2 id=\"sec9\">Деформации сдвига</h2>\n<p><img alt=\"Деформации сдвига\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDUgMjk5IiB3aWR0aD0iNDA1IiBoZWlnaHQ9IjI5OSIgcm9sZT0iaW1nIj48dGl0bGU+0JTQtdGE0L7RgNC80LDRhtC40Lgg0YHQtNCy0LjQs9CwPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMzAgMjE3SDM1OSBNMTI0IDIxN1Y5N0gyNjVWMjE3IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS43Ii8+PHBhdGggZD0iTTQ3IDIxN2wtMTQgMTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTc3IDIxN2wtMTQgMTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTEwNyAyMTdsLTE0IDE0IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0xMzcgMjE3bC0xNCAxNCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMTY3IDIxN2wtMTQgMTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTE5NyAyMTdsLTE0IDE0IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0yMjcgMjE3bC0xNCAxNCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMjU3IDIxN2wtMTQgMTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTI4NyAyMTdsLTE0IDE0IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4wNSIvPjxwYXRoIGQ9Ik0zMTcgMjE3bC0xNCAxNCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMDUiLz48cGF0aCBkPSJNMzQ3IDIxN2wtMTQgMTQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PHBhdGggZD0iTTEyNCAyMTdMMTYzIDEwNkgzMDRMMjY1IDIxNyIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuMTUiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNSIvPjxwYXRoIGQ9Ik0xNzUgODRIMjUwIiBzdHJva2U9IiNiYjRkMzciIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMikiLz48dGV4dCB4PSIyMTIiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiNiYjRkMzciIHN0cm9rZT0ibm9uZSI+z4Q8L3RleHQ+PHBhdGggZD0iTTkyIDQyTDEyNCA5NyIgc3Ryb2tlPSIjMWY2ODhjIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjbTEpIi8+PHRleHQgeD0iODAiIHk9IjM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMxZjY4OGMiIHN0cm9rZT0ibm9uZSI+4oiSz4M8L3RleHQ+PHBhdGggZD0iTTI2NSA5N0wzMzYgNTIiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjx0ZXh0IHg9IjM1MSIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj7PgzwvdGV4dD48cGF0aCBkPSJNMTI0IDIxN0w2NiAyNjkiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI20xKSIvPjx0ZXh0IHg9IjQ4IiB5PSIyODUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzFmNjg4YyIgc3Ryb2tlPSJub25lIj7PgzwvdGV4dD48cGF0aCBkPSJNMzEyIDI3NEwyNjUgMjE3IiBzdHJva2U9IiMxZjY4OGMiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMSkiLz48dGV4dCB4PSIzMzYiIHk9IjI4MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMWY2ODhjIiBzdHJva2U9Im5vbmUiPuKIks+DPC90ZXh0PjxwYXRoIGQ9Ik0yNjUgMTgzIFEyNzAgMTgxIDI3NiAxODQiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjciLz48dGV4dCB4PSIyOTEiIHk9IjE3MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPs6zPC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00042END</p>\n<p>EQBASIS00043END — угол сдвига.</p>\n<p>EQBASIS00044END</p>\n<p>EQBASIS00045END — модуль сдвига.</p>\n<p>EQBASIS00046END</p>\n<h2 id=\"sec10\">Скорость звука (продольного) в стержне</h2>\n<p><img alt=\"Скорость звука в стержне\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODMgMTYyIiB3aWR0aD0iNDgzIiBoZWlnaHQ9IjE2MiIgcm9sZT0iaW1nIj48dGl0bGU+0KHQutC+0YDQvtGB0YLRjCDQt9Cy0YPQutCwINCyINGB0YLQtdGA0LbQvdC1PC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJtMCIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjMjUzYzUyIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTEiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzFmNjg4YyIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0yIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiNiYjRkMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMyIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjNWY4MTY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgc3Ryb2tlPSIjMjUzYzUyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMzMgMTEwVjQzSDM3M1YxMTAgTTE5MyA0M1YxMTAgTTIyNiA0M1YxMjIgTTI0MiAxMTBWMTIyIE0yMjYgMTIxSDI0MiIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIvPjxwYXRoIGQ9Ik0yNDIgNDNWMTEwIiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMS4xNSIgc3Ryb2tlLWRhc2hhcnJheT0iNSA1Ii8+PHBhdGggZD0iTTIyIDExMEg0NDkiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjbTApIi8+PHRleHQgeD0iMjEwIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPmR4PC90ZXh0Pjx0ZXh0IHg9IjIzNCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+ZEw8L3RleHQ+PHRleHQgeD0iNDU3IiB5PSIxMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj54PC90ZXh0PjwvZz48L3N2Zz4K\"/></p>\n<p>EQBASIS00047END</p>\n<p>EQBASIS00048END</p>\n<p>EQBASIS00049END — исходная координата точки, привязанная к стержню.</p>\n<p>EQBASIS00050END — изменение длины кусочка EQBASIS00051END.</p>\n<p>EQBASIS00052END</p>\n<p>EQBASIS00053END</p>\n<ol>\n<li>II з. Ньютона</li>\n</ol>\n<p>EQBASIS00054END</p>\n<p>EQBASIS00055END</p>\n<p>EQBASIS00056END</p>\n<ol start=\"2\">\n<li>EQBASIS00057END</li>\n</ol>\n<p>EQBASIS00058END</p>\n<p>EQBASIS00059END</p>\n<p>EQBASIS00060END</p>\n<p>EQBASIS00061END</p>\n<p>EQBASIS00062END</p>\n<p>EQBASIS00063END</p>\n<p>EQBASIS00064END</p>\n<p>EQBASIS00065END</p>\n<p>EQBASIS00066END</p>\n<p>EQBASIS00067END</p>\n<p><img alt=\"σ и x\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMzI5IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjMyOSIgcm9sZT0iaW1nIj48dGl0bGU+z4Mg0LggeDwvdGl0bGU+PGRlZnM+PG1hcmtlciBpZD0ibTAiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzI1M2M1MiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0xIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI3LjMiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgdmlld0JveD0iMCAwIDggNyI+PHBhdGggZD0iTTAgMCA4IDMuNSAwIDcgMS41IDMuNVoiIGZpbGw9IiMxZjY4OGMiLz48L21hcmtlcj48bWFya2VyIGlkPSJtMiIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNy4zIiByZWZZPSIzLjUiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIHZpZXdCb3g9IjAgMCA4IDciPjxwYXRoIGQ9Ik0wIDAgOCAzLjUgMCA3IDEuNSAzLjVaIiBmaWxsPSIjYmI0ZDM3Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0ibTMiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjciIHJlZlg9IjcuMyIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB2aWV3Qm94PSIwIDAgOCA3Ij48cGF0aCBkPSJNMCAwIDggMy41IDAgNyAxLjUgMy41WiIgZmlsbD0iIzVmODE2NiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByeD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxnIHN0cm9rZT0iIzI1M2M1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTQyIDI4NFYyOCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48cGF0aCBkPSJNNDIgMjg0SDQ0NCIgc3Ryb2tlPSIjMjUzYzUyIiBzdHJva2Utd2lkdGg9IjEuNyIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48dGV4dCB4PSIyMiIgeT0iNDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJEZWphVnUgU2VyaWYsc2VyaWYiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzI1M2M1MiIgc3Ryb2tlPSJub25lIj7PgzwvdGV4dD48dGV4dCB4PSI0NDQiIHk9IjMwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPng8L3RleHQ+PHBhdGggZD0iTTYwIDI4NCBDMTE4IDI4NCAxMzAgMTAxIDE1MyAxMDEgQzE3MyAxMDEgMTMwIDI2NSAxODEgMjc4IFEyMDIgMjg0IDMyOCAyODQiIHN0cm9rZT0iIzFmNjg4YyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNMTU1IDI4NCBDMjEzIDI4NCAyMjUgMTAxIDI0OCAxMDEgQzI2OCAxMDEgMjI1IDI2NSAyNzYgMjc4IFEyOTcgMjg0IDQyMyAyODQiIHN0cm9rZT0iI2JiNGQzNyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNMTUzIDEwMUgyNDgiIHN0cm9rZT0iIzI1M2M1MiIgc3Ryb2tlLXdpZHRoPSIxLjE1IiBzdHJva2UtZGFzaGFycmF5PSI1IDUiLz48dGV4dCB4PSIyMDAiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iRGVqYVZ1IFNlcmlmLHNlcmlmIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNTNjNTIiIHN0cm9rZT0ibm9uZSI+Y3Q8L3RleHQ+PHBhdGggZD0iTTI2MCAxNjVIMzg1IiBzdHJva2U9IiMyNTNjNTIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNtMCkiLz48dGV4dCB4PSIzOTciIHk9IjE1OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkRlamFWdSBTZXJpZixzZXJpZiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjUzYzUyIiBzdHJva2U9Im5vbmUiPmM8L3RleHQ+PC9nPjwvc3ZnPgo=\"/></p>\n",
+  "text": "Фото 62–66 Элементы теории упругости   — отн. деформация, %.   В Па.   — по з. Гука.   — модуль Юнга.     Если   меняется, то   но поправки к площади малы     пренебрегаем. Область применимости Предел текучести (сталь)  . Предел прочности  – . Коэффициент Пуассона —       Принцип суперпозиции малых деформаций   Следствие линейности закона Гука.     Одностороннее сжатие (растяжение)               — коэффициент одностороннего сжатия.   Изменение объёма при деформации       Всестороннее сжатие (растяжение)     (давление).       Снова  , т. к. при   тело становится несжимаемым.   Изменение объёма при всестороннем сжатии   Плотность энергии     Плотность энергии   Деформации сдвига     — угол сдвига.     — модуль сдвига.   Скорость звука (продольного) в стержне       — исходная координата точки, привязанная к стержню.   — изменение длины кусочка  .     II з. Ньютона                            ",
+  "toc": [
+    "Элементы теории упругости",
+    "Область применимости",
+    "Коэффициент Пуассона — EQBASIS00013END",
+    "Принцип суперпозиции малых деформаций",
+    "Одностороннее сжатие (растяжение)",
+    "Изменение объёма при деформации",
+    "Всестороннее сжатие (растяжение)",
+    "Изменение объёма при всестороннем сжатии",
+    "Плотность энергии",
+    "Деформации сдвига",
+    "Скорость звука (продольного) в стержне"
+  ],
+  "eq": [
+    [
+      "\\varepsilon=\\dfrac{\\Delta L}{L}",
+      false
+    ],
+    [
+      "\\boxed{\\sigma=\\frac{F}{S}\\quad\\text{— напряжение}}",
+      true
+    ],
+    [
+      "\\sigma=E\\cdot\\varepsilon",
+      false
+    ],
+    [
+      "E",
+      false
+    ],
+    [
+      "\\boxed{\\sigma=E\\cdot\\varepsilon\\quad\\text{— закон Гука}}",
+      true
+    ],
+    [
+      "\\frac{F}{S}=E\\frac{\\Delta L}{L}\\quad\\Rightarrow\\quad\nF=E\\cdot\\frac{\\Delta L}{L}\\cdot S",
+      true
+    ],
+    [
+      "S",
+      false
+    ],
+    [
+      "F=E\\cdot\\frac{\\Delta L}{L}\\cdot(S+\\Delta S),",
+      true
+    ],
+    [
+      "\\Rightarrow",
+      false
+    ],
+    [
+      "\\Delta S",
+      false
+    ],
+    [
+      "\\sim 200\\ \\text{МПа} - 300",
+      false
+    ],
+    [
+      "\\sim 300",
+      false
+    ],
+    [
+      "600\\ \\text{ГПа}",
+      false
+    ],
+    [
+      "\\mu",
+      false
+    ],
+    [
+      "\\frac{\\Delta L_x}{L_x}=\\varepsilon_x=\\frac{\\sigma_x}{E}=\\frac{F}{SE}",
+      true
+    ],
+    [
+      "\\frac{\\Delta L_y}{L_y}=-\\mu\\frac{\\sigma_x}{E}=-\\mu\\varepsilon_x",
+      true
+    ],
+    [
+      "\\varepsilon=\\varepsilon_1+\\varepsilon_2",
+      true
+    ],
+    [
+      "\\varepsilon_x=\\frac{\\sigma_x}{E}-\\mu\\frac{\\sigma_y}{E}-\\mu\\frac{\\sigma_z}{E}",
+      true
+    ],
+    [
+      "\\begin{cases}\n\\displaystyle\\varepsilon_x=\\frac{1}{E}(\\sigma_x-\\mu(\\sigma_y+\\sigma_z));\\\\[6pt]\n\\displaystyle\\varepsilon_y=\\frac{1}{E}\\cdot(\\sigma_y-\\mu\\cdot(\\sigma_x+\\sigma_z))\\\\[6pt]\n\\displaystyle\\varepsilon_z=\\frac{1}{E}\\cdot(\\sigma_z-\\mu\\cdot(\\sigma_x+\\sigma_y))\n\\end{cases}",
+      true
+    ],
+    [
+      "\\varepsilon_y=\\varepsilon_z=0",
+      true
+    ],
+    [
+      "\\begin{cases}\n\\sigma_y=\\mu\\cdot(\\sigma_x+\\sigma_z)\\\\\n\\sigma_z=\\mu\\cdot(\\sigma_x+\\sigma_y)\n\\end{cases}\n\\quad\\Rightarrow\\quad\\sigma_z=\\sigma_y",
+      true
+    ],
+    [
+      "\\sigma_y=\\mu\\sigma_x+\\mu\\sigma_y\\quad\\Rightarrow",
+      true
+    ],
+    [
+      "\\Rightarrow\\quad\\sigma_y=\\frac{\\mu}{1-\\mu}\\,\\sigma_x=\\sigma_z",
+      true
+    ],
+    [
+      "\\begin{aligned}\n\\sigma_x&=\\frac{1}{E}\\left(\\sigma_x-\\frac{2\\mu^2}{1-\\mu}\\sigma_x\\right)\\\\\n&=\\frac{1-\\mu-2\\mu^2}{1-\\mu}\\frac{\\sigma_x}{E}\\\\\n&=\\frac{(1-2\\mu)\\cdot(1+\\mu)}{1-\\mu}\\cdot\\frac{\\sigma_x}{E}\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\boxed{K_1=\\frac{(1-\\mu)E}{(1-2\\mu)\\cdot(1+\\mu)}}",
+      true
+    ],
+    [
+      "K_1",
+      false
+    ],
+    [
+      "\\boxed{\\varepsilon_x=\\frac{\\sigma_x}{K_1}\\qquad\\mu\\leq\\frac{1}{2}}",
+      true
+    ],
+    [
+      "V=x\\cdot y\\cdot z",
+      true
+    ],
+    [
+      "dV=dx\\cdot y\\cdot z+x\\,dy\\cdot z+xy\\,dz",
+      true
+    ],
+    [
+      "\\frac{dV}{V}=\\frac{dx}{x}+\\frac{dy}{y}+\\frac{dz}{z}\n=\\varepsilon_x+\\varepsilon_y+\\varepsilon_z",
+      true
+    ],
+    [
+      "\\sigma=\\sigma_x=\\sigma_y=\\sigma_z=-P",
+      true
+    ],
+    [
+      "P",
+      false
+    ],
+    [
+      "\\Downarrow",
+      true
+    ],
+    [
+      "\\varepsilon_x=\\varepsilon_y=\\varepsilon_z\n=\\frac{1}{E}\\cdot(\\sigma_x-2\\mu\\sigma_x)=\\frac{1-2\\mu}{E}\\cdot\\sigma",
+      true
+    ],
+    [
+      "\\boxed{K_{\\text{всест.}}=\\frac{E}{1-2\\mu}}",
+      true
+    ],
+    [
+      "\\mu\\leq\\dfrac{1}{2}",
+      false
+    ],
+    [
+      "\\mu\\to\\dfrac{1}{2}",
+      false
+    ],
+    [
+      "\\boxed{\\varepsilon_x=\\varepsilon_y=\\varepsilon_z=\\frac{\\sigma}{K_{\\text{всест.}}}}",
+      true
+    ],
+    [
+      "\\boxed{\\frac{\\Delta V}{V}=\\varepsilon_x+\\varepsilon_y+\\varepsilon_z\n=3\\cdot\\frac{1-2\\mu}{E}\\sigma=-3\\frac{1-2\\mu}{E}\\cdot P}",
+      true
+    ],
+    [
+      "\\begin{aligned}\n\\Pi=A&=\\int_0^{\\Delta L}F\\cdot dx\n=\\int_0^{\\Delta L}\\frac{E\\cdot S\\cdot x}{L}\\,dx\\\\\n&=\\frac{E\\cdot S}{L}\\cdot\\frac{1}{2}\\Delta L^2;\n\\end{aligned}",
+      true
+    ],
+    [
+      "\\Pi=\\frac{1}{2}E\\cdot\\underbrace{S\\cdot L}_{V}\n\\cdot\\left(\\frac{\\Delta L}{L}\\right)^2;",
+      true
+    ],
+    [
+      "\\boxed{U=\\frac{\\Pi}{V}=\\frac{1}{2}E\\cdot\\varepsilon^2\n=\\frac{1}{2}\\sigma\\cdot\\varepsilon=\\frac{1}{2}\\frac{\\sigma^2}{E}}",
+      true
+    ],
+    [
+      "\\tau=\\frac{F}{S}",
+      true
+    ],
+    [
+      "\\gamma",
+      false
+    ],
+    [
+      "\\boxed{\\tau=G\\cdot\\gamma}",
+      true
+    ],
+    [
+      "G",
+      false
+    ],
+    [
+      "G=\\frac{E}{2\\cdot(1+\\mu)}",
+      true
+    ],
+    [
+      "S=1",
+      true
+    ],
+    [
+      "F=\\sigma\\cdot S=\\sigma",
+      true
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "dL",
+      false
+    ],
+    [
+      "dx",
+      false
+    ],
+    [
+      "dL=\\varepsilon(x;t)\\cdot dx=\\frac{1}{E}\\sigma(x;t)\\cdot dx",
+      true
+    ],
+    [
+      "dm=\\rho\\cdot S\\cdot dx=\\rho\\,dx",
+      true
+    ],
+    [
+      "dm\\cdot\\ddot V(x;t)=S\\cdot\\sigma(x+dx)-S\\sigma(x)\n=\\frac{d\\sigma}{dx}\\,dx",
+      true
+    ],
+    [
+      "\\rho\\frac{dV}{d}\\cdot dx=\\frac{d\\sigma}{dx}\\,dx",
+      true
+    ],
+    [
+      "\\boxed{\\rho\\frac{dV}{dt}=\\frac{d\\sigma}{dx}}\\qquad(1)",
+      true
+    ],
+    [
+      "\\dfrac{dL}{dt}=V\\cdot(x+dx)-V(x)",
+      false
+    ],
+    [
+      "\\frac{1}{E}\\cdot\\frac{d}{dt}\\sigma(x;t)\\,dx=dV",
+      true
+    ],
+    [
+      "\\boxed{\\frac{1}{E}\\frac{d\\sigma}{dt}=\\frac{dV}{dx}}\\qquad(2)",
+      true
+    ],
+    [
+      "\\frac{1}{E}\\cdot\\frac{d^2\\sigma}{dt^2}\n=\\frac{d^2V}{dx\\,dt}\\quad\\text{— продифф. (2) по }dt",
+      true
+    ],
+    [
+      "\\rho\\cdot\\frac{d^2V}{dx\\,dt}\n=\\frac{d^2\\sigma}{dx^2}\\quad\\text{— продифф. (1) по }dx",
+      true
+    ],
+    [
+      "\\frac{\\rho}{E}\\cdot\\frac{d^2\\sigma}{dt^2}\n=\\frac{d^2\\sigma}{dx^2}",
+      true
+    ],
+    [
+      "\\frac{d^2\\sigma}{dt^2}-\\frac{E}{\\rho}\\cdot\\frac{d^2\\sigma}{dx^2}=0",
+      true
+    ],
+    [
+      "\\sigma(x;t)=f(x-ct)",
+      true
+    ],
+    [
+      "\\begin{cases}\n\\displaystyle\\frac{d^2\\sigma}{dt^2}=f''c^2\\\\[6pt]\n\\displaystyle\\frac{d^2\\sigma}{dx^2}=f''\n\\end{cases}",
+      true
+    ],
+    [
+      "c^2-\\frac{E}{\\rho}=0",
+      true
+    ],
+    [
+      "c=\\sqrt{\\frac{E}{\\rho}}",
+      true
+    ]
+  ]
+}

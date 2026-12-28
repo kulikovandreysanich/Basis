@@ -1,0 +1,791 @@
+{
+  "n": 1,
+  "title": "Действительные числа, окрестности и бесконечные множества",
+  "html": "<p>Фото 4–12</p>\n<h3 id=\"sec0\">1.1. Расширение понятия числа</h3>\n<p>EQBASIS00000END</p>\n<p>Записи натурального, целого и рационального чисел различаются; с расширением появляются операции вычитания и деления (на ненулевое число). На полях — пример с диагональю единичного квадрата: EQBASIS00001END. Если бы EQBASIS00002END было записано несократимой дробью, из EQBASIS00003END следовала бы чётность сначала EQBASIS00004END, потом EQBASIS00005END, противоречие. В тетради перечислены три пути введения действительных чисел: аксиоматический, через фундаментальные последовательности и конструкция через бесконечные десятичные дроби.</p>\n<h3 id=\"sec1\">1.2. Бесконечные десятичные дроби</h3>\n<p><strong>Определение.</strong> Бесконечная десятичная дробь — формальная запись EQBASIS00006END, где EQBASIS00007END — целая неотрицательная часть, а EQBASIS00008END при EQBASIS00009END. Она периодическая, если, начиная с некоторого места, повторяется конечный блок цифр. Запись EQBASIS00010END имеет период длины EQBASIS00011END.</p>\n<p>Хвост из девяток заменяется конечной записью с переносом единицы в предшествующий разряд: пример в тетради использует EQBASIS00012END.</p>\n<p><strong>Лемма.</strong> Между рациональными числами и периодическими десятичными дробями существует соответствие, сохраняющее порядок чисел.</p>\n<p><strong>Доказательство.</strong> Для EQBASIS00013END после сдвига на EQBASIS00014END цифр получаем EQBASIS00015END, откуда\nEQBASIS00016END\nПри делении числителя на знаменатель возможны лишь конечное число остатков. Остаток либо становится нулём, либо повторяется, после чего повторяется и блок цифр.</p>\n<p>Для чисто периодического случая тетрадь также записывает разложение, отделяющее первые EQBASIS00017END цифр:\nEQBASIS00018END\nНа полях деление EQBASIS00019END иллюстрирует повторение остатков.</p>\n<p><strong>Определение.</strong> Непериодическая бесконечная десятичная дробь задаёт иррациональное число. Множество таких чисел обозначено EQBASIS00020END. Множество действительных чисел EQBASIS00021END. Пример EQBASIS00022END показывает, что EQBASIS00023END.</p>\n<h3 id=\"sec2\">1.3. Отношение порядка на EQBASIS00024END</h3>\n<ol>\n<li>Положительное число имеет знак EQBASIS00025END и хотя бы одну ненулевую цифру; EQBASIS00026END. [Неразборчиво: последний пример в пункте 1.]</li>\n<li>Модуль положительного числа равен самому числу; у отрицательного числа для модуля знак меняется на EQBASIS00027END. Пример: EQBASIS00028END.</li>\n<li>Записи сравнивают с учётом замены хвоста из девяток. Из двух положительных чисел больше то, у которого больше первый различающийся разряд; положительное больше отрицательного; из двух отрицательных больше то, у которого модуль меньше.</li>\n</ol>\n<p><strong>Теорема. Свойства порядка.</strong> Порядок на рациональных числах сохраняется; для EQBASIS00029END одно из чисел строго больше другого; из EQBASIS00030END и EQBASIS00031END следует EQBASIS00032END; EQBASIS00033END плотно в EQBASIS00034END: при EQBASIS00035END найдётся EQBASIS00036END с EQBASIS00037END.</p>\n<p><strong>Доказательство плотности (запись для положительных чисел).</strong> Сравниваются первые различающиеся разряды десятичных записей EQBASIS00038END и EQBASIS00039END и выбирается конечная десятичная дробь между ними; особый случай показан в тетради на хвосте из девяток. [Неразборчиво: несколько цифр в схеме.]</p>\n<p><strong>Следствие 1.</strong> Между двумя различными действительными числами есть любое конечное число рациональных чисел: свойство плотности можно применять последовательно.</p>\n<p><strong>Следствие 2.</strong> Множество иррациональных чисел плотно в EQBASIS00040END: между двумя различными действительными числами есть иррациональное.</p>\n<p><strong>Лемма о совпадении действительных чисел.</strong> Если для каждого EQBASIS00041END числа EQBASIS00042END и EQBASIS00043END лежат в одном рациональном отрезке EQBASIS00044END длины не более EQBASIS00045END, то EQBASIS00046END.</p>\n<p><strong>Доказательство.</strong> Иначе пусть EQBASIS00047END. По плотности EQBASIS00048END между ними можно выбрать два различных рациональных числа EQBASIS00049END. Тогда EQBASIS00050END при любом EQBASIS00051END, что противоречит ограничению EQBASIS00052END при достаточно большом EQBASIS00053END.</p>\n<h2 id=\"sec3\">1.4. Числовая прямая</h2>\n<p><img alt=\"Числовая прямая с началом O и единичной точкой E; виды промежутков.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCn0LjRgdC70L7QstCw0Y8g0L/RgNGP0LzQsNGPINGBINC90LDRh9Cw0LvQvtC8IE8g0Lgg0LXQtNC40L3QuNGH0L3QvtC5INGC0L7Rh9C60L7QuSBFOyDQstC40LTRiyDQv9GA0L7QvNC10LbRg9GC0LrQvtCyLjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48cGF0aCBkPSJNMzIgMzdINDMwTTMyIDk2SDQzME0xNTAgMzF2MTJtMTAwLTEydjEyIi8+PHRleHQgeD0iMTQzIiB5PSIyMyI+TzwvdGV4dD48dGV4dCB4PSIyNDQiIHk9IjIzIj5FPC90ZXh0Pjx0ZXh0IHg9IjE0NCIgeT0iNTkiPjA8L3RleHQ+PHRleHQgeD0iMjQ0IiB5PSI1OSI+MTwvdGV4dD48cGF0aCBjbGFzcz0iYSIgZD0iTTc4IDk2aDYwbTM5IDBoNThtNDAgMGg1OCIvPjx0ZXh0IHg9IjcyIiB5PSIxMDEiPls8L3RleHQ+PHRleHQgeD0iMTM2IiB5PSIxMDEiPl08L3RleHQ+PHRleHQgeD0iMTcwIiB5PSIxMDEiPig8L3RleHQ+PHRleHQgeD0iMjMzIiB5PSIxMDEiPik8L3RleHQ+PHRleHQgeD0iMjY4IiB5PSIxMDEiPls8L3RleHQ+PHRleHQgeD0iMzMxIiB5PSIxMDEiPik8L3RleHQ+PHRleHQgeD0iNzYiIHk9IjEyNiI+YTwvdGV4dD48dGV4dCB4PSIxMzMiIHk9IjEyNiI+YjwvdGV4dD48dGV4dCB4PSIxNzUiIHk9IjEyNiI+YzwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjEyNiI+ZDwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjEyNiI+ZTwvdGV4dD48dGV4dCB4PSIzMjkiIHk9IjEyNiI+ZjwvdGV4dD48L3N2Zz4=\"/></p>\n<p><em>Числовая прямая с началом O и единичной точкой E; виды промежутков.</em></p>\n<p>На евклидовой прямой фиксируют начало EQBASIS00054END и единичную точку EQBASIS00055END, соответствующие EQBASIS00056END и EQBASIS00057END. Числам и точкам сопоставляются друг другу так, чтобы сохранялись порядок и расстояние: если EQBASIS00058END соответствуют EQBASIS00059END, то «EQBASIS00060END между EQBASIS00061END и EQBASIS00062END в указанном направлении» записывается EQBASIS00063END, а EQBASIS00064END.</p>\n<p>EQBASIS00065END\nНа схеме также показан полуинтервал EQBASIS00066END. Символы EQBASIS00067END и EQBASIS00068END не являются действительными числами. Для каждого EQBASIS00069END: EQBASIS00070END. Примеры бесконечных промежутков: EQBASIS00071END, EQBASIS00072END, EQBASIS00073END. В тетради различаются расширенная прямая EQBASIS00074END и проективная прямая EQBASIS00075END.</p>\n<h2 id=\"sec4\">1.5. Точные грани числовых множеств</h2>\n<p><strong>Определение.</strong> EQBASIS00076END ограничено сверху, если EQBASIS00077END. Число EQBASIS00078END — верхняя грань EQBASIS00079END в обозначениях тетради. Аналогично, EQBASIS00080END ограничено снизу, если EQBASIS00081END; EQBASIS00082END — нижняя грань. EQBASIS00083END ограничено, если ограничено сверху и снизу. Если EQBASIS00084END — верхняя грань, то всякое EQBASIS00085END также является верхней гранью; аналогично для нижних граней.</p>\n<p><strong>Определение.</strong> EQBASIS00086END — максимальный элемент EQBASIS00087END, если EQBASIS00088END и EQBASIS00089END. EQBASIS00090END — минимальный элемент EQBASIS00091END, если EQBASIS00092END и EQBASIS00093END.</p>\n<h2 id=\"sec5\">1.5. Точные грани (продолжение)</h2>\n<p><strong>Определение.</strong> EQBASIS00094END — верхняя грань EQBASIS00095END, меньшие числа верхними гранями не являются. EQBASIS00096END — нижняя грань EQBASIS00097END, бо́льшие числа нижними гранями не являются. Если EQBASIS00098END и EQBASIS00099END — множества всех верхних и нижних граней, то\nEQBASIS00100END\nДля EQBASIS00101END имеем EQBASIS00102END и EQBASIS00103END, но максимума нет.</p>\n<p><strong>Теорема.</strong> У непустого ограниченного сверху EQBASIS00104END есть единственный супремум, а у непустого ограниченного снизу — единственный инфимум.</p>\n<p><strong>Доказательство существования супремума.</strong> Для каждого EQBASIS00105END есть EQBASIS00106END с EQBASIS00107END. Для непустого EQBASIS00108END выбирается EQBASIS00109END и рассматривается часть EQBASIS00110END: верхние грани не изменяются. При положительных элементах ограниченность даёт конечный набор возможных целых частей. Выбирается максимальная целая часть; среди чисел с ней выбирается максимальная первая цифра, затем максимальная вторая цифра при уже зафиксированной первой, и так далее. Полученная бесконечная запись EQBASIS00111END задаёт верхнюю грань: любое EQBASIS00112END не больше неё по правилу сравнения цифр. Если EQBASIS00113END, то при первом различающемся разряде можно выбрать EQBASIS00114END с тем же началом записи, что у EQBASIS00115END, так что EQBASIS00116END. Значит, меньшие числа верхними гранями не являются. [Неразборчиво: отдельные пометы о сведении к неотрицательным числам; построение цифр читается.]</p>\n<p><strong>Целая и дробная части.</strong> EQBASIS00117END — наибольшее целое число, не превосходящее EQBASIS00118END. Например, EQBASIS00119END, EQBASIS00120END. Дробная часть EQBASIS00121END.</p>\n<p>Единственность: если EQBASIS00122END и EQBASIS00123END — наименьшая верхняя грань, то EQBASIS00124END верхней гранью не является.</p>\n<p><strong>Теорема о разделении двух числовых множеств.</strong> Если EQBASIS00125END непусты и EQBASIS00126END для всех EQBASIS00127END, то\nEQBASIS00128END\nЕсли EQBASIS00129END, хотя бы одно неравенство в этой цепочке строгое.</p>\n<p><strong>Доказательство.</strong> Всякий EQBASIS00130END — верхняя грань EQBASIS00131END, а всякий EQBASIS00132END — нижняя грань EQBASIS00133END. Поэтому существуют EQBASIS00134END и EQBASIS00135END. Из EQBASIS00136END для любого EQBASIS00137END видно, что EQBASIS00138END — верхняя грань EQBASIS00139END, следовательно, EQBASIS00140END.</p>\n<p>Для неограниченного сверху множества пишут EQBASIS00141END, для неограниченного снизу — EQBASIS00142END.</p>\n<h2 id=\"sec6\">1.6. Операции над действительными числами</h2>\n<p>Для EQBASIS00143END рассмотрены рациональные нижние и верхние приближения EQBASIS00144END, EQBASIS00145END. Сумма EQBASIS00146END должна удовлетворять\nEQBASIS00147END\nпри всех таких приближениях. Нижние суммы не превосходят верхних; теорема о разделении даёт EQBASIS00148END, где EQBASIS00149END — множества нижних приближений, EQBASIS00150END — верхних.</p>\n<p>Десятичные приближения дают верхние и нижние суммы, разность которых не больше EQBASIS00151END. По лемме о совпадении чисел обе грани равны, поэтому\nEQBASIS00152END</p>\n<p><strong>Определение. Произведение.</strong> Для неотрицательных EQBASIS00153END произведение — единственное число, удовлетворяющее EQBASIS00154END при неотрицательных рациональных приближениях. Умножение на нуль даёт нуль; ненулевые числа одинаковых знаков дают положительное произведение, разных — отрицательное. Противоположное число EQBASIS00155END. Разность EQBASIS00156END. Для EQBASIS00157END обратное число определяется равенством EQBASIS00158END; существует и единственно. При EQBASIS00159END частное EQBASIS00160END.</p>\n<h2 id=\"sec7\">1.7. Расстояния и окрестности</h2>\n<p><img alt=\"Проективная прямая: лучам слева и справа соответствует окрестность точки N окружности.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCf0YDQvtC10LrRgtC40LLQvdCw0Y8g0L/RgNGP0LzQsNGPOiDQu9GD0YfQsNC8INGB0LvQtdCy0LAg0Lgg0YHQv9GA0LDQstCwINGB0L7QvtGC0LLQtdGC0YHRgtCy0YPQtdGCINC+0LrRgNC10YHRgtC90L7RgdGC0Ywg0YLQvtGH0LrQuCBOINC+0LrRgNGD0LbQvdC+0YHRgtC4LjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48cGF0aCBkPSJNMjAgMTEySDQ0MCIvPjxjaXJjbGUgY3g9IjIzMCIgY3k9IjcyIiByPSI0MCIvPjxwYXRoIGNsYXNzPSJhIiBkPSJNMjAgMTEySDE0MG0xODAgMGgxMjBNMjEwIDM4UTIzMCAyNCAyNTAgMzgiLz48cGF0aCBjbGFzcz0iZCIgZD0iTTE0MCAxMTJMMjMwIDMybDkwIDgwTTIzMCAzMnY4MCIvPjxjaXJjbGUgY2xhc3M9InB0IiBjeD0iMjMwIiBjeT0iMzIiIHI9IjQiLz48dGV4dCB4PSIyMjIiIHk9IjIwIj5OPC90ZXh0Pjx0ZXh0IHg9IjEyMiIgeT0iMTM2Ij7iiJIxL861PC90ZXh0Pjx0ZXh0IHg9IjIyMSIgeT0iMTM2Ij4wPC90ZXh0Pjx0ZXh0IHg9IjMwNyIgeT0iMTM2Ij4xL861PC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Проективная прямая: лучам слева и справа соответствует окрестность точки N окружности.</em></p>\n<p><img alt=\"Окрестность a и два луча окрестности бесконечности.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCe0LrRgNC10YHRgtC90L7RgdGC0YwgYSDQuCDQtNCy0LAg0LvRg9GH0LAg0L7QutGA0LXRgdGC0L3QvtGB0YLQuCDQsdC10YHQutC+0L3QtdGH0L3QvtGB0YLQuC48L3RpdGxlPjxzdHlsZT50ZXh0e2ZpbGw6IzU4NWQ2Njtmb250OjE1cHggc3lzdGVtLXVpfSBsaW5lLHBhdGgsY2lyY2xlLGVsbGlwc2UscmVjdHtzdHJva2U6IzY5NzU4NjtzdHJva2Utd2lkdGg6MS42O2ZpbGw6bm9uZX0gLmF7c3Ryb2tlOiM0ODdkYWU7c3Ryb2tlLXdpZHRoOjIuNX0gLmR7c3Ryb2tlLWRhc2hhcnJheTo1IDN9IC5me2ZpbGw6IzQ4N2RhZTU1fSAucHR7ZmlsbDojNDg3ZGFlfSBAbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7dGV4dHtmaWxsOiNjM2M5ZDN9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojOTI5YmFhfSAuYSwucHR7c3Ryb2tlOiNhOGNlZmZ9IC5wdHtmaWxsOiNhOGNlZmZ9fTwvc3R5bGU+PHBhdGggZD0iTTMwIDQySDQzME0zMCAxMDBINDMwIi8+PHBhdGggY2xhc3M9ImEiIGQ9Ik0xNjAgNDJIMzAwTTMwIDEwMEgxMzBtMjAwIDBoMTAwIi8+PHBhdGggZD0iTTE2MCAzNVY0OW03MC0xNFY0OW03MC0xNFY0OU0xMzAgOTNWMTA3bTIwMC0xNFYxMDciLz48dGV4dCB4PSIxMzgiIHk9IjY4Ij5h4oiSzrU8L3RleHQ+PHRleHQgeD0iMjI0IiB5PSI2OCI+YTwvdGV4dD48dGV4dCB4PSIyODgiIHk9IjY4Ij5hK861PC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMTI4Ij7iiJIxL861PC90ZXh0Pjx0ZXh0IHg9IjMxNiIgeT0iMTI4Ij4xL861PC90ZXh0Pjwvc3ZnPg==\"/></p>\n<p><em>Окрестность a и два луча окрестности бесконечности.</em></p>\n<p>EQBASIS00161END\nНа расширенной прямой EQBASIS00162END и EQBASIS00163END. В изображённых окрестностях сами символы бесконечности не включены. На проективной прямой с одной бесконечностью берут объединение этих двух лучей.</p>\n<p>Если EQBASIS00164END, то EQBASIS00165END.</p>\n<h2 id=\"sec8\">1.8. Бесконечные множества</h2>\n<p><strong>Определение.</strong> EQBASIS00166END и EQBASIS00167END равномощны, если между ними есть биекция. Равномощность — отношение эквивалентности: рефлексивность даёт EQBASIS00168END, симметричность — обратная биекция, транзитивность — композиция EQBASIS00169END с обратной EQBASIS00170END.</p>\n<p><strong>Определение.</strong> Конечное множество пусто или равномощно EQBASIS00171END; EQBASIS00172END — число элементов. Бесконечное множество имеет подмножество из EQBASIS00173END элементов при каждом EQBASIS00174END. В тетради также записана равномощность бесконечного множества некоторому собственному подмножеству; пример EQBASIS00175END сопоставляет EQBASIS00176END и EQBASIS00177END.</p>\n<p><strong>Определение.</strong> Бесконечное множество счётно, если оно равномощно EQBASIS00178END.</p>\n<p><strong>Утверждения.</strong> Всякое бесконечное множество содержит счётное подмножество; бесконечное подмножество счётного счётно. Объединение конечного и счётного, конечного числа счётных и счётного семейства счётных множеств счётно.</p>\n<p><strong>Доказательство утверждений об объединениях.</strong> Конечный список нумеруют прежде бесконечного; два списка чередуют. Для семейства EQBASIS00179END перечисляют строки таблицы по диагоналям, учитывая каждый элемент один раз и пропуская повторы.</p>\n<p><strong>Теорема.</strong> EQBASIS00180END счётно.</p>\n<p><img alt=\"Диагональное перечисление элементов таблицы.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCU0LjQsNCz0L7QvdCw0LvRjNC90L7QtSDQv9C10YDQtdGH0LjRgdC70LXQvdC40LUg0Y3Qu9C10LzQtdC90YLQvtCyINGC0LDQsdC70LjRhtGLLjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48dGV4dCB4PSI5MCIgeT0iMzMiPmHigoHCuTwvdGV4dD48dGV4dCB4PSIxNzgiIHk9IjMzIj5h4oKCwrk8L3RleHQ+PHRleHQgeD0iMjY1IiB5PSIzMyI+YeKCg8K5PC90ZXh0Pjx0ZXh0IHg9IjkwIiB5PSI3NCI+YeKCgcKyPC90ZXh0Pjx0ZXh0IHg9IjE3OCIgeT0iNzQiPmHigoLCsjwvdGV4dD48dGV4dCB4PSIyNjUiIHk9Ijc0Ij5h4oKDwrI8L3RleHQ+PHRleHQgeD0iOTAiIHk9IjExNSI+YeKCgcKzPC90ZXh0Pjx0ZXh0IHg9IjE3OCIgeT0iMTE1Ij5h4oKCwrM8L3RleHQ+PHRleHQgeD0iMjY1IiB5PSIxMTUiPmHigoPCszwvdGV4dD48cGF0aCBjbGFzcz0iYSIgZD0iTTExMCAzNUwxNzAgMjVtMjcgMTJMMTA4IDYxbTIgMjZMMjU5IDM0bTIyIDZMMTEwIDEwMG0zIDIyTDI2NyA3OSIvPjwvc3ZnPg==\"/></p>\n<p><em>Диагональное перечисление элементов таблицы.</em></p>\n<p><strong>Доказательство.</strong> EQBASIS00181END. Положительные и отрицательные рациональные взаимно однозначно соответствуют друг другу. Положительные дроби EQBASIS00182END размещаются в таблице, по строкам EQBASIS00183END, по столбцам EQBASIS00184END; при диагональном обходе пропускаются повторные (сократимые) дроби.</p>\n<p><strong>Теорема Кантора.</strong> EQBASIS00185END несчётно.</p>\n<p><img alt=\"В доказательстве Кантора меняется по одной цифре каждой строки.\" loading=\"lazy\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMTQyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPjx0aXRsZSBpZD0idGl0bGUiPtCSINC00L7QutCw0LfQsNGC0LXQu9GM0YHRgtCy0LUg0JrQsNC90YLQvtGA0LAg0LzQtdC90Y/QtdGC0YHRjyDQv9C+INC+0LTQvdC+0Lkg0YbQuNGE0YDQtSDQutCw0LbQtNC+0Lkg0YHRgtGA0L7QutC4LjwvdGl0bGU+PHN0eWxlPnRleHR7ZmlsbDojNTg1ZDY2O2ZvbnQ6MTVweCBzeXN0ZW0tdWl9IGxpbmUscGF0aCxjaXJjbGUsZWxsaXBzZSxyZWN0e3N0cm9rZTojNjk3NTg2O3N0cm9rZS13aWR0aDoxLjY7ZmlsbDpub25lfSAuYXtzdHJva2U6IzQ4N2RhZTtzdHJva2Utd2lkdGg6Mi41fSAuZHtzdHJva2UtZGFzaGFycmF5OjUgM30gLmZ7ZmlsbDojNDg3ZGFlNTV9IC5wdHtmaWxsOiM0ODdkYWV9IEBtZWRpYShwcmVmZXJzLWNvbG9yLXNjaGVtZTpkYXJrKXt0ZXh0e2ZpbGw6I2MzYzlkM30gbGluZSxwYXRoLGNpcmNsZSxlbGxpcHNlLHJlY3R7c3Ryb2tlOiM5MjliYWF9IC5hLC5wdHtzdHJva2U6I2E4Y2VmZn0gLnB0e2ZpbGw6I2E4Y2VmZn19PC9zdHlsZT48dGV4dCB4PSI1OSIgeT0iMzAiPjAsIGHigoHigb3CueKBviBh4oKC4oG9wrnigb4gYeKCg+KBvcK54oG+IOKApjwvdGV4dD48dGV4dCB4PSI1OSIgeT0iNjEiPjAsIGHigoHigb3CsuKBviBh4oKC4oG9wrLigb4gYeKCg+KBvcKy4oG+IOKApjwvdGV4dD48dGV4dCB4PSI1OSIgeT0iOTIiPjAsIGHigoHigb3Cs+KBviBh4oKC4oG9wrPigb4gYeKCg+KBvcKz4oG+IOKApjwvdGV4dD48cmVjdCBjbGFzcz0iYSIgeD0iNzgiIHk9IjEzIiB3aWR0aD0iMjkiIGhlaWdodD0iMjMiLz48cmVjdCBjbGFzcz0iYSIgeD0iMTA2IiB5PSI0NCIgd2lkdGg9IjE5IiBoZWlnaHQ9IjIzIi8+PHJlY3QgY2xhc3M9ImEiIHg9IjEyNiIgeT0iNzUiIHdpZHRoPSIyNSIgaGVpZ2h0PSIyMyIvPjx0ZXh0IHg9IjIzNyIgeT0iNjEiPmHMg+KCliDQvtGC0LvQuNGH0LDQtdGC0YHRjyDQvtGCIGHigpbigb3htY/igb48L3RleHQ+PHRleHQgeD0iMjM3IiB5PSI4OSI+0Lgg0L3QtSDRgNCw0LLQvdCwIDAg0LjQu9C4IDk8L3RleHQ+PC9zdmc+\"/></p>\n<p><em>В доказательстве Кантора меняется по одной цифре каждой строки.</em></p>\n<p><strong>Доказательство.</strong> Достаточно доказать несчётность EQBASIS00186END. Если его числа можно выписать списком, выбираем EQBASIS00187END-ю цифру новой десятичной дроби отличной от EQBASIS00188END-й цифры EQBASIS00189END-й строки; дополнительно не берём EQBASIS00190END и EQBASIS00191END. Новая дробь принадлежит EQBASIS00192END, но отличается от каждой строки хотя бы одной цифрой, что противоречит полноте списка.</p>\n",
+  "text": "Фото 4–12 1.1. Расширение понятия числа   Записи натурального, целого и рационального чисел различаются; с расширением появляются операции вычитания и деления (на ненулевое число). На полях — пример с диагональю единичного квадрата:  . Если бы   было записано несократимой дробью, из   следовала бы чётность сначала  , потом  , противоречие. В тетради перечислены три пути введения действительных чисел: аксиоматический, через фундаментальные последовательности и конструкция через бесконечные десятичные дроби. 1.2. Бесконечные десятичные дроби Определение. Бесконечная десятичная дробь — формальная запись  , где   — целая неотрицательная часть, а   при  . Она периодическая, если, начиная с некоторого места, повторяется конечный блок цифр. Запись   имеет период длины  . Хвост из девяток заменяется конечной записью с переносом единицы в предшествующий разряд: пример в тетради использует  . Лемма. Между рациональными числами и периодическими десятичными дробями существует соответствие, сохраняющее порядок чисел. Доказательство. Для   после сдвига на   цифр получаем  , откуда\n \nПри делении числителя на знаменатель возможны лишь конечное число остатков. Остаток либо становится нулём, либо повторяется, после чего повторяется и блок цифр. Для чисто периодического случая тетрадь также записывает разложение, отделяющее первые   цифр:\n \nНа полях деление   иллюстрирует повторение остатков. Определение. Непериодическая бесконечная десятичная дробь задаёт иррациональное число. Множество таких чисел обозначено  . Множество действительных чисел  . Пример   показывает, что  . 1.3. Отношение порядка на   Положительное число имеет знак   и хотя бы одну ненулевую цифру;  . [Неразборчиво: последний пример в пункте 1.] Модуль положительного числа равен самому числу; у отрицательного числа для модуля знак меняется на  . Пример:  . Записи сравнивают с учётом замены хвоста из девяток. Из двух положительных чисел больше то, у которого больше первый различающийся разряд; положительное больше отрицательного; из двух отрицательных больше то, у которого модуль меньше. Теорема. Свойства порядка. Порядок на рациональных числах сохраняется; для   одно из чисел строго больше другого; из   и   следует  ;   плотно в  : при   найдётся   с  . Доказательство плотности (запись для положительных чисел). Сравниваются первые различающиеся разряды десятичных записей   и   и выбирается конечная десятичная дробь между ними; особый случай показан в тетради на хвосте из девяток. [Неразборчиво: несколько цифр в схеме.] Следствие 1. Между двумя различными действительными числами есть любое конечное число рациональных чисел: свойство плотности можно применять последовательно. Следствие 2. Множество иррациональных чисел плотно в  : между двумя различными действительными числами есть иррациональное. Лемма о совпадении действительных чисел. Если для каждого   числа   и   лежат в одном рациональном отрезке   длины не более  , то  . Доказательство. Иначе пусть  . По плотности   между ними можно выбрать два различных рациональных числа  . Тогда   при любом  , что противоречит ограничению   при достаточно большом  . 1.4. Числовая прямая Числовая прямая с началом O и единичной точкой E; виды промежутков. На евклидовой прямой фиксируют начало   и единичную точку  , соответствующие   и  . Числам и точкам сопоставляются друг другу так, чтобы сохранялись порядок и расстояние: если   соответствуют  , то «  между   и   в указанном направлении» записывается  , а  .  \nНа схеме также показан полуинтервал  . Символы   и   не являются действительными числами. Для каждого  :  . Примеры бесконечных промежутков:  ,  ,  . В тетради различаются расширенная прямая   и проективная прямая  . 1.5. Точные грани числовых множеств Определение.   ограничено сверху, если  . Число   — верхняя грань   в обозначениях тетради. Аналогично,   ограничено снизу, если  ;   — нижняя грань.   ограничено, если ограничено сверху и снизу. Если   — верхняя грань, то всякое   также является верхней гранью; аналогично для нижних граней. Определение.   — максимальный элемент  , если   и  .   — минимальный элемент  , если   и  . 1.5. Точные грани (продолжение) Определение.   — верхняя грань  , меньшие числа верхними гранями не являются.   — нижняя грань  , бо́льшие числа нижними гранями не являются. Если   и   — множества всех верхних и нижних граней, то\n \nДля   имеем   и  , но максимума нет. Теорема. У непустого ограниченного сверху   есть единственный супремум, а у непустого ограниченного снизу — единственный инфимум. Доказательство существования супремума. Для каждого   есть   с  . Для непустого   выбирается   и рассматривается часть  : верхние грани не изменяются. При положительных элементах ограниченность даёт конечный набор возможных целых частей. Выбирается максимальная целая часть; среди чисел с ней выбирается максимальная первая цифра, затем максимальная вторая цифра при уже зафиксированной первой, и так далее. Полученная бесконечная запись   задаёт верхнюю грань: любое   не больше неё по правилу сравнения цифр. Если  , то при первом различающемся разряде можно выбрать   с тем же началом записи, что у  , так что  . Значит, меньшие числа верхними гранями не являются. [Неразборчиво: отдельные пометы о сведении к неотрицательным числам; построение цифр читается.] Целая и дробная части.   — наибольшее целое число, не превосходящее  . Например,  ,  . Дробная часть  . Единственность: если   и   — наименьшая верхняя грань, то   верхней гранью не является. Теорема о разделении двух числовых множеств. Если   непусты и   для всех  , то\n \nЕсли  , хотя бы одно неравенство в этой цепочке строгое. Доказательство. Всякий   — верхняя грань  , а всякий   — нижняя грань  . Поэтому существуют   и  . Из   для любого   видно, что   — верхняя грань  , следовательно,  . Для неограниченного сверху множества пишут  , для неограниченного снизу —  . 1.6. Операции над действительными числами Для   рассмотрены рациональные нижние и верхние приближения  ,  . Сумма   должна удовлетворять\n \nпри всех таких приближениях. Нижние суммы не превосходят верхних; теорема о разделении даёт  , где   — множества нижних приближений,   — верхних. Десятичные приближения дают верхние и нижние суммы, разность которых не больше  . По лемме о совпадении чисел обе грани равны, поэтому\n  Определение. Произведение. Для неотрицательных   произведение — единственное число, удовлетворяющее   при неотрицательных рациональных приближениях. Умножение на нуль даёт нуль; ненулевые числа одинаковых знаков дают положительное произведение, разных — отрицательное. Противоположное число  . Разность  . Для   обратное число определяется равенством  ; существует и единственно. При   частное  . 1.7. Расстояния и окрестности Проективная прямая: лучам слева и справа соответствует окрестность точки N окружности. Окрестность a и два луча окрестности бесконечности.  \nНа расширенной прямой   и  . В изображённых окрестностях сами символы бесконечности не включены. На проективной прямой с одной бесконечностью берут объединение этих двух лучей. Если  , то  . 1.8. Бесконечные множества Определение.   и   равномощны, если между ними есть биекция. Равномощность — отношение эквивалентности: рефлексивность даёт  , симметричность — обратная биекция, транзитивность — композиция   с обратной  . Определение. Конечное множество пусто или равномощно  ;   — число элементов. Бесконечное множество имеет подмножество из   элементов при каждом  . В тетради также записана равномощность бесконечного множества некоторому собственному подмножеству; пример   сопоставляет   и  . Определение. Бесконечное множество счётно, если оно равномощно  . Утверждения. Всякое бесконечное множество содержит счётное подмножество; бесконечное подмножество счётного счётно. Объединение конечного и счётного, конечного числа счётных и счётного семейства счётных множеств счётно. Доказательство утверждений об объединениях. Конечный список нумеруют прежде бесконечного; два списка чередуют. Для семейства   перечисляют строки таблицы по диагоналям, учитывая каждый элемент один раз и пропуская повторы. Теорема.   счётно. Диагональное перечисление элементов таблицы. Доказательство.  . Положительные и отрицательные рациональные взаимно однозначно соответствуют друг другу. Положительные дроби   размещаются в таблице, по строкам  , по столбцам  ; при диагональном обходе пропускаются повторные (сократимые) дроби. Теорема Кантора.   несчётно. В доказательстве Кантора меняется по одной цифре каждой строки. Доказательство. Достаточно доказать несчётность  . Если его числа можно выписать списком, выбираем  -ю цифру новой десятичной дроби отличной от  -й цифры  -й строки; дополнительно не берём   и  . Новая дробь принадлежит  , но отличается от каждой строки хотя бы одной цифрой, что противоречит полноте списка.",
+  "toc": [
+    "1.1. Расширение понятия числа",
+    "1.2. Бесконечные десятичные дроби",
+    "1.3. Отношение порядка на EQBASIS00024END",
+    "1.4. Числовая прямая",
+    "1.5. Точные грани числовых множеств",
+    "1.5. Точные грани (продолжение)",
+    "1.6. Операции над действительными числами",
+    "1.7. Расстояния и окрестности",
+    "1.8. Бесконечные множества"
+  ],
+  "eq": [
+    [
+      "\\mathbb N=\\{1,2,3,\\ldots\\},\\qquad\n\\mathbb Z=\\{\\ldots,-2,-1,0,1,2,\\ldots\\},\\qquad\n\\mathbb Q=\\{m/n:m\\in\\mathbb Z,\\ n\\in\\mathbb N\\}.",
+      true
+    ],
+    [
+      "c^2=2",
+      false
+    ],
+    [
+      "c=m/n",
+      false
+    ],
+    [
+      "m^2=2n^2",
+      false
+    ],
+    [
+      "m",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "\\pm a_0,a_1a_2\\ldots",
+      false
+    ],
+    [
+      "a_0",
+      false
+    ],
+    [
+      "a_k\\in\\{0,\\ldots,9\\}",
+      false
+    ],
+    [
+      "k\\ge1",
+      false
+    ],
+    [
+      "\\pm a_0,a_1\\ldots a_n(a_{n+1}\\ldots a_{n+p})",
+      false
+    ],
+    [
+      "p",
+      false
+    ],
+    [
+      "x=3,999\\ldots",
+      false
+    ],
+    [
+      "q=0,(a_1\\ldots a_p)",
+      false
+    ],
+    [
+      "p",
+      false
+    ],
+    [
+      "10^pq=\\overline{a_1\\ldots a_p}+q",
+      false
+    ],
+    [
+      "q=\\frac{\\overline{a_1\\ldots a_p}}{10^p-1}.",
+      true
+    ],
+    [
+      "p",
+      false
+    ],
+    [
+      "\\frac{A}{10^p-1}\n=\\frac A{10^p}\\left(1+\\frac1{10^p-1}\\right),\\qquad\nA=\\overline{a_1\\ldots a_p}.",
+      true
+    ],
+    [
+      "3:7",
+      false
+    ],
+    [
+      "J",
+      false
+    ],
+    [
+      "\\mathbb R=\\mathbb Q\\cup J",
+      false
+    ],
+    [
+      "0,101001000100001\\ldots",
+      false
+    ],
+    [
+      "J\\ne\\varnothing",
+      false
+    ],
+    [
+      "\\mathbb R",
+      false
+    ],
+    [
+      "+",
+      false
+    ],
+    [
+      "+0,000\\ldots=0,(0)=0",
+      false
+    ],
+    [
+      "+",
+      false
+    ],
+    [
+      "|-3,71\\ldots|=3,71\\ldots",
+      false
+    ],
+    [
+      "a\\ne b",
+      false
+    ],
+    [
+      "a<b",
+      false
+    ],
+    [
+      "b<c",
+      false
+    ],
+    [
+      "a<c",
+      false
+    ],
+    [
+      "\\mathbb Q",
+      false
+    ],
+    [
+      "\\mathbb R",
+      false
+    ],
+    [
+      "a<b",
+      false
+    ],
+    [
+      "r\\in\\mathbb Q",
+      false
+    ],
+    [
+      "a<r<b",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "b",
+      false
+    ],
+    [
+      "\\mathbb R",
+      false
+    ],
+    [
+      "n\\in\\mathbb N",
+      false
+    ],
+    [
+      "a",
+      false
+    ],
+    [
+      "b",
+      false
+    ],
+    [
+      "[r_n',r_n'']",
+      false
+    ],
+    [
+      "10^{-n}",
+      false
+    ],
+    [
+      "a=b",
+      false
+    ],
+    [
+      "a<b",
+      false
+    ],
+    [
+      "\\mathbb Q",
+      false
+    ],
+    [
+      "r_1<r_2",
+      false
+    ],
+    [
+      "r_n''-r_n'\\ge r_2-r_1>0",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "10^{-n}",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "O",
+      false
+    ],
+    [
+      "E",
+      false
+    ],
+    [
+      "0",
+      false
+    ],
+    [
+      "1",
+      false
+    ],
+    [
+      "A,B,C",
+      false
+    ],
+    [
+      "a,b,c",
+      false
+    ],
+    [
+      "B",
+      false
+    ],
+    [
+      "A",
+      false
+    ],
+    [
+      "C",
+      false
+    ],
+    [
+      "a<b<c",
+      false
+    ],
+    [
+      "|OA|=|a|",
+      false
+    ],
+    [
+      "[a,b]=\\{x\\in\\mathbb R:a\\le x\\le b\\},\\quad\n(a,b)=\\{x\\in\\mathbb R:a<x<b\\},\\quad\n[a,b)=\\{x\\in\\mathbb R:a\\le x<b\\}.",
+      true
+    ],
+    [
+      "(a,b]",
+      false
+    ],
+    [
+      "-\\infty",
+      false
+    ],
+    [
+      "+\\infty",
+      false
+    ],
+    [
+      "x\\in\\mathbb R",
+      false
+    ],
+    [
+      "-\\infty<x<+\\infty",
+      false
+    ],
+    [
+      "[a,+\\infty)",
+      false
+    ],
+    [
+      "(-\\infty,b]",
+      false
+    ],
+    [
+      "(-\\infty,+\\infty)=\\mathbb R",
+      false
+    ],
+    [
+      "\\mathbb R\\cup\\{-\\infty,+\\infty\\}",
+      false
+    ],
+    [
+      "\\mathbb R\\cup\\{\\infty\\}",
+      false
+    ],
+    [
+      "X\\subset\\mathbb R",
+      false
+    ],
+    [
+      "\\exists C\\in\\mathbb R:\\ \\forall x\\in X,\\ x\\le C",
+      false
+    ],
+    [
+      "C",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "\\exists c\\in\\mathbb R:\\ \\forall x\\in X,\\ c\\le x",
+      false
+    ],
+    [
+      "c",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "C",
+      false
+    ],
+    [
+      "C_1>C",
+      false
+    ],
+    [
+      "M",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "M\\in X",
+      false
+    ],
+    [
+      "\\forall x\\in X,\\ x\\le M",
+      false
+    ],
+    [
+      "m",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "m\\in X",
+      false
+    ],
+    [
+      "\\forall x\\in X,\\ m\\le x",
+      false
+    ],
+    [
+      "\\sup X",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "\\inf X",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "U(X)",
+      false
+    ],
+    [
+      "L(X)",
+      false
+    ],
+    [
+      "\\sup X=\\min U(X),\\qquad \\inf X=\\max L(X).",
+      true
+    ],
+    [
+      "X=[0,1)",
+      false
+    ],
+    [
+      "\\inf X=\\min X=0",
+      false
+    ],
+    [
+      "\\sup X=1",
+      false
+    ],
+    [
+      "X\\subset\\mathbb R",
+      false
+    ],
+    [
+      "x\\in\\mathbb R",
+      false
+    ],
+    [
+      "n\\in\\mathbb N",
+      false
+    ],
+    [
+      "x\\le n",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "a\\in X",
+      false
+    ],
+    [
+      "X_0=\\{x\\in X:x\\ge a\\}",
+      false
+    ],
+    [
+      "\\bar x",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "y<\\bar x",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "\\bar x",
+      false
+    ],
+    [
+      "y<x",
+      false
+    ],
+    [
+      "[x]",
+      false
+    ],
+    [
+      "x",
+      false
+    ],
+    [
+      "[-2]=-2",
+      false
+    ],
+    [
+      "[-2,1]=-3",
+      false
+    ],
+    [
+      "\\{x\\}=x-[x]",
+      false
+    ],
+    [
+      "\\bar x'<\\bar x",
+      false
+    ],
+    [
+      "\\bar x",
+      false
+    ],
+    [
+      "\\bar x'",
+      false
+    ],
+    [
+      "X,Y\\subset\\mathbb R",
+      false
+    ],
+    [
+      "x\\le y",
+      false
+    ],
+    [
+      "x\\in X,y\\in Y",
+      false
+    ],
+    [
+      "x\\le\\sup X\\le\\inf Y\\le y.",
+      true
+    ],
+    [
+      "x<y",
+      false
+    ],
+    [
+      "y\\in Y",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "Y",
+      false
+    ],
+    [
+      "\\sup X",
+      false
+    ],
+    [
+      "\\inf Y",
+      false
+    ],
+    [
+      "x\\le\\inf Y",
+      false
+    ],
+    [
+      "x\\in X",
+      false
+    ],
+    [
+      "\\inf Y",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "\\sup X\\le\\inf Y",
+      false
+    ],
+    [
+      "\\sup X=+\\infty",
+      false
+    ],
+    [
+      "\\inf X=-\\infty",
+      false
+    ],
+    [
+      "\\alpha,\\beta\\in\\mathbb R",
+      false
+    ],
+    [
+      "a\\le\\alpha\\le a'",
+      false
+    ],
+    [
+      "b\\le\\beta\\le b'",
+      false
+    ],
+    [
+      "\\alpha+\\beta",
+      false
+    ],
+    [
+      "a+b\\le\\alpha+\\beta\\le a'+b'",
+      true
+    ],
+    [
+      "\\sup(A+B)\\le\\inf(A'+B')",
+      false
+    ],
+    [
+      "A,B",
+      false
+    ],
+    [
+      "A',B'",
+      false
+    ],
+    [
+      "2\\cdot10^{-n}",
+      false
+    ],
+    [
+      "\\alpha+\\beta=\\sup(A+B)=\\inf(A'+B').",
+      true
+    ],
+    [
+      "\\alpha,\\beta",
+      false
+    ],
+    [
+      "ab\\le\\alpha\\beta\\le a'b'",
+      false
+    ],
+    [
+      "-\\alpha=(-1)\\alpha",
+      false
+    ],
+    [
+      "\\alpha-\\beta=\\alpha+(-\\beta)",
+      false
+    ],
+    [
+      "\\alpha\\ne0",
+      false
+    ],
+    [
+      "\\alpha\\alpha^{-1}=1",
+      false
+    ],
+    [
+      "\\beta\\ne0",
+      false
+    ],
+    [
+      "\\alpha/\\beta=\\alpha\\beta^{-1}",
+      false
+    ],
+    [
+      "\\rho(a,b)=|a-b|,\\qquad\nU_\\varepsilon(a)=\\{x\\in\\mathbb R:\\rho(x,a)<\\varepsilon\\}=(a-\\varepsilon,a+\\varepsilon),\\quad\\varepsilon>0.",
+      true
+    ],
+    [
+      "U_\\varepsilon(+\\infty)=\\{x:x>1/\\varepsilon\\}",
+      false
+    ],
+    [
+      "U_\\varepsilon(-\\infty)=\\{x:x<-1/\\varepsilon\\}",
+      false
+    ],
+    [
+      "\\varepsilon_1>\\varepsilon_2",
+      false
+    ],
+    [
+      "U_{\\varepsilon_1}(a)\\supset U_{\\varepsilon_2}(a)",
+      false
+    ],
+    [
+      "X",
+      false
+    ],
+    [
+      "Y",
+      false
+    ],
+    [
+      "\\mathrm{id}_X",
+      false
+    ],
+    [
+      "h=g\\circ f",
+      false
+    ],
+    [
+      "f^{-1}\\circ g^{-1}",
+      false
+    ],
+    [
+      "\\{1,\\ldots,n\\}",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "n\\in\\mathbb N",
+      false
+    ],
+    [
+      "n\\mapsto n+1",
+      false
+    ],
+    [
+      "\\mathbb N",
+      false
+    ],
+    [
+      "\\{2,3,\\ldots\\}",
+      false
+    ],
+    [
+      "\\mathbb N",
+      false
+    ],
+    [
+      "\\{A_k\\}",
+      false
+    ],
+    [
+      "\\mathbb Q",
+      false
+    ],
+    [
+      "\\mathbb Q=\\mathbb Q^+\\cup\\{0\\}\\cup\\mathbb Q^-",
+      false
+    ],
+    [
+      "m/n",
+      false
+    ],
+    [
+      "m",
+      false
+    ],
+    [
+      "n",
+      false
+    ],
+    [
+      "\\mathbb R",
+      false
+    ],
+    [
+      "(0,1]",
+      false
+    ],
+    [
+      "k",
+      false
+    ],
+    [
+      "k",
+      false
+    ],
+    [
+      "k",
+      false
+    ],
+    [
+      "0",
+      false
+    ],
+    [
+      "9",
+      false
+    ],
+    [
+      "(0,1]",
+      false
+    ]
+  ]
+}

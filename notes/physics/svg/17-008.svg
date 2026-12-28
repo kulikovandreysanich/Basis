@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354 255" width="354" height="255" role="img" aria-labelledby="title"><title id="title">Параллельные оси и элемент массы</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="53" cy="219" rx="2.7" ry="2.7" transform="rotate(0 53 219)" class="a f1"/>
+<text x="26" y="237" class="">O</text>
+<ellipse cx="290" cy="153" rx="2.7" ry="2.7" transform="rotate(0 290 153)" class="a f1"/>
+<text x="300" y="174" class="">O′</text>
+<ellipse cx="251" cy="40" rx="2.7" ry="2.7" transform="rotate(0 251 40)" class="a f1"/>
+<text x="242" y="26" class="">dm</text>
+<path d="M53 219L290 153" class="" marker-end="url(#m0)"/>
+<path d="M53 219L251 40" class="a" marker-end="url(#m1)"/>
+<path d="M290 153L251 40" class="a" marker-end="url(#m1)"/>
+<path d="M115 121L129 121" class="light"/>
+<path d="M125 118l4 3-4 3" class="light"/>
+<text x="115" y="138" class="b">r</text>
+<path d="M284 84L298 84" class="light"/>
+<path d="M294 81l4 3-4 3" class="light"/>
+<text x="284" y="101" class="b">r′</text>
+<path d="M167 204L181 204" class="light"/>
+<path d="M177 201l4 3-4 3" class="light"/>
+<text x="167" y="221" class="b">a</text>
+</svg>

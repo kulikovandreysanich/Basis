@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="507" height="284" viewBox="0 0 507 284"><title>Участок трубки тока</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M89 60H236Q282 60 282 113C282 169 312 169 363 169H427V193H328C227 193 222 190 222 125Q222 112 196 112H83Z" stroke="#22334b" stroke-width="1.8" fill="#f3f8fb"/>
+<path d="M88 60Q66 84 83 112 M174 60Q164 84 169 112 M367 169Q354 180 357 193 M427 169Q416 180 420 193" stroke="#22334b" stroke-width="1.3" fill="none"/>
+<path d="M86 71L122 71" stroke="#295a91" stroke-width="1.6" fill="none" marker-end="url(#a1)"/>
+<path d="M86 85L122 85" stroke="#295a91" stroke-width="1.6" fill="none" marker-end="url(#a1)"/>
+<path d="M86 99L122 99" stroke="#295a91" stroke-width="1.6" fill="none" marker-end="url(#a1)"/>
+<path d="M425 181L478 181" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M419 187L378 187" stroke="#216f75" stroke-width="1.6" fill="none" marker-end="url(#a3)"/>
+<path d="M32 243L477 243" stroke="#758398" stroke-width="1.2" fill="none" stroke-dasharray="5 5"/>
+<path d="M41 112H83M41 193H287" stroke="#758398" stroke-width="1.2" fill="none"/>
+<path d="M36 113L36 192" stroke="#295a91" stroke-width="1.3" fill="none" marker-end="url(#a1)" marker-start="url(#a1)"/>
+<path d="M321 194L321 241" stroke="#295a91" stroke-width="1.3" fill="none" marker-end="url(#a1)" marker-start="url(#a1)"/>
+<text x="86" y="40" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₁</text>
+<text x="149" y="47" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dx₁</text>
+<text x="145" y="91" font-family="DejaVu Serif,serif" font-style="italic" font-size="14" fill="#22334b" text-anchor="middle">P₁S₁</text>
+<text x="134" y="134" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dm</text>
+<text x="61" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">H</text>
+<text x="301" y="225" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">h₂</text>
+<text x="382" y="156" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dm</text>
+<text x="440" y="158" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">P₂</text>
+<text x="362" y="216" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">dx₂</text>
+<text x="421" y="216" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">P₂S₂</text>
+<text x="461" y="265" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">O</text>
+</g></svg>

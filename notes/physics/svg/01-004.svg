@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="471" height="218" viewBox="0 0 471 218"><title>Движение по окружности</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 109 Q124 4 253 89" stroke="#22334b" stroke-width="1.6" fill="none"/>
+<path d="M78 67L140 193L196 60" stroke="#758398" stroke-width="1.4" fill="none"/>
+<path d="M78 67L97 107" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M196 60L177 105" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M78 67L126 47" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<path d="M196 60L242 77" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<path d="M124 160 Q140 152 155 159" stroke="#295a91" stroke-width="1.7" fill="none"/>
+<text x="61" y="60" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">1</text>
+<text x="191" y="46" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">2</text>
+<text x="132" y="84" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">S</text>
+<text x="119" y="35" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">v</text>
+<text x="234" y="55" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">τ</text>
+<text x="139" y="146" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">φ</text>
+<text x="84" y="126" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">n₁</text>
+<text x="200" y="117" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">n₂</text>
+<text x="106" y="158" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">r</text>
+<ellipse cx="372" cy="144" rx="70" ry="28" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<path d="M372 144L372 42" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<text x="394" y="55" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">ω</text>
+<path d="M355 171L390 171" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M390 117L355 117" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+</g></svg>

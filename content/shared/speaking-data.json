@@ -1,0 +1,632 @@
+{
+  "cards": [
+    {
+      "n": 1,
+      "topics": [
+        "Beauty standards",
+        "Life in Margate",
+        "Bank of Dave"
+      ],
+      "ru": "красота технологии фильтры Маргит Маргейт Шейн Лондон город художник галерея банк Дэйва Дейва",
+      "questions": [
+        {
+          "title": "Who sets beauty standards online?",
+          "answer": [
+            "I think filters can change what we see as normal. Imagine taking a selfie with a filter every day. It smooths your skin, changes your jawline and makes your eyes look bigger. After a while, the face in the mirror can start to look strange. That’s how editing tools blur the line between a real face and an artificial one.",
+            "At the same time, social media gives people of different ages, sizes and backgrounds a chance to be seen. For me, it depends on who we follow. A variety of faces can challenge a narrow idea of beauty, but using the same filter on everyone can reinforce it."
+          ],
+          "prompt": "What is the role of technology when it comes to defining beauty today?",
+          "points": [
+            "comment on the influence of filters, editing tools and social media;",
+            "explain how technology can blur the line between natural and artificial appearance;",
+            "share your view on whether technology pushes or undermines inclusivity."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "How do newcomers change small towns like Margate?",
+          "answer": [
+            "In the Channel 4 video, we learn that Shane, an artist and fashion designer, moved from London to Margate for a quieter life by the sea. What I find interesting is that people looking for a slower pace can actually make a town livelier. The Guardian mentions Quench, a non-profit gallery in Margate where emerging artists can show their work.",
+            "When Londoners open galleries, visitors may stay for lunch or shop nearby. That creates jobs, but rising rents can also force local shops to close. I’d offer those shops affordable leases to help Margate keep its character."
+          ],
+          "prompt": "In what ways do people from large cities like London influence small towns when they move there? Provide information from the article ‘Artists are moving here from Brooklyn’ and the video about the artist Shane.",
+          "points": [
+            "explain what changes Londoners can bring (services, businesses, prices, culture);",
+            "say which changes are positive and which are disruptive;",
+            "comment on whether small towns should try to preserve their identity."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Why does Dave keep fighting?",
+          "answer": [
+            "Dave knows exactly how a rejected loan can affect someone’s life. In Burnley, he’s already lent money to people the big banks turned down. Their repayments show him the banks misjudged them.",
+            "The regulators have a point when they say that people’s savings need protection. But Dave thinks outsiders deserve a chance to prove themselves. He’s willing to push boundaries because he wants to build a bank that will contribute to the whole town by giving its profits to local charities. Walking away would mean letting his neighbours down."
+          ],
+          "prompt": "In the film 'Bank of Dave', why do you think Dave decides to fight the banking system instead of accepting the initial rejection? What drives him to continue despite all obstacles?",
+          "points": [],
+          "vocab": "push boundaries, affect, contribute, have a point"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topics": [
+        "Family boundaries",
+        "Ambitions",
+        "Class differences"
+      ],
+      "ru": "семья границы амбиции образ жизни классы банк Дэйва Дейва",
+      "questions": [
+        {
+          "title": "Why is it hard to set boundaries at home?",
+          "answer": [
+            "It’s difficult to say no to people who’ve spent years looking after you. Suppose I tell my parents I’m worried about an exam. They might immediately weigh in on my study routine, draw up a timetable and start checking my progress. I know they mean well, so I feel guilty asking them to stop.",
+            "The problem is that they may miss the point. I’m trying to tell them I’m anxious, and suddenly we’re talking about timetables. Maybe I just need someone to listen. I’d try to be clear about that and say, “Could I talk this through with you first? I’ll ask if I need advice.”"
+          ],
+          "prompt": "Why do some people find it difficult to set boundaries with family members?",
+          "points": [
+            "discuss situations where relatives weigh in on your choices even when you didn’t ask for advice;",
+            "explain why 'unwanted help' from parents or siblings may feel supportive on the surface but actually prevents you from expressing your real needs;",
+            "say whether family members sometimes miss out on the emotional context behind your decisions, and how this misunderstanding affects communication;"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Whose ambitions should guide my lifestyle?",
+          "answer": [
+            "My family might prefer me to find a secure job as soon as possible. I understand why, but I’d like to try a few different projects before choosing a career. A flexible routine would benefit me most because I could combine my studies with programming and still have time for friends.",
+            "For example, I could spend one evening a week building an app that helps us record the results of a physics experiment. I might discover that I enjoy designing experiments more than writing code. Trying both would help me come to terms with the fact that my plans can change, even if my family expects a clear answer now."
+          ],
+          "prompt": "How important is it to choose a lifestyle that helps you fulfill your own ambitions rather than meet your family’s expectations? Think about the future: Which lifestyle could benefit you the most, and how would it help you come to terms with who you want to be?",
+          "points": [],
+          "vocab": ""
+        },
+        {
+          "title": "What does the “white van man” remark reveal?",
+          "answer": [
+            "The speaker is trying to calm everyone down, yet he still sounds rather rude. He calls Dave a “white van man” and can’t even be bothered to name Burnley. The joke about “barbarians” suggests that some bankers see an ordinary businessman as a threat to their exclusive club.",
+            "We see this class divide when Dave has to raise £12 million in just 90 days. The bankers in London judge him by how much money he can raise. Back in Burnley, people remember how Dave helped them when they needed a loan. Hugh, the London lawyer, eventually takes Dave’s side, which shows that people can change their minds."
+          ],
+          "prompt": "Comment on the following quote from the film 'Bank of Dave': “I’m sorry, I’m afraid I don’t understand the reason for all this panic. Just because a white van man from some northern God-knows-where town wants a bank, doesn’t mean the barbarians are at the gate.” How does this quote show the cultural and social divide between London elites and people from small towns?",
+          "points": [
+            "explain what values each side seems to represent;",
+            "discuss why such attitudes appear in the film;",
+            "give examples of scenes that highlight this division."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topics": [
+        "Role models",
+        "Nature and stress",
+        "Parenting styles"
+      ],
+      "ru": "пример подражания Дейв Дэйв природа стресс воспитание родители",
+      "questions": [
+        {
+          "title": "Do people see Dave as a role model?",
+          "answer": [
+            "I’d say yes, especially if we look at Hugh. At first, he doubts that Dave has any chance of opening a bank. As he gets to know the people of Burnley, he starts to understand why they value Dave so much.",
+            "Dave takes time to engage with people who are usually ignored. For instance, he helps Maureen cover funeral expenses. Later, Hugh works hard to help Dave raise the money he needs. To me, that’s what makes Dave influential. His example encourages someone else to take a risk and contribute to a cause that once seemed hopeless."
+          ],
+          "prompt": "In your opinion, did people consider Dave as a role model in the film Bank of Dave? Why or why not? Consider how he behaves, what he fights for, and how others react to his actions.",
+          "points": [],
+          "vocab": "influential, engage with, value, contribute to"
+        },
+        {
+          "title": "Can nature help us deal with stress?",
+          "answer": [
+            "Once, after spending most of the day trying to fix a program, I went for a walk by the water. At first I was still thinking about the code. Then I started noticing the reflections and the sound of the wind. By the time I got back, I could concentrate on one problem at a time.",
+            "I can see why people go hiking or watch the stars instead of scrolling. There’s always another post to read, while the night sky gives you time to slow down. For me, even a short walk counts as self-care, especially during exam week."
+          ],
+          "prompt": "Do natural wonders help people cope with stress or anxiety in modern life?",
+          "points": [
+            "describe moments when nature made you feel calmer, more focused or more present;",
+            "explain why some people choose hiking, cold-water swimming or stargazing instead of scrolling;",
+            "say whether 'nature breaks' should be treated as a real form of self-care."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "What makes a good parent?",
+          "answer": [
+            "I agree that there’s no single recipe. Authoritarian parents set strict rules and expect children to obey without asking why. Permissive parents are warm but set very few limits. Authoritative parents also set clear rules, but they explain them and listen to the child.",
+            "I prefer the third approach. If a teenager comes home late, I’d want to know what happened before deciding what to do. I think being a good parent matters more than being perfect. You can admit a mistake and still set limits. I think we can start thinking about parenting while we’re growing up, by asking ourselves which family rules helped us and which ones we’d change."
+          ],
+          "prompt": "There is no recipe for being an ideal parent, but there are many ways in which people try to reach this ideal, how far do you agree with this statement? Talk about:",
+          "points": [
+            "parenting styles (name and characterise at least 3 that were discussed during the lesson);",
+            "your understanding of what is more important: being an ideal parent or being a good parent?",
+            "at what life stage should the discussion about parenting approaches begin? (when you are planning a family, when you are a parent already or when you shape your personality through the attempts to understand the world around you)"
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topics": [
+        "Childhood rules",
+        "Traditions",
+        "Smartphones"
+      ],
+      "ru": "детство правила традиции ингушские ковры смартфоны общение",
+      "questions": [
+        {
+          "title": "Which childhood rule makes sense to me now?",
+          "answer": [
+            "When I was younger, I had to leave my phone outside my bedroom at night. I thought it was unfair because my friends could stay online, and sometimes they made plans for the next day after I’d logged off. I hated feeling left out.",
+            "Now I understand how easily a quick reply turns into an hour of watching videos. I’ve had mornings when I could barely follow a lecture because I’d stayed up too late. These days I often put my phone across the room myself. I still think my parents could have made an exception at weekends."
+          ],
+          "prompt": "Why do some childhood rules feel unfair at the time but make sense later in life?",
+          "points": [
+            "talk about a rule your parents or relatives imposed (bedtime, screen time, routines, chores…);",
+            "explain why you disliked it as a kid;",
+            "say whether you now see this rule differently as a young adult."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Can young people bring old traditions back?",
+          "answer": [
+            "I partly agree. We often know more about trends abroad than about the people who live in our own country. To me, culture includes everyday skills and the memories people pass down through them.",
+            "In Memories Are Crafted in Wool, Khamkhoeva describes how Ingush families traded their traditional felt carpets, called istings, for food during exile. She later learned the craft at a workshop, and her daughters-in-law took it up too. That gives me hope. A short video might make me curious. If I then learnt to make a pattern myself, I could pass that skill on to someone else."
+          ],
+          "prompt": "The interest in ancient traditions can be revived, but we have already forgotten how interesting the culture of peoples that populate our country is. How far do you agree with this vision?",
+          "points": [
+            "talk about your understanding of culture (what lies behind this term);",
+            "give an example from the article 'Memories are crafted in wool';",
+            "do you agree that the interest to the cultures that existed for centuries and now are disappearing can be revived in the era of zoomers?"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Are smartphones a blessing for communication?",
+          "answer": [
+            "On balance, I’m in favour of smartphones. When my lab partner and I disagree about a graph, I can send a photo of my calculations. We can usually clear up the misunderstanding in a couple of minutes. On the other hand, if I keep checking messages while a friend is telling me something personal, they may decide to stop talking.",
+            "I understand why some restaurants ask families to put their phones away at dinner. A short digital detox can show us how often we reach for a screen without thinking. I think many of us need a break but find it hard to switch off. I’d start with one phone-free meal."
+          ],
+          "prompt": "Smartphones: a threat or a blessing for communication, which side do you take?",
+          "points": [
+            "provide a few examples of the situations when devices facilitated or, on the contrary, impeded communication and had an impact on relationships between people;",
+            "make a reference to some practices of banning use of smartphones at family dinners in restaurants;",
+            "do you agree that the digital detox is a type of treatment that many need, but few can accept (go through) and recognise its necessity?"
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "topics": [
+        "Achievement",
+        "Reading minds",
+        "Measuring success"
+      ],
+      "ru": "достижения успех повар чтение мыслей банк Дэйва Дейва экономика",
+      "questions": [
+        {
+          "title": "Which achievements really matter?",
+          "answer": [
+            "Achievements tell us what someone has done. Their values tell us why. What impresses me most about chef Evgeny Vikentiev is the creativity behind the Michelin star. It takes imagination to come up with new dishes under pressure. If a dish fails after weeks of work, you have to figure out why and try again. Failure itself isn’t an achievement. What matters is what you learn from it.",
+            "For me, getting a program to work after tracking down a difficult bug is a high-value achievement. It changes how I approach the next problem. A certificate for a course I barely remember might look good on my CV, but it tells you very little about what I can do."
+          ],
+          "prompt": "In today’s world, do our achievements define us more than our personality or values?",
+          "points": [
+            "say what type of achievement you personally consider 'high-value': something measurable (awards, money, results) or something invisible (resilience, consistency, creativity);",
+            "discuss the example of a high-class restaurant chef (Evgeny Vikentiev): is their true 'achievement' the Michelin star, the years of failure, or the ability to stay creative under pressure?",
+            "talk about your own achievements: which of them truly shape your future path, and which ones are just 'résumé decorations'?"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Will machines ever read our minds?",
+          "answer": [
+            "Scientists used brain signals from 29 patients to reconstruct part of Pink Floyd’s Another Brick in the Wall. The patients were listening to the song. Trying to decipher a private memory would be much harder. Still, a similar tool might help someone who can’t speak communicate again.",
+            "I’d worry about privacy. A device might reveal sensitive information without permission, and low accuracy could have serious consequences if a guess were treated as a fact. As our dependence on these systems grows, who will control our personal data? If nobody could lie, I think professional poker would suffer first. How could you bluff?"
+          ],
+          "prompt": "Scientists managed to decode a Pink Floyd song by analysing people’s brainwaves. Do you think one day we’ll be able to decipher thoughts or memories the same way?",
+          "points": [
+            "explain what benefits this technology could bring;",
+            "discuss the risks of someone 'eavesdropping' on your mind without permission;",
+            "speculate what would happen if people suddenly couldn’t lie anymore: which profession, industry or social sphere would collapse first — and why?"
+          ],
+          "vocab": "decipher, reveal, privacy, permission, consequences, accuracy, dependence, sensitive information, personal data"
+        },
+        {
+          "title": "How would I measure the success of Dave’s bank?",
+          "answer": [
+            "I’d start by asking how many customers had previously been turned down elsewhere. Then I’d check how many businesses were still open two years after getting a loan. I’d also ask customers whether the bank explained its fees clearly and treated them fairly when they fell behind on payments.",
+            "Trust is harder to measure than profit. People might be reluctant to complain, so I’d use anonymous surveys alongside actual repayment figures. Together, these measures would give a more accurate picture of the bank’s impact. I’d judge countries in a similar way by looking at housing, education and health alongside economic growth."
+          ],
+          "prompt": "If you had to 'measure' the success of Dave’s bank the same way economists measure countries, what factors would you include besides money?",
+          "points": [
+            "suggest non-financial indicators like trust, fairness, inclusion or improved lives;",
+            "discuss whether these indicators are harder to calculate but more “accurate”;",
+            "say if big economies should also be judged using similar human-centred criteria."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "topics": [
+        "Stereotypes",
+        "City life",
+        "Roman scrolls"
+      ],
+      "ru": "стереотипы переезд города Маргит Маргейт свитки рим ИИ",
+      "questions": [
+        {
+          "title": "How do stereotypes affect children?",
+          "answer": [
+            "Some adults judge a child by their clothes, accent or family background. Younger people may be more open about learning difficulties, although they can be just as quick to judge someone’s appearance online.",
+            "In his essay, Benjamin Zephaniah describes growing up in a poor area and facing racism at school. His teachers knew little about dyslexia. He struggled with reading, yet he never accepted the idea that he was stupid. Other children might lose confidence and stop speaking up. I think authoritative parents can build self-belief by taking difficulties seriously, setting realistic goals and noticing what their child already does well."
+          ],
+          "prompt": "How do appearance and family background affect the way different generations treat a person?",
+          "points": [
+            "comment on how people may stereotype the others based on appearance or family background, and how these judgements can differ across generations. Provide evidence from the text 'Young and dyslexic? You’ve got it going on' by Benjamin Zephaniah.",
+            "explain how such attitudes may shape a person’s character, confidence, and behaviour;",
+            "discuss whether certain parenting styles (for example, authoritative, permissive, or authoritarian) can help a child develop enough self-belief to overcome these limitations."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Are people ready to leave big cities?",
+          "answer": [
+            "I can understand the appeal of leaving. If you spend half your income on rent and two hours a day travelling to work, you may hardly enjoy the city at all. Margate shows what can draw people away from London. It has the sea, the Turner Contemporary gallery and a growing community of artists.",
+            "Even so, I doubt we’ll see a mass exodus. As a student, I want access to laboratories, internships and people who share my interests. For now, I’d choose a flat near a park, within easy reach of campus by train. Later, if I could work remotely, I might choose a smaller town."
+          ],
+          "prompt": "The great exodus /ˈeksədəs/ from megalopolises is likely to happen sooner than we expect, do you agree that life in big cities is no longer attractive?",
+          "points": [
+            "talk about the hardships of life in a big city;",
+            "give an example of the situation in Margate;",
+            "provide a number of reasons explaining whether you're ready to live closer to nature or do you prefer the rush of big cities?"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Who should read a burnt Roman scroll?",
+          "answer": [
+            "I’d trust a machine to spot patterns and a specialist to decide what they mean. The scrolls from Herculaneum are so fragile that opening them by hand could destroy them. Researchers can scan them, virtually unroll the layers and use AI to identify traces of ink that people can barely make out.",
+            "One of the first words they read meant “purple”. That’s exciting, but a convincing guess can still be wrong. I’d ask experts to analyse the surrounding letters and refine the reading. When the stakes are high, accuracy comes first. Intuition is useful for suggesting what to check next."
+          ],
+          "prompt": "Do you trust a machine-learning system more than a human expert when it comes to reading something faint or fragile? Provide evidence from the article 'AI could help unearth a trove of lost classical texts. Computers could let archaeologists read hundreds of burnt scrolls from a Roman library'.",
+          "points": [
+            "describe situations when AI can identify, analyse, or refine things that humans can barely make out;",
+            "explain whether accuracy is more important than intuition while dealing with sensitive or fragile information;",
+            "say if you personally can rely on a machine or a human in a high-stakes situation, and why."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "topics": [
+        "Siblings",
+        "Lifestyles",
+        "Networking"
+      ],
+      "ru": "братья сестры семья образ жизни нетворкинг связи",
+      "questions": [
+        {
+          "title": "How do siblings shape each other?",
+          "answer": [
+            "Sharing a room can teach you to be considerate in a very practical way. If one person wants to listen to music and the other has an exam tomorrow, they have to agree on quiet hours or find some headphones. Small decisions like that become habits.",
+            "Siblings also learn to figure things out together. An older sister might help her brother prepare for an interview by asking difficult questions and laughing with him when an answer goes wrong. If he later gets rejected, he knows he has someone to talk to. That support might give him the confidence to apply again."
+          ],
+          "prompt": "How can siblings influence each other’s personality and life choices?",
+          "points": [
+            "talk about growing up together and how shared routines or daily interactions shape behaviour;",
+            "give a few examples of moments when siblings learn to be considerate, solve problems, or 'figure things out' together;",
+            "explain how supporting each other during difficult situations can affect future decisions and attitudes."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Does our lifestyle reflect our values?",
+          "answer": [
+            "To some extent, yes. A minimalist might value freedom from unnecessary possessions, while someone who chooses a slower pace of life may want more time with family. But money and responsibilities also shape our choices.",
+            "I’d love to work on one project at a time and spend more evenings outdoors. In reality, I often switch between lectures, lab reports and programming tasks because several deadlines fall in the same week. I’m also curious about digital nomads. Some work online because they love travelling. Others move somewhere cheaper because they can’t afford to live near their employer. The same lifestyle can have very different causes."
+          ],
+          "prompt": "Our lifestyle is the way we express our inner world and the reflection of our system of values, is it so?",
+          "points": [
+            "give a few examples of the lifestyles discussed in the lessons;",
+            "talk about the lifestyle that you like and the one that you currently have (if the reality differs from expectations, what is the cause of the difference?)",
+            "talk about digital nomads: a choice or a necessity?"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Why should students build professional connections?",
+          "answer": [
+            "People often tell you about opportunities before they’re advertised. An older student might tell me which lab takes first-year students or what skills I need for an internship. That could save me weeks of guessing.",
+            "I find it awkward to introduce myself to a stranger and immediately ask for a favour. I’d feel much more comfortable at something like our Skill Swap Club, where neighbours teach each other practical skills. I could help someone with a spreadsheet and learn how to give a better presentation in return. In my future career, I’d like to stay in touch with people I’ve enjoyed working with."
+          ],
+          "prompt": "Why do you think networking has become so important for students and young professionals today?",
+          "points": [
+            "talk about opportunities people can get through connections;",
+            "explain whether networking feels natural or awkward for you;",
+            "say how you see the role of networking in your future career."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "topics": [
+        "Family dinners",
+        "Benjamin Zephaniah",
+        "Gaia theory"
+      ],
+      "ru": "семья ужин телефоны дислексия поэт теория Геи Лавлок",
+      "questions": [
+        {
+          "title": "Do phones bring families closer together?",
+          "answer": [
+            "A video call can make me feel close to my family even when I’m far from home. Yet when we finally sit at the same table, a phone can have the opposite effect. If someone keeps looking down, I find myself cutting my story short.",
+            "The video shows restaurants trying to protect quality time by asking diners to put their phones away. The article describes a family restaurant that banned iPhones and iPads at the table because screens were spoiling evenings out. I’d try the same rule at home for half an hour. I’d find it easier to relax and enjoy the conversation if everyone put their phones away together."
+          ],
+          "prompt": "Do smartphones bring people closer together or make them more disconnected? Provide evidence from the video 'Restaurants say no to cell phone use while dining' and the article 'Frustrated family restaurant bans iPhones and iPads from tables because they ruin date nights'.",
+          "points": [
+            "describe situations when devices helped you stay in touch, and situations when they damaged real conversations;",
+            "refer to the practice of banning phones at family dinners to protect “quality time”;",
+            "explain whether taking a break from screens can improve well-being, or if it is too difficult for most people."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "How did Benjamin Zephaniah overcome prejudice?",
+          "answer": [
+            "Some people found it hard to imagine a young Black man from his background becoming a published poet. At school, his difficulties with reading and spelling were poorly understood. He felt confused, but he believed in his abilities. He only found out he had dyslexia at an adult education class when he was 21.",
+            "What I admire most is how practical he was. For his first book, he spoke his poems aloud and his girlfriend wrote them down. His ear for rhythm helped him reach an audience through performance and music. He later became a professor of creative writing, which makes his story especially powerful."
+          ],
+          "prompt": "Benjamin Zephaniah faced prejudice due to his appearance and struggled with severe dyslexia, yet he became a celebrated poet, musician and professor of poetry and creative writing. Discuss:",
+          "points": [
+            "the role stereotyping played in the early part of his career;",
+            "how his experience with dyslexia affected his education and self-confidence;",
+            "what personal qualities allowed him to triumph and become a multi-faceted artist;"
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "How does Daisyworld explain James Lovelock’s Gaia theory?",
+          "answer": [
+            "James Lovelock was a British scientist and inventor. He developed a detector that could measure tiny amounts of pollutants in the air. He also worked with NASA on ways to look for life on Mars. His Gaia theory suggests that living things and their environment interact in ways that can keep conditions suitable for life.",
+            "Imagine a cold planet with black and white daisies. Black daisies absorb more sunlight, so they warm their surroundings and spread. As the sun gets brighter, white daisies gain an advantage because they reflect more light and stay cooler. This feedback helps control the planet’s temperature without anyone planning it."
+          ],
+          "prompt": "James Lovelock was a unique and influential scientist, best known for his revolutionary Gaia theory and his lifelong passion for understanding the Earth's systems.",
+          "points": [
+            "briefly outline his career and main scientific achievements;",
+            "explain the core idea of his Gaia theory about the Earth's self-regulation;",
+            "illustrate the connection between the 'Daisyworld' model and the principles of the Gaia theory."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "topics": [
+        "Online sources",
+        "Heritage",
+        "Social media"
+      ],
+      "ru": "интернет источники наследие история соцсети нетворкинг связи",
+      "questions": [
+        {
+          "title": "How much can we trust the internet?",
+          "answer": [
+            "In physics, I’ve learned to check what a formula assumes before using it. For example, a formula for waves in shallow water may give the wrong result in deep water. I check the units and compare the explanation with my lecture notes. If a website gives a number without a source, I look for the original experiment.",
+            "For a speaking task, a newspaper article can be a good starting point. For research, I’d trace the claim back to the original paper. To check a film quote, I’d replay the scene. The internet is incredibly useful once you know how to check your sources."
+          ],
+          "prompt": "The internet gives us unlimited information — but can we actually trust it? How far do you agree with this idea?",
+          "points": [
+            "explain how you were taught to choose reliable sources in your main subjects: what to check, what to avoid, and how to recognise false or unverified information;",
+            "discuss where online information comes from and whether we can rely on it in different situations: preparing a speaking task, doing research, or checking facts about a film, book or well-known person;",
+            "give your own opinion on whether the internet today is more helpful or more misleading as a source of information, and why you take this position."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "What part of our heritage matters most to me?",
+          "answer": [
+            "I’m most interested in the stories behind ordinary objects. Take the traditional felt carpets made by Ingush families. In a museum, I’d probably notice the colours and patterns first. Knowing that some families exchanged those carpets for food during exile completely changes what I see.",
+            "I start to imagine having to choose between keeping something my grandmother made and feeding my family. That’s why personal accounts matter to me. I can forget a date quite easily, but I remember a difficult choice. Stories like this help me make sense of how a historical event changed everyday life."
+          ],
+          "prompt": "Which aspect of historical heritage do you value most — monuments, traditions, stories, languages, or old architecture — and why does it stand out for you?",
+          "points": [
+            "explain what makes your choice personally meaningful, not just culturally important;",
+            "give a clear example of a place, practice, or tradition that illustrates this type of heritage;",
+            "say how this element of heritage can help people interpret and understand the past, rather than simply memorise facts."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Has social media made networking easier?",
+          "answer": [
+            "It’s easier to get in touch with someone, but it can be harder to tell whether they’re genuinely interested. I could send a programmer a question about a project they’ve shared online. If I’ve tried their code and can describe a specific problem, we already have something to discuss.",
+            "The pressure to look successful is the part I dislike. When everyone posts awards and job offers, an ordinary week can feel like a failure. Some people also collect impressive contacts just for status. For me, the opportunities outweigh the anxiety as long as I focus on a few real conversations."
+          ],
+          "prompt": "Has social media made networking easier, or has it made the whole process more complicated?",
+          "points": [
+            "comment on the pressure many people feel to appear 'relevant' or successful online when building connections;",
+            "discuss whether some users try to connect with others mainly for status rather than genuine interest;",
+            "say if online networking gives people more real opportunities or creates more anxiety and uncertainty."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "topics": [
+        "Money and talent",
+        "Studying then and now",
+        "Beauty"
+      ],
+      "ru": "деньги талант учеба поколения красота",
+      "questions": [
+        {
+          "title": "Can money matter as much as talent?",
+          "answer": [
+            "What strikes me about the “banana-boy” story is the gap between the young researcher’s ambition and what he can afford to do. My guess is that the journalist wanted readers to see how easily a promising idea can run into financial trouble. A personal story makes that problem easier to understand than a list of research budgets.",
+            "Imagine two students with equally good ideas. One can use a university lab all summer. The other has to work full-time to pay rent. By September, only one has results to show. The same goes for musicians who need time and money to record their first album."
+          ],
+          "prompt": "Is it true that in science and culture money can shape success just as strongly as talent or ideas do?",
+          "points": [
+            "refer to the story of “banana-boy”: what motivated the journalist to write about a young researcher;",
+            "how the gap between ambition and financial reality is highlighted."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Was studying harder for our parents?",
+          "answer": [
+            "I respect what my parents went through when I hear about long journeys to university, strict teachers and students waiting for a single copy of a textbook. I do get annoyed when the story ends with “So what have you got to worry about?” It makes me feel that my own effort doesn’t count.",
+            "I can find a lecture online in seconds, but I still have to understand it. Sometimes I spend an hour choosing between explanations that seem to contradict each other. I think access to information has become much easier. Learning to deal with information overload is a challenge of its own."
+          ],
+          "prompt": "Some parents argue that studying 'used to be harder' back then — long commutes, fewer resources, no internet — while today everything seems easier. How do you personally react to this comparison: with annoyance or with respect?",
+          "points": [
+            "talk about what older generations often mention when they describe their school or university experience (long travel, limited materials, strict expectations);",
+            "explain whether such stories make you feel pressured, misunderstood, or motivated to prove yourself;",
+            "say if you believe modern students really have it easier, or if the challenges today are simply different."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Does being attractive guarantee success and happiness?",
+          "answer": [
+            "For me, success means reaching goals I actually care about. Happiness means enjoying my everyday life and feeling close to other people. Beauty is whatever I find attractive in someone, including their expressions and the way they move.",
+            "I agree with the headline about beauty standards changing and becoming more inclusive. I like the idea of big-tent beauty because it leaves room for different ages, body shapes and skin tones. Good looks may help someone make a strong first impression. Still, if I were choosing a project partner, I’d care much more about whether I could rely on them."
+          ],
+          "prompt": "How far do you agree with the statement: “Attractiveness guarantees success and happiness”?",
+          "points": [
+            "give your definition of the notions success, happiness and beauty;",
+            "comment on the headline of the article ‘The idea of beauty is always shifting. Today, it’s more inclusive than ever.’;",
+            "voice your point of view about a big-tent beauty."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "topics": [
+        "Community",
+        "Fairness",
+        "Role models"
+      ],
+      "ru": "общество трудности справедливость пример для подражания Дейв Дэйв",
+      "questions": [
+        {
+          "title": "What brings people together in difficult times?",
+          "answer": [
+            "Evgenia Arbugaeva grew up in Tiksi, an Arctic port that lost much of its population after the Soviet Union collapsed. Imagine watching your friends move away one family at a time. When Arbugaeva returned, a girl called Tanya showed her the town through a child’s eyes. Even a frozen playground could be a place of adventure.",
+            "In Bank of Dave, people join forces to raise money for a community bank. The Def Leppard concert gives them something practical to work towards. I think a shared goal brings people closer together. Hardship can scatter a community, while a common project gives people a reason to stay connected."
+          ],
+          "prompt": "Do hardships and shared goals shape society equally, or do one of them play a bigger role?",
+          "points": [
+            "give one vivid example of how hardships influence people’s lives, make a reference to 'Arbugaeva’s Arctic homeland';",
+            "give one example of how a shared goal unites people, make a reference to 'Bank of Dave';",
+            "briefly say which factor you personally consider stronger and why."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "What one change would make society fairer?",
+          "answer": [
+            "I’d introduce paid summer research placements for first-year students. Each university lab taking part would publish a short project description, the skills needed and the amount it pays. Students could apply with a small practical task, even if they didn’t know anyone in the department.",
+            "Students who have to choose between an unpaid internship and a summer job would benefit first. They could cover everyday expenses while learning to use equipment and work in a team. In the long run, that first project could open doors to further research and help labs find talented students they might otherwise miss."
+          ],
+          "prompt": "If you could introduce one practical change to make society fairer, what would you focus on first?",
+          "points": [
+            "describe one concrete measure you would introduce (for example: better access to education, support for young specialists, affordable housing, or transparent funding);",
+            "explain who would notice the change first and how it would improve their everyday life;",
+            "say why you think this step could have a long-term impact rather than just a quick temporary effect."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Can I have a role model and still be myself?",
+          "answer": [
+            "A role model is someone whose actions help me decide how I’d like to behave. I can look up to Benjamin Zephaniah because he found his own way to write when spelling was difficult. I also admire James Lovelock for asking how a whole planet works and then exploring that huge question with a simple model.",
+            "I don’t want to copy either person’s career. In my own studies, I can borrow Zephaniah’s habit of trying a different approach and Lovelock’s ability to simplify a problem. Choosing which qualities to develop is actually part of building my own identity."
+          ],
+          "prompt": "Having a role-model means that you lose your unique identity while trying to become someone else, do you agree?",
+          "points": [
+            "give the definition of a role model (how you understand it);",
+            "name some people who were discussed as part of this course, can they be your role model?",
+            "your understanding of the statement given in the question."
+          ],
+          "vocab": ""
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "topics": [
+        "Academic pressure",
+        "Traditional crafts",
+        "AI at work"
+      ],
+      "ru": "учеба стресс экзамены ковры ремесла традиции карьера искусственный интеллект ИИ",
+      "questions": [
+        {
+          "title": "How do I cope with academic pressure?",
+          "answer": [
+            "I felt particularly stressed when I had to finish a physics lab report and prepare for a programming test in the same week. My graphs didn’t match the theory, and I kept repeating the same calculations. The longer I worked, the less I understood.",
+            "What helped was to break the work down into smaller tasks. I checked the raw data, asked my lab partner to compare one result and took a walk before starting again. I also set aside an hour for programming. A little pressure helps me get started, but when deadlines pile up, I need a clear plan and enough sleep."
+          ],
+          "prompt": "How do students usually cope with academic pressure, and which strategies actually work?",
+          "points": [
+            "describe a moment when you felt stressed because of expectations or workload;",
+            "explain which methods (planning, asking for help, breaks, routines) make studying easier;",
+            "say whether pressure motivates you or makes it harder to learn."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "Why are traditional crafts disappearing?",
+          "answer": [
+            "Imagine spending months weaving a Persian rug and then hearing a customer ask why it costs more than a machine-made one. Most buyers are on a budget, and if they need a rug today, they’re unlikely to wait. They may never see the skill behind each knot.",
+            "For a young worker, it can take years to master the craft, with little income at first. A job that pays straight away is hard to turn down. The danger is that by the time people want handmade rugs again, there may be nobody left to teach them. Paid apprenticeships could help bridge that gap."
+          ],
+          "prompt": "Some traditions like making Persian rugs take years to establish and learn are disappearing. Nowadays young people often prefer things that are fast and easy instead. Discuss:",
+          "points": [
+            "why most people value fast and easy things more than quality and skills;",
+            "what makes old crafts like rug-making so unappealing to young workers these days;",
+            "how losing such crafts might be a consequence of people's wish to live right here and right now."
+          ],
+          "vocab": ""
+        },
+        {
+          "title": "How much should students rely on AI?",
+          "answer": [
+            "AI helps me most when I have something of my own to check. For example, if my C++ program crashes, I can ask for a hint about which variable to inspect. I still have to find the bug and explain why the fix works. When I apply for an internship, I can use AI to compare vacancies and practise answering interview questions.",
+            "If I always ask for a complete solution, I may get into the habit of giving up as soon as I feel stuck. My rule is to try first, ask for a hint and then work through a similar problem without help."
+          ],
+          "prompt": "How could AI support young people at the start of their careers — and in what ways could overusing it actually harm the natural learning process?",
+          "points": [
+            "explain how AI can genuinely help during university challenges (organising workload, practising skills, finding opportunities);",
+            "discuss how constant AI assistance might weaken essential abilities — critical thinking, problem-solving, writing, or coping with academic pressure without instant digital help;",
+            "say whether young people should set limits when using AI for studying and career preparation, and what a healthy balance between human effort and AI tools might look like."
+          ],
+          "vocab": ""
+        }
+      ]
+    }
+  ],
+  "links": {
+    "Channel 4": "https://www.youtube.com/watch?v=ZdWMHXNY7I0",
+    "The Guardian": "https://www.theguardian.com/travel/2023/jan/10/margate-kent-empire-of-light-dreamland-art",
+    "Quench": "https://www.quenchgallery.co.uk/support"
+  }
+}

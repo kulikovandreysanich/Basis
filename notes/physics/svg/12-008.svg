@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 564 149" width="564" height="149" role="img"><title>Пружина и сила</title>
+<rect width="564" height="149" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M37 25L37 97" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<path d="M37 98L541 98" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M541 98L533.54 100.89 533.54 95.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<path d="M37 73 H50L53 68 L59 78 L63 73 L66 68 L72 78 L76 73 L79 68 L85 78 L89 73 L92 68 L98 78 L102 73 L105 68 L111 78 L115 73 L118 68 L124 78 L128 73 L131 68 L137 78 L141 73 L144 68 L150 78 L154 73 L157 68 L163 78 L167 73 L170 68 L176 78 L180 73 L183 68 L189 78 L193 73 L196 68 L202 78 L206 73 H223" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M223 49H272V98H223Z" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<text x="131" y="54" fill="#253f64" font-size="16" text-anchor="middle">k</text>
+<path d="M247 73L342 73" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M342 73L334.54 75.89 334.54 70.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="334" y="56" fill="#253f64" font-size="17" text-anchor="middle">F</text>
+<path d="M329 40L340 40" stroke="#253f64" stroke-width="1.0" fill="none"/>
+<path d="M340 40L336.27 41.45 336.27 38.55Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="247" y="126" fill="#253f64" font-size="16" text-anchor="middle">0</text>
+<text x="393" y="126" fill="#253f64" font-size="16" text-anchor="middle">x₀</text>
+<path d="M393 90L393 105" stroke="#253f64" stroke-width="1.6" fill="none"/>
+</g></svg>

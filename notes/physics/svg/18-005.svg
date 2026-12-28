@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 293" width="346" height="293" role="img" aria-labelledby="title"><title id="title">Сложение вращений</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<ellipse cx="152" cy="114" rx="120" ry="33" transform="rotate(1 152 114)" class="d light"/>
+<ellipse cx="228" cy="99" rx="26" ry="41" transform="rotate(37 228 99)" class="d light"/>
+<path d="M161 265L128 36" class="d"/>
+<path d="M161 265L312 27" class="d"/>
+<path d="M161 265L144 147" class="a" marker-end="url(#m1)"/>
+<path d="M161 265L224 166" class="a" marker-end="url(#m1)"/>
+<path d="M161 265L237 90" class="" marker-end="url(#m0)"/>
+<path d="M102 164L116 164" class="light"/>
+<path d="M112 161l4 3-4 3" class="light"/>
+<text x="102" y="181" class="b">ω<tspan dy="5" class="sub">1</tspan></text>
+<path d="M231 178L245 178" class="light"/>
+<path d="M241 175l4 3-4 3" class="light"/>
+<text x="231" y="195" class="b">ω<tspan dy="5" class="sub">2</tspan></text>
+<path d="M166 122L180 122" class="light"/>
+<path d="M176 119l4 3-4 3" class="light"/>
+<text x="166" y="139" class="b">r</text>
+<ellipse cx="237" cy="90" rx="2.7" ry="2.7" transform="rotate(0 237 90)" class="a f1"/>
+<text x="243" y="64" class="">m</text>
+<path d="M237 90L210 60" class="a" marker-end="url(#m1)"/>
+<path d="M237 90L269 72" class="a" marker-end="url(#m1)"/>
+<path d="M181 38L195 38" class="light"/>
+<path d="M191 35l4 3-4 3" class="light"/>
+<text x="181" y="55" class="b">v<tspan dy="5" class="sub">1</tspan></text>
+<path d="M297 94L311 94" class="light"/>
+<path d="M307 91l4 3-4 3" class="light"/>
+<text x="297" y="111" class="b">v<tspan dy="5" class="sub">2</tspan></text>
+</svg>

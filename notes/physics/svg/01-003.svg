@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="320" height="240" viewBox="0 0 320 240"><title>Сферическая система координат</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M45 133L297 133" stroke="#22334b" stroke-width="1.4" fill="none" marker-end="url(#a0)"/>
+<path d="M141 206L141 25" stroke="#22334b" stroke-width="1.4" fill="none" marker-end="url(#a0)"/>
+<path d="M245 87L28 183" stroke="#22334b" stroke-width="1.4" fill="none" marker-end="url(#a0)"/>
+<path d="M141 133L212 46" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M141 133L212 168V46" stroke="#295a91" stroke-width="1.7" fill="none"/>
+<path d="M57 168L212 168" stroke="#758398" stroke-width="1.2" fill="none"/>
+<path d="M141 91 A42 42 0 0 1 168 101 M141 157 A24 24 0 0 0 163 144 M174 168 A38 38 0 0 1 178 151" stroke="#216f75" stroke-width="1.7" fill="none"/>
+<text x="170" y="31" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">β</text>
+<text x="291" y="155" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">y</text>
+<text x="35" y="203" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">x</text>
+<text x="224" y="43" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">M</text>
+<text x="166" y="79" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">θ</text>
+<text x="199" y="88" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">r</text>
+<text x="154" y="184" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">α</text>
+<text x="193" y="193" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">φ</text>
+</g></svg>

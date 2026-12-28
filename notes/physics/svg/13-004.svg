@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 285" width="482" height="285" role="img"><title>Собственное время</title>
+<rect width="482" height="285" rx="8" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans, sans-serif">
+<path d="M51 212L51 26" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M51 26L53.89 33.46 48.11 33.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="31" y="40" fill="#253f64" font-size="16" text-anchor="middle">K</text>
+<path d="M51 212L446 212" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M446 212L438.54 214.89 438.54 209.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="457" y="233" fill="#253f64" font-size="16" text-anchor="middle">x</text>
+<path d="M93 173L93 39" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M93 39L95.89 46.46 90.11 46.46Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="114" y="50" fill="#253f64" font-size="16" text-anchor="middle">K′</text>
+<path d="M93 173L345 173" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M345 173L337.54 175.89 337.54 170.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="357" y="179" fill="#253f64" font-size="16" text-anchor="middle">x′</text>
+<path d="M93 89L160 89" stroke="#253f64" stroke-width="1.8" fill="none"/>
+<path d="M160 89L152.54 91.89 152.54 86.11Z" stroke="#253f64" stroke-width="1" fill="#253f64"/>
+<text x="170" y="83" fill="#253f64" font-size="16" text-anchor="middle">V</text>
+<ellipse cx="93" cy="173" rx="10" ry="10" stroke="#253f64" fill="white" stroke-width="1.7"/>
+<ellipse cx="93" cy="173" rx="2" ry="2" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M93 173L100 167" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<ellipse cx="51" cy="212" rx="10" ry="10" stroke="#253f64" fill="white" stroke-width="1.7"/>
+<ellipse cx="51" cy="212" rx="2" ry="2" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M51 212L58 206" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<ellipse cx="237" cy="212" rx="10" ry="10" stroke="#253f64" fill="white" stroke-width="1.7"/>
+<ellipse cx="237" cy="212" rx="2" ry="2" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M237 212L244 206" stroke="#253f64" stroke-width="1.6" fill="none"/>
+<text x="109" y="156" fill="#253f64" font-size="16" text-anchor="middle">t′</text>
+<path d="M118 159 Q260 86 428 80" stroke="#657486" stroke-width="1.45" fill="none"/>
+<path d="M428 80L420.65 83.16 420.44 77.38Z" stroke="#657486" stroke-width="1" fill="#657486"/>
+<ellipse cx="145" cy="212" rx="3" ry="3" stroke="#253f64" fill="#253f64" stroke-width="0"/>
+<path d="M51 223 V236 Q51 243 65 243 H131 Q145 243 145 255 Q145 243 159 243 H223 Q237 243 237 236 V223" stroke="#657486" stroke-width="1.4" fill="none"/>
+</g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="438" height="220" viewBox="0 0 438 220"><title>Радиус кривизны</title>
+<defs>
+<marker id="a0" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#22334b"/></marker>
+<marker id="a1" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#295a91"/></marker>
+<marker id="a2" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#758398"/></marker>
+<marker id="a3" viewBox="0 0 10 8" markerWidth="7" markerHeight="6" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0 L10 4 L0 8 L2.7 4 Z" fill="#216f75"/></marker>
+</defs><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M23 189L414 189" stroke="#22334b" stroke-width="1.7" fill="none"/>
+<path d="M32 189Q211 -55 397 189" stroke="#758398" stroke-width="1.65" fill="none" stroke-dasharray="5 5"/>
+<path d="M32 189L78 125" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M213 67L278 67" stroke="#295a91" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M213 67L213 126" stroke="#216f75" stroke-width="2" fill="none" marker-end="url(#a3)"/>
+<text x="215" y="44" font-family="DejaVu Serif,serif" font-style="italic" font-size="17" fill="#22334b" text-anchor="middle">ρ — ?</text>
+<text x="334" y="58" font-family="DejaVu Serif,serif" font-style="italic" font-size="15" fill="#22334b" text-anchor="middle">v = v₀ cos α</text>
+<text x="247" y="144" font-family="DejaVu Serif,serif" font-style="italic" font-size="16" fill="#22334b" text-anchor="middle">g = aₙ</text>
+</g></svg>

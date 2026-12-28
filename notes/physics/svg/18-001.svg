@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 278" width="428" height="278" role="img" aria-labelledby="title"><title id="title">Движущаяся ось и элемент массы</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M120 80 Q153 76 174 81 L276 78 Q280 117 271 156 Q194 162 119 157 Z" class="shade"/>
+<text x="285" y="38" class="caption">тв. тело</text>
+<path d="M282 44L268 74" class="light" marker-end="url(#m0)"/>
+<ellipse cx="221" cy="126" rx="2.7" ry="2.7" transform="rotate(0 221 126)" class="a f1"/>
+<text x="225" y="111" class="">dm</text>
+<ellipse cx="59" cy="183" rx="2.7" ry="2.7" transform="rotate(0 59 183)" class="a f1"/>
+<text x="40" y="172" class="">A</text>
+<text x="14" y="213" class="caption">ось</text>
+<path d="M19 193L50 184" class="light" marker-end="url(#m0)"/>
+<path d="M59 183L221 126" class="" marker-end="url(#m0)"/>
+<path d="M109 174L123 174" class="light"/>
+<path d="M119 171l4 3-4 3" class="light"/>
+<text x="109" y="191" class="b">r</text>
+<path d="M59 183L127 244" class="a" marker-end="url(#m1)"/>
+<path d="M138 228L152 228" class="light"/>
+<path d="M148 225l4 3-4 3" class="light"/>
+<text x="138" y="245" class="b">v<tspan dy="5" class="sub">A</tspan></text>
+<path d="M221 126L250 197" class="a" marker-end="url(#m1)"/>
+<path d="M258 185L272 185" class="light"/>
+<path d="M268 182l4 3-4 3" class="light"/>
+<text x="258" y="202" class="b">v(r)</text>
+<path d="M221 126L362 151" class="a" marker-end="url(#m1)"/>
+<text x="367" y="149" class="b">d</text>
+<path d="M381 132L395 132" class="light"/>
+<path d="M391 129l4 3-4 3" class="light"/>
+<text x="381" y="149" class="b">F</text>
+</svg>

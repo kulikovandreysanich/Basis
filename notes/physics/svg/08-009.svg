@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="579" height="196" viewBox="0 0 579 196" role="img">
+<title>Порог реакции</title>
+<defs>
+<marker id="m0" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#23415b" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m1" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#176c91" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m2" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#b04c36" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m3" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#637186" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m4" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#557c66" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<pattern id="hat" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(32)"><rect width="9" height="9" fill="#e8f2f7"/><path stroke="#6e9aaf" stroke-width="2" d="M4 0V9"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 101C25 54 44 38 113 43C167 45 230 31 246 80C256 130 187 142 123 146C59 151 41 149 32 101Z" fill="none" stroke="#637186" stroke-width="1.35"/>
+<ellipse cx="72" cy="95" rx="5.5" ry="5.5" stroke="#23415b" stroke-width="1.8" fill="none"/>
+<path d="M78 95H130" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<ellipse cx="196" cy="92" rx="6" ry="6" stroke="#23415b" stroke-width="1.8" fill="none"/>
+<text x="56" y="84" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m₁</text>
+<text x="136" y="83" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">V₁</text>
+<text x="218" y="105" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m₂</text>
+<path d="M265 94H299" fill="none" stroke="#23415b" stroke-width="2.2" marker-end="url(#m0)"/>
+<path d="M315 78C308 31 370 20 420 24Q488 24 504 59Q527 121 495 141Q456 170 397 159Q353 171 340 134Q320 111 315 78Z" fill="none" stroke="#637186" stroke-width="1.45"/>
+<path d="M393 97C368 67 399 55 421 64C457 59 470 96 441 108C429 115 401 117 395 109Z" fill="#e9f4f9" stroke="#23415b" stroke-width="1.6"/>
+<text x="421" y="137" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m₁ + m₂</text>
+<ellipse cx="505" cy="55" rx="4.7" ry="4.7" stroke="#23415b" stroke-width="1.8" fill="none"/>
+<path d="M510 52L546 32" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="497" y="36" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m₃</text>
+<ellipse cx="484" cy="151" rx="4.7" ry="4.7" stroke="#23415b" stroke-width="1.8" fill="none"/>
+<path d="M490 153L524 169" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="460" y="178" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m₄</text>
+</g></svg>

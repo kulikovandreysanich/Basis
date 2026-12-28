@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="151" viewBox="0 0 598 151" role="img">
+<title>Движение тела с переменной массой</title>
+<defs>
+<marker id="m0" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#23415b" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m1" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#176c91" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m2" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#b04c36" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m3" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#637186" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<marker id="m4" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" refX="9" refY="4" orient="auto-start-reverse"><path fill="#557c66" d="M0 0L10 4 0 8 2.2 4Z"/></marker>
+<pattern id="hat" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(32)"><rect width="9" height="9" fill="#e8f2f7"/><path stroke="#6e9aaf" stroke-width="2" d="M4 0V9"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 66H132V86H34Z" fill="#e7f2f8" stroke="#23415b" stroke-width="1.8"/>
+<path d="M132 69H179" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<path d="M132 84H218" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="174" y="54" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">V</text>
+<path d="M168 37h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="212" y="113" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#b04c36">F</text>
+<path d="M206 96h12m-4 -3 4 3 -4 3" fill="none" stroke="#b04c36" stroke-width="1.25"/>
+<path d="M266 65H290V87H266Z" fill="#e7f2f8" stroke="#23415b" stroke-width="1.9"/>
+<text x="276" y="52" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">dm</text>
+<path d="M290 76H332" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<text x="281" y="117" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">V</text>
+<path d="M275 100h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="301" y="117" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">+</text>
+<text x="320" y="117" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">u</text>
+<path d="M314 100h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<path d="M371 65H485Q487 86 462 86H371Z" fill="#e7f2f8" stroke="#23415b" stroke-width="1.8"/>
+<path d="M483 69H528" fill="none" stroke="#176c91" stroke-width="2.2" marker-end="url(#m1)"/>
+<path d="M464 85H562" fill="none" stroke="#b04c36" stroke-width="2.2" marker-end="url(#m2)"/>
+<text x="421" y="53" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#23415b">m + dm</text>
+<text x="504" y="49" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">V</text>
+<path d="M498 32h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="526" y="49" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">+</text>
+<text x="545" y="49" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">d</text>
+<text x="560" y="49" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#176c91">V</text>
+<path d="M554 32h12m-4 -3 4 3 -4 3" fill="none" stroke="#176c91" stroke-width="1.25"/>
+<text x="553" y="117" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-style="italic" font-size="18" fill="#b04c36">F</text>
+<path d="M547 100h12m-4 -3 4 3 -4 3" fill="none" stroke="#b04c36" stroke-width="1.25"/>
+</g></svg>

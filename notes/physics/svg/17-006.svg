@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 222" width="352" height="222" role="img" aria-labelledby="title"><title id="title">Вращение точек A и B</title><defs><marker id="m0" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f0" points="0 0 9 4 0 8 1.7 4"/></marker><marker id="m1" markerWidth="9" markerHeight="8" viewBox="0 0 9 8" refX="8.5" refY="4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><polygon class="f1" points="0 0 9 4 0 8 1.7 4"/></marker></defs><style>
+text{fill:#404f60;font-family:Georgia,"DejaVu Serif",serif;font-size:18px;font-style:italic} .caption{font-style:normal;font-size:15px;font-family:"DejaVu Sans",sans-serif} .sub{font-size:13px}
+path,circle,ellipse,rect{fill:none;stroke:#697586;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.a{stroke:#487dae;stroke-width:2.15}.light{stroke-width:1.15}.d{stroke-dasharray:5 4}.w{stroke-width:2.5}.f0{fill:#697586}.f1{fill:#487dae}.shade{fill:#487dae;fill-opacity:0.07}.b{fill:#386a96}
+@media(prefers-color-scheme:dark){text{fill:#c3c9d3} path,circle,ellipse,rect{stroke:#929baa}.a{stroke:#a8ceff}.f1,.shade,.b{fill:#a8ceff}.f0{fill:#929baa}}
+</style>
+<path d="M74 37 L295 98 L125 187 Z" class="shade"/>
+<ellipse cx="74" cy="37" rx="2.7" ry="2.7" transform="rotate(0 74 37)" class="a f1"/>
+<text x="47" y="51" class="">1</text>
+<text x="79" y="28" class="">A</text>
+<ellipse cx="295" cy="98" rx="2.7" ry="2.7" transform="rotate(0 295 98)" class="a f1"/>
+<text x="301" y="93" class="">B</text>
+<text x="310" y="121" class="">2</text>
+<ellipse cx="125" cy="187" rx="2.7" ry="2.7" transform="rotate(0 125 187)" class="a f1"/>
+<path d="M116 159 A30 30 0 0 1 152 173" class=""/>
+<text x="129" y="149" class="">φ</text>
+<path d="M54 132 Q78 94 121 103" class="a" marker-end="url(#m1)"/>
+<text x="30" y="112" class="">ω<tspan dy="5" class="sub">1</tspan></text>
+<path d="M202 111 Q247 121 246 165" class="a" marker-end="url(#m1)"/>
+<text x="227" y="193" class="">ω<tspan dy="5" class="sub">2</tspan></text>
+<text x="259" y="194" class="">– ?</text>
+</svg>
