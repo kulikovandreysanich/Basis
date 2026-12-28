@@ -88,3 +88,13 @@
 .pt-note .pt-h,.pt-note .pt-toc{overflow-wrap:normal}
 .pt-note .pt-toc button{min-width:0}
 .pt-note .pt-nav{box-shadow:0 8px 7px -9px rgba(34,36,54,.13)}
+
+#p41-end p strong{color:var(--iris41);font-weight:730}
+#p41-end .pt-eq{margin:-4px 0 12px;padding:0;font-size:1em}
+#p41-end p{margin:0 0 16px}
+#p41-end .mathscroll{scrollbar-width:thin}
+@media print{
+ .pt-note #p41-end{break-inside:auto}
+ #p41-end p{break-inside:avoid}
+ #p41-end p:has(+ .pt-eq){break-after:avoid}
+}

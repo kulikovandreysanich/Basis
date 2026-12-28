@@ -16,8 +16,11 @@ with sync_playwright() as engine:
     assert version in page.title()
     assert page.locator('#b-list a[href^="#work/P-current-"]').count() == 29
     refs = set()
+    arrows = 0
     for width in [1280, 375]:
         page.set_viewport_size({"width": width, "height": 850})
+        page.evaluate("theme=>document.documentElement.dataset.theme=theme",
+                      "light" if width == 1280 else "dark")
         for n in range(1, 30):
             page.evaluate('n=>location.hash="work/P-current-"+n', n)
             page.wait_for_function(
@@ -25,7 +28,22 @@ with sync_playwright() as engine:
             page.evaluate('()=>document.fonts.ready')
             assert page.locator(".pt-note .katex-error").count() == 0, n
             assert page.locator(".pt-note .katex").count() > 0, n
-            assert page.locator("#p41-end p").count() >= 2, n
+            assert page.locator("#p41-end p strong").count() >= 3, n
+            assert page.locator("#p41-end .pt-eq").count() >= 1, n
+            # A parse-only check missed the 0.4.1 regression: max-width
+            # collapsed each arrow to zero inside KaTeX's accent boxes.
+            page.locator(".pt-q").evaluate("el=>el.open=true")
+            sizes = page.locator(".pt-note .accent-body .overlay svg").evaluate_all(
+                "nodes=>nodes.map(node=>node.getBoundingClientRect().width)")
+            assert all(w > 1 for w in sizes), (n, width, sizes)
+            if n == 1:
+                assert page.locator("#p41-end .accent-body .overlay svg").count() >= 10
+                assert page.locator(".pt-static .vec-mark").count() == 3
+                page.locator('.pt-nav [data-hop="p41-end"]').click()
+                assert page.evaluate("""()=>document.querySelector('#p41-end h3')
+                    .getBoundingClientRect().top >= document.querySelector('.pt-nav')
+                    .getBoundingClientRect().bottom""")
+            arrows += len(sizes)
             refs.update(page.locator('.pt-refs a[href^="#"]').evaluate_all("a=>a.map(x=>x.hash)"))
             good = page.evaluate("""()=>{
                 const f=document.querySelector('#pt-slider'), values=new Set();
@@ -46,6 +64,11 @@ with sync_playwright() as engine:
             page.wait_for_function("s=>document.getElementById(s)",arg=ref.split("/")[-1])
         else:
             page.wait_for_function("()=>!document.querySelector('#session').hidden")
+    page.evaluate("location.hash='session/study/P1/notes'")
+    old_summary = page.locator("#session .lecture details").first
+    old_summary.evaluate("e=>e.open=true")
+    old_summary.locator(".katex .accent-body .overlay svg").first.wait_for(state="visible")
+    assert old_summary.locator(".katex .accent-body .overlay svg").count() >= 10
     browser.close()
 assert not errors, errors
-print(f"OK: 29 tickets, two screen widths, {len(refs)} unique references")
+print(f"OK: 29 tickets, two screen widths, {len(refs)} unique references, {arrows} vector arrows")

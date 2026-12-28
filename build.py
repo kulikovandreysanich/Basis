@@ -33,6 +33,24 @@ def serialize(data, compact=False):
     return text.replace("</", "<\\/")
 
 
+def vector_notation(value):
+    """Use the same accents in legacy TeX, including matching keys in formats."""
+    if isinstance(value, list):
+        return [vector_notation(v) for v in value]
+    if isinstance(value, dict):
+        converted = {vector_notation(k): vector_notation(v) for k, v in value.items()}
+        if len(converted) != len(value):
+            raise ValueError("Duplicate key after vector conversion")
+        return converted
+    if not isinstance(value, str):
+        return value
+    # Only the single-symbol vector shorthands used by the imported courses.
+    value = re.sub(r"\\mathbf\s*([ABFJLMNPRSTUVWabcdeghknopruvwx0])",
+                   r"\\vec{\1}", value)
+    return re.sub(r"\\boldsymbol\s*(\\(?:Omega|omega|tau|rho|nu|beta|varphi))(?![a-zA-Z])",
+                  r"\\vec{\1}", value)
+
+
 def render():
     books = {}
     for key, course in [("M", "analysis"), ("P", "physics"), ("G", "geometry")]:
@@ -64,6 +82,8 @@ def render():
         obj = {"books": books, "data": geometry}.get(k)
         if obj is None:
             obj = load_json(f"content/shared/{k}.json")
+        if k in {"books", "sessionData", "formats"}:
+            obj = vector_notation(obj)
         return serialize(obj, k in {"ru-data", "speaking-data", "data"})
 
     pdf = (ROOT / "content/physics/program_meh_2026.pdf").read_bytes()

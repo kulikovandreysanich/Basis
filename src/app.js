@@ -1592,7 +1592,11 @@ function scene5(n,t,k){
   const X=x+dx,Y=y+dy,h=atan2(dy,dx),r=min(10,Math.hypot(dx,dy)*.55)
   line(x,y,X,Y,c,3)
   path(`M${X-r*cos(h-.42)} ${Y-r*sin(h-.42)}L${X} ${Y}L${X-r*cos(h+.42)} ${Y-r*sin(h+.42)}`,c,3)
-  if(l)label(X+14*cos(h),Y+14*sin(h)+5,l,c,17)
+  if(l){
+   const a=X+14*cos(h),b=Y+14*sin(h)+5
+   label(a,b,l,c,17)
+   if(l!=='c')s+=vectorMarks5(a,b,c,17,[({mg:.47,'ΣF':.35,'v₁':-.19,'v₂':-.19,'Δr':.37})[l]||0])
+  }
  }
  function ball(x,y,r,c=A){
   dot(x,y,r,c);dot(x-.32*r,y-.34*r,.28*r,'#ffffff60')
@@ -1604,7 +1608,7 @@ function scene5(n,t,k){
   dot(280,119,72,'none',S,1.6);dot(280,119,3,S)
   line(280,119,x,y,S,1.5,'4 5')
   vec(x,y,-sin(h)*k*12,cos(h)*k*12,D,'v');vec(x,y,-cos(h)*k*k*2.3,-sin(h)*k*k*2.3,B,'a')
-  ball(x,y,8);label(48,31,'v',D,18);label(43,206,'aₙ',B,18)
+  ball(x,y,8);label(48,31,'v',D,18);s+=vectorMarks5(48,31,D,18);label(43,206,'aₙ',B,18);s+=vectorMarks5(43,206,B,18,[-.19])
   v=['R = 2 м','aₙ = v²/R = '+num(k*k/2)+' м/с²']
  }else if(n===2){
   const p=85*cos(a/2),q=85*sin(a/2),x=133,y=114
@@ -1617,7 +1621,7 @@ function scene5(n,t,k){
   v=['ΣF = '+num(6*cos(a/2))+' Н','a = '+num(3*cos(a/2))+' м/с²']
  }else if(n===3){
   const f=(t%5)/5,x=110+340*f
-  line(60,168,500,168,S);vec(110,200,340,0,B,'s')
+  line(60,168,500,168,S);vec(110,200,340,0,B,'Δr')
   path(`M${x-22} 167v-40h44v40Z`,A,2,'var(--wash)')
   line(x,147,x+78*cos(a),147,B,3,'4 4');vec(x,147,78*cos(a),-78*sin(a),A,'F');dot(x,147,4,F)
   v=['Fₓ = '+num(5*cos(a))+' Н','A на 4 м = '+num(20*cos(a))+' Дж']
@@ -1720,7 +1724,7 @@ function scene5(n,t,k){
   ball(x+R*cos(spin),y+R*sin(spin),5,B)
   const tx=x-R*sin(a),ty=y+R*cos(a)
   vec(x,y,0,52,D,'mg');vec(x,y,52*sin(a)*cos(a),-52*cos(a)**2,B,'N')
-  vec(tx,ty,-69*sin(a)*cos(a),-69*sin(a)**2,A);label(tx-37,ty+16,'Fтр',A)
+  vec(tx,ty,-69*sin(a)*cos(a),-69*sin(a)**2,A);label(tx-37,ty+16,'Fтр',A);s+=vectorMarks5(tx-37,ty+16,A,16,[-.57])
   dot(x,y,5,F);dot(tx,ty,3,F)
   v=['a = ⅔ g sin α = '+num(acc)+' м/с²','v = ωR']
  }else if(n===19){
@@ -1728,7 +1732,7 @@ function scene5(n,t,k){
   path(curve(z=>[268+121*cos(z*T),119+53*sin(z*T)]),S,1.5,'none','4 5')
   line(268,40,268,200,G,2);vec(268,119,x-268,y-119,A)
   vec(x,y,-53*sin(h),23*cos(h),B);dot(268,119,5,F)
-  label(114,38,'L',A,18);label(423,205,'Момент',B)
+  label(114,38,'L',A,18);s+=vectorMarks5(114,38,A,18);label(423,205,'Момент',B)
   v=['Ω = '+num(2/k)+' рад/с','T = '+num(pi*k)+' с']
  }else if(n===20){
   const omega=sqrt(g/u),len=60+50*u,h=.13963*cos(t*omega),x=127+len*sin(h),y=35+len*cos(h)

@@ -295,7 +295,10 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .b-fold[open]>summary svg{transform:rotate(-180deg)}
 .b-fold[open]>div{padding:8px 18px 16px;animation:bUnfold .24s ease-out}
 .b-answer p+p{margin-top:.7em}
-.b-answer :is(svg,img){max-width:100%}
+/* KaTeX positions accents in zero-width boxes. Only scale standalone artwork. */
+.b-answer :is(svg,img):not(.katex *){max-width:100%}
+.katex .accent-body svg,.katex .stretchy svg{max-width:none}
+.katex .accent-body .overlay svg{overflow:visible}
 .b-answer mjx-container[display=true]{overflow:auto hidden;max-width:100%}
 .b-answer .legacy-formula{max-width:100%}
 .b-answer .imath{vertical-align:middle;display:inline-block;max-width:100%}
