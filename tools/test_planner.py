@@ -21,7 +21,8 @@ def ok(group):
 
 def go(p, path, selector=None):
     p.evaluate("h=>location.hash=h", path)
-    p.wait_for_function("h=>location.hash.slice(1)===h", arg=path)
+    target=path.replace('session/calendar/','home/')
+    p.wait_for_function("h=>location.hash.slice(1)===h", arg=target)
     p.wait_for_timeout(120)
     if selector: p.locator(selector).first.wait_for()
 
@@ -43,7 +44,7 @@ def open_page(b, width, dark, now):
     p.locator("#b-plan").wait_for()
     return c,p
 
-def tab(p, route): return p.locator('#sessionTools [href="#session/'+route+'"]')
+def overview(p): p.locator('[data-act=overview5]').click()
 def header(p): return p.locator("#b-plan .b-daytop h2").inner_text()
 def rform(p,e):
     p.locator('[data-act="result5:'+e+'"]').last.click()
@@ -87,9 +88,12 @@ with sync_playwright() as engine:
         dest.click();p.wait_for_timeout(140);assert not p.locator('#b-plan').count()
         p.go_back();p.locator('#b-plan').wait_for();assert cb.get_attribute('aria-checked')=='true'
         p.reload(timeout=120000); p.locator('#b-plan').wait_for();assert '2 января' in header(p) and cb.get_attribute('aria-checked')=='true'
-        p.locator('header nav a[href="#session/calendar"]').click();tab(p,'calendar').wait_for()
+        assert not p.locator('header nav a[href="#session/calendar"]').count()
+        assert p.locator('#content .bp-day em').count() > 0
+        go(p,'session/calendar/2027-01-02','#b-plan')
         assert '2 января' in header(p)
-        assert p.locator('#sessionTools a').all_text_contents()==['Обзор','Календарь','Как готовиться']
+        assert p.locator('#content .bp-pair + #bp-overview + #bp-guide').count()==1
+        assert p.locator('#bp-overview .b-course').count()==4
         assert p.locator('.b-agenda .b-date').count()==3 # December physics absent
         # Touch/mouse a whole date, switch years, clamp Jan 31 to Feb 28.
         cell=p.locator('[data-act="date5:2027-01-31"]')
@@ -107,7 +111,7 @@ with sync_playwright() as engine:
         assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
         ok(f"{width}px {'dark' if dark else 'light'}: rest, foundations, history, reload, day/month/today, two same-day exams")
         # Manual entry on the exam day; retake is distinct and does not create a date by itself.
-        tab(p,'home').click();rform(p,'M-w~1');save_result(p,8)
+        overview(p);rform(p,'M-w~1');save_result(p,8)
         assert p.locator('.bp-result').filter(has_text='8 / 10').count()==1
         rform(p,'M-w~1');save_result(p,9)
         rform(p,'G-o~1');save_result(p,'retake','')
@@ -118,7 +122,7 @@ with sync_playwright() as engine:
         go(p,'session/calendar/2027-01-11','#b-plan');assert 'Геометрия' in p.locator('#b-plan').inner_text()
         assert not nudge.count()
         p.clock.set_fixed_time('2027-01-12T12:00:00+03:00')
-        tab(p,'home').click();rform(p,'G-o~2');save_result(p,7)
+        go(p,'home/2027-01-12','#b-plan');overview(p);rform(p,'G-o~2');save_result(p,7)
         assert 'попытка 2' in p.locator('.bp-results').inner_text()
         assert '7 / 10' in p.locator('.bp-results').inner_text() and '9 / 10' in p.locator('.bp-results').inner_text()
         p.clock.set_fixed_time('2027-01-25T12:00:00+03:00')
@@ -172,8 +176,11 @@ with sync_playwright() as engine:
     assert 'Асимптотические' in p.locator('#content').inner_text()  # optional reader retained
     p.clock.set_fixed_time('2027-01-07T12:00:00+03:00')
     go(p,'session/calendar/2027-01-07','#b-plan')
-    assert p.locator('#b-plan .b-step').filter(has_text='Возврат к пропущенному').count()==1
-    ok("all current calculus and geometry questions scheduled before their oral; only one overdue material assigned")
+    p.locator('[data-act=moves5]').click()
+    moves = p.locator('.bp-move-line')
+    assert moves.count() > 3 and moves.evaluate_all('els=>new Set(els.map(el=>el.dataset.target)).size')>1
+    p.keyboard.press('Escape')
+    ok("all current calculus and geometry questions scheduled before their oral; missed work spread over study days")
     go(p,'session/calendar/2027-01-08','#b-plan')
     p.locator('#b-plan .b-step a').filter(has_text='Пробный письменный').click()
     p.wait_for_function("location.hash.includes('/practice/')")

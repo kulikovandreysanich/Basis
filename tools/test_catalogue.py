@@ -25,7 +25,7 @@ with sync_playwright() as pw:
     const issues=[]
     for(const h of list){
       visitBasisPage(h)
-      const area=document.querySelector(h.startsWith('session/')?'#session #main':'#content')
+      const area=document.querySelector(location.hash.startsWith('#session/')?'#session #main':'#content')
       if(!area||area.innerText.trim().length<20||!area.offsetWidth){issues.push([h,'empty']);continue}
       if(h.startsWith('work/')&&!area.querySelector('.b-answer'))issues.push([h,'missing work'])
       for(const item of area.querySelectorAll('.b-solution details,.pt-q,.reveal'))item.open=true

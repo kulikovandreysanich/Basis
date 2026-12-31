@@ -2,10 +2,12 @@
 const assert=require('node:assert/strict'), R=require('../src/sync-records.js');
 const session={progress:{M1:2},notes:{G2:'fixture'},review:{P1:{q0:true}},defs:{P1:true},selected:'G2',physChosen:'fixture choice',ext:{
  'b5:P-current-23':1,'ticket:P:coriolis':3,'exam:result:P-written~1':{kind:'retake',next:'2027-01-30'},
- 'exam:result:P-written~2':{kind:'grade',grade:7},'exam:date:P-written':'2027-01-09','day:2027-01-02:M-current-1':false
+ 'exam:result:P-written~2':{kind:'grade',grade:7},'exam:date:P-written':'2027-01-09','day:2027-01-02:M-current-1':false,
+ 'day:2027-01-03:M-current-1':true,'carry:2027-01-02:2027-01-03:M-current-1':30
 }};
 const course={learn:[0,2],know:[3],pins:['l1'],english:{know:[2],pins:[7]},pos:{0:{id:'b2',pct:20,y:160}},drafts5:{'P-current-23':'fixture draft'},last:1,dates4:['2027-01-20'],theme4:'dark',token:'not-course-data'};
 const x=R.flat(session,course),u=R.unflat(x);
+assert.equal(u.ext['carry:2027-01-02:2027-01-03:M-current-1'],30);
 assert.equal(R.stable('P',23),'ticket:P:coriolis');
 assert.equal(R.stable('P',26),'ticket:P:bernoulli');
 assert.equal(R.stable('G',3),'ticket:G:scalar');assert.equal(R.stable('M',3),'ticket:M:cauchy');

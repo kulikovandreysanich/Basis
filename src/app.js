@@ -10,10 +10,7 @@ const norm=x=>String(x).toLowerCase().replaceAll('ё','е').replace(/[\\{}$]/g,'
 const plural=(n,a,b,c)=>n%100>10&&n%100<20?c:n%10==1?a:n%10>1&&n%10<5?b:c
 const svg=(v,w=22)=>`<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${v}</svg>`
 const icons={
-analysis:'<path d="M3 19C10 19 8 5 15 5S18 17 22 17M5 15l11-13"/><circle cx="10" cy="9" r="2" fill="currentColor"/>',
 translate:'<path d="M2 5h12M8 2v3M5 8c1.5 3.5 4 6 7 7M12 5c-1 5-4 9-9 12M12 22l5-13 5 13m-8-4h6"/>',
-talk:'<path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-6 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 5h10M7 12h6"/>',
-logo:'<path d="M2 16 10 2l8 14zM6 22 14 8l8 14z" stroke-width="1.4"/><path d="m10 2 4 6m4 8 4 6M2 16l4 6m4-20v14l-4 6M18 16H2" stroke-width="1.1"/>',
 grid:'<rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>',
 down:'<path d="m6 9 6 6 6-6"/>',
 home:'<path d="M3 10 12 3l9 7v10H3zM9 20v-7h6v7"/>',
@@ -38,14 +35,14 @@ swapGeo:'<path d="M3 8h17l-4.5-4.5M21 16H4l4.5 4.5"/>',
 pauseGeo:'<path stroke-width="2.6" d="M8 5v14M16 5v14"/>',
 playGeo:'<path d="M7 4l12 8-12 8z" fill="currentColor"/>',
 jumpGeo:'<path d="M5 19 18 6M6 6h12v12"/>',
-orb:'<circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="11" ry="6" transform="rotate(-35 12 12)"/>',
 info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.1"/>',
 reset:'<path d="M5 9a8 8 0 1 1-.5 5M4 3v6h6"/>',
 eye:'<path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3"/>',
 chart:'<path d="M4 20v-6m6 6V9m6 11V4m5 16H2"/>',
 calc:'<path d="M3 6h8M7 2v8m8-4h7M4 15l6 6m0-6-6 6m11-5h7m-7 4h7"/>'
 }
-const I=(k,w=20)=>svg(icons[k]||'',w)
+@@illustrations@@
+const I=(k,w=20)=>subjectKeys5[k]?art5(subjectKeys5[k],w):svg(icons[k]||'',w)
 let S={pins:[],learn:[],done:[],know:[],repeat:[],seen:[],freq:1,pos:{},last:null,font:18,focus:false,drawn:[],exclude:[]},memoryOnly=false
 try{Object.assign(S,JSON.parse(localStorage.getItem(storeKey)||'{}'))}catch{memoryOnly=true}
 function save(){try{localStorage.setItem(storeKey,JSON.stringify(S));window.SYNC?.changed()}catch{memoryOnly=true}}
@@ -76,7 +73,7 @@ function initSearch(){
 }
 initSearch()
 let rt=[],page='home',arg=0
-const brand=()=>I('logo',34)+'Basis <span class="version">@@version@@</span>'
+const brand=()=>emblem5+'Basis <span class="version">@@version@@</span>'
 function header(t){
  let current={lex:'lectures',q:'tickets',draw:'tickets',task:'tasks'}[page]||page
  $('#hdr').innerHTML=`<a href="#home" class="brand">${brand()}</a><div class="barsep"></div>${button("subjects","Предметы "+I('down',14),"grid","clear subjects")}<nav aria-label="Разделы курса">${tabs.map(([u,l,k])=>link(u,l,k,u===current?'active':'')).join('')}</nav><div class="actions"><button data-act="search" aria-label="Поиск по курсу" class="find">${I('search',18)}<span>Поиск</span><kbd>/</kbd></button>${ico('saved','Закладки','mark',page==='saved'?'chosen':'',21)}</div>`
@@ -590,7 +587,7 @@ function search(){
  const input=$('#query')
  function update(){
   let q=norm(input.value),words=q.split(/\s+/)
-  let entries=q?globSearch.filter(e=>($('#include-extra').checked||e.u!=='geometry/ticket/10')&&words.every(w=>e.index.includes(w))).sort((a,b)=>Number(b.top.includes(q))-Number(a.top.includes(q))):globSearch.filter(x=>['analysis','physics','geometry','english','session/calendar'].includes(x.u))
+  let entries=q?globSearch.filter(e=>($('#include-extra').checked||e.u!=='geometry/ticket/10')&&words.every(w=>e.index.includes(w))).sort((a,b)=>Number(b.top.includes(q))-Number(a.top.includes(q))):globSearch.filter(x=>['analysis','physics','geometry','english','home'].includes(x.u))
   $('#hits').innerHTML=(q?'':'<p class="sm">Быстрый доступ</p>')+entries.slice(0,60).map(x=>link(x.u,`<span class="meta">${esc(x.l)}</span><strong>${esc(x.d)}</strong>`,'','hit')).join('')+(entries.length?'':blank('Совпадений нет. Попробуйте часть слова.'))
  }
  $('#include-extra').onchange=update;input.oninput=update;input.onkeydown=e=>{if(e.key=='Enter')$('#hits a')?.click()}
@@ -626,6 +623,7 @@ document.addEventListener('click',e=>{
  if(a){
  if(a.classList.contains('skip')){e.preventDefault();main.focus();return}
  if(pop.open)pop.close()
+ if(a.hash==='#home'&&a.closest('#hdr')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)dayPicture5=undefined
  if(a.hash==location.hash){e.preventDefault();route()}
  return}
  let b=e.target.closest('[data-act]');if(!b)return
@@ -1285,7 +1283,11 @@ function route(){
  if(pop.open)pop.close()
  stopGeo?.();freeze=true
  $('#hdr').parentElement.style.removeProperty('--read')
- rt=location.hash.slice(1).split('/');page=rt[0]||'home';arg=Number(rt[1])
+ const wasHome=page==='home'&&!!$('#b-plan')
+ rt=location.hash.slice(1).split('/')
+ const alias=homeAlias5(rt)
+ if(alias){history.replaceState(history.state,'','#'+alias);rt=alias.split('/')}
+ page=rt[0]||'home';arg=Number(rt[1])
  if(!Number.isInteger(arg))arg=-1
  main.hidden=page==='session'
  $('#session').hidden=!main.hidden
@@ -1311,7 +1313,7 @@ function route(){
  case 'draw':ticketPage(null,true);break
  case 'q':Q[arg-1]?ticketPage(arg):goto('tickets');break
  case 'task':P[arg-1]?task(P[arg-1]):goto('tasks');break
- default:page='home';home5()
+ default:page='home';home5(!wasHome)
  }
  finish5();currentBack()
  ;(main.hidden?$('#session'):main).focus({preventScroll:true});window.scrollTo(0,0)
@@ -1320,6 +1322,8 @@ function route(){
   if(hash!==location.hash)return
   fitMath()
   enLocate()
+  focusLecturePicture5()
+  if(page==='home')showHomePart5(rt[1])
   if(page=='lex'){
     let target=rt[2],pos=S.pos[arg]
     if(target=='resume')target=pos?.id
@@ -1424,7 +1428,10 @@ for(let r of B4.db){
 }
 for(let [i,c] of EN.entries())addEntry('english/'+c.n,'Английский · Билет '+c.n,c.topics.join(' · '),enIndex[i])
 for(let [i,d] of B4.docs.entries())if(d.n)addEntry('session/archive/'+i,'Диск ФАКИ · Встроено',d.path,(d.toc||[]).flat().join(' '))
-for(let [u,t] of Object.entries(B4.pages))addEntry('session/'+u,'Сессия',t)
+for(let [u,t] of Object.entries(B4.pages))if(!['calendar','home','guide'].includes(u))addEntry('session/'+u,'Сессия',t)
+addEntry('home','Главная','Календарь и план подготовки','Даты экзаменов')
+addEntry('home/overview','Главная','Обзор сессии','Результаты экзаменов и пересдачи')
+addEntry('home/guide','Главная','Как готовиться')
 
 // Диск ФАКИ, документ 180, страницы 1 и 2. Первое число отсылает к смежной теме конспекта.
 // Перенесённые на следующий семестр пункты в списке сохранены.
@@ -5133,35 +5140,9 @@ Object.assign(icons,{
  layers:'<path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
  settings:'<circle cx="12" cy="12" r="3.1"/><path d="m9.5 4 .8-2h3.4l.8 2 3 1.7 2.1-.3 1.7 3-1.4 1.7v3.8l1.4 1.7-1.7 3-2.1-.3-3 1.7-.8 2h-3.4l-.8-2-3-1.7-2.1.3-1.7-3 1.4-1.7v-3.8L2.7 8.4l1.7-3 2.1.3z"/>'
 })
-const emblem5=`<svg width="35" height="36" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><path d="M1 10 17 2q1-.5 2 0l16 8-17 8.5zM1 17.7l5-2.5 12 6 12-6 5 2.5-17 8.5zM1 25.4l5-2.5 12 6 12-6 5 2.5-17 8.5z"/></svg>`
-// Orthographic projection of a torus. Sort faces by depth to obscure the rear of the mesh.
-function torus5(){
- const tau=Math.PI*2,cos=Math.cos,sin=Math.sin
- function point(i,j){
-  const a=tau*i/52,b=tau*j/22,r=78+34*cos(b)
-  const x=r*cos(a),y=r*sin(a),z=34*sin(b)
-  return [x,y*.57-z*.822,y*.822+z*.57]
- }
- const faces=[]
- for(let i=0;i<52;i++)for(let j=0;j<22;j++){
-  const pts=[point(i,j),point(i+1,j),point(i+1,j+1),point(i,j+1)]
-  const shade=(sin((j+.5)*tau/22)+1)/2
-  faces.push([pts.reduce((s,p)=>s+p[2],0),'<path fill="rgb('+Math.round(53+35*shade)+' '+Math.round(70+39*shade)+' 220)" d="M'+pts.map(p=>p.slice(0,2).map(k=>k.toFixed(1)).join(',')).join('L')+'Z"/>'])
- }
- return `<svg class="b-torus" viewBox="0 0 300 300" aria-hidden="true" fill="none" stroke="currentColor"><g transform="translate(161 156) rotate(-34)"><circle r="133" opacity=".32" stroke-dasharray="2 5"/><path d="M-164 0H166M0-147v295" stroke-dasharray="5 5" opacity=".55"/><ellipse rx="146" ry="81" opacity=".65"/><g class="b-spin"><circle cx="133" r="4.5" fill="white" stroke="none"/><circle cx="-133" r="3" fill="white"/></g><g stroke="#e5f0ff" stroke-width=".79" stroke-linejoin="round">${faces.sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('')}</g><path d="M-146 0a146 81 0 0 0 292 0" opacity=".86"/><circle cx="0" cy="81" r="4" fill="white"/></g><path d="M70 49h16m-8-8v16m148 187h12m-6-6v12" stroke-width="1.5"/></svg>`
-}
-const ring5=torus5()
-function art5(c){
- const graphics={
- M:`<g transform="translate(5 4)"><path d="M15 71H161l-6-4m6 4-6 4M81 123V9l-4 6m4-6 4 6" stroke-width="1.5"/><g stroke-width="1" opacity=".4"><path d="M20 44h126M20 98h126M51 19v102M111 19v102M141 19v102" stroke-dasharray="3 4"/></g><path d="M19 71Q50-31 81 71t62 0Z" fill="currentColor" opacity=".11" stroke="none"/><path class="b-curve" d="M13 89C27 43 32 20 50 20S68 28 81 71s18 51 31 51 22-18 36-68" stroke-width="3.1"/><circle cx="50" cy="20" r="4" fill="currentColor"/><circle cx="112" cy="122" r="4" fill="currentColor"/><circle cx="81" cy="71" r="4" fill="var(--wash)"/></g>`,
- P:`<g transform="translate(92 71) rotate(-18)"><circle r="54" stroke-dasharray="3 5" opacity=".4"/><g class="b-atom"><ellipse rx="74" ry="24"/><ellipse rx="74" ry="24" transform="rotate(60)"/><ellipse rx="74" ry="24" transform="rotate(120)"/><circle r="10" fill="currentColor"/><circle cx="72" cy="-5" r="5" fill="currentColor"/><circle cx="-49" cy="-41" r="5" fill="currentColor"/><circle cx="-27" cy="64" r="5" fill="currentColor"/></g></g>`,
- G:`<g transform="translate(0 1)"><path d="M33 45 89 14l56 31v58l-56 30-56-30Z" fill="currentColor" fill-opacity=".05"/><path d="m33 45 56 31 56-31M89 76v57M33 45l112 58L89 14 33 103Z" fill="currentColor" fill-opacity=".075"/><path d="m33 103 56-32 56 32M89 14v57M33 103h112" stroke-dasharray="4 5" opacity=".7"/><path d="M33 103 89 76l56 27" stroke-width="1.3"/>${[[33,45],[89,14],[145,45],[33,103],[89,133],[145,103],[89,76]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="currentColor"/>`).join('')}</g>`,
- E:`<g transform="rotate(8 112 85)"><rect x="67" y="44" width="85" height="73" rx="19" fill="currentColor" fill-opacity=".12"/><path d="m115 117 16 15v-17" fill="var(--wash)"/><path d="M90 74h39M90 86h24" stroke-width="3"/></g><g transform="rotate(-9 62 60)"><path d="M41 19h48q17 0 17 17v40q0 17-17 17H62l-20 14V93q-19 0-19-17V36q0-17 18-17Z" fill="var(--wash)"/><text x="38" y="71" fill="currentColor" stroke="none" font-family="Georgia,serif" font-size="43" font-style="italic">Aa</text></g>`}
- return `<svg class="b-art" viewBox="0 0 180 145" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 25h9m-4.5-4.5v9m125 84h12m-6-6v12" opacity=".6" stroke-width="1.4"/>${graphics[c]}</svg>`
-}
-
 // One local-calendar model for the home page, session, dates, results and planner.
 @@planner@@
+@@gallery@@
 const courseCards5=()=>courses5.map(c=>{
  const {url,short}=course5[c],[tickets,tasks]=mainCounts(c),all=primary5(c),n=all.filter(done5).length
  const first=tickets.length+' '+(c==='P'?'вопросов':c==='M'?'пунктов':plural(tickets.length,'билет','билета','билетов'))
@@ -5296,7 +5277,8 @@ function course5Page(c){
  const topics=B4.db.filter(r=>r.subject===c&&all.some(x=>x.topics.includes(r.id))).map(r=>[r.id,r.n+'. '+r.title])
  const direct=kind===major5(c)&&c!=='E'?officialProgram5(c):c==='P'&&kind==='tasks'?button('variants5','Выбрать вариант','grid','outline'):c==='M'&&kind==='tasks'?doc5(123,'Методичка'):c==='M'&&kind==='tickets'?doc5(125,'Фото билетов'):c==='P'&&kind==='tickets'?doc5(179,'Программа'):c==='P'&&kind==='choice'?choice5():c==='G'&&kind==='consult'?doc5(212,'Оригинал'):''
  main.innerHTML=`<section class="b5 b-bank b-${c}"><div class="b-crumb">${link('home','План подготовки')+I('next',14)}Предметы</div>
- <div class="b-heading"><h1>${subject.title}</h1><div class="b-actions">${link('session/cards/'+c,'Карточки','layers','btn outline')+link('session/exam/'+c,'Экзамен','clock','btn outline')}${button('materials5:'+c,'Материалы','shelf','outline')}<button id="b-draw" class="btn solid">${I('dice')}${kind==='tasks'?'Дать задачу':kind==='tickets'?'Взять билет':kind==='topics'?'Взять тему':'Взять вопрос'}</button></div></div>
+ <div class="b-heading"><h1 class="subject-name">${art5(c)}<span>${subject.title}</span></h1><div class="b-actions">${link('session/cards/'+c,'Карточки','layers','btn outline')+link('session/exam/'+c,'Экзамен','clock','btn outline')}${button('materials5:'+c,'Материалы','shelf','outline')}<button id="b-draw" class="btn solid">${I('dice')}${kind==='tasks'?'Дать задачу':kind==='tickets'?'Взять билет':kind==='topics'?'Взять тему':'Взять вопрос'}</button></div></div>
+ ${kind===major5(c)&&!rt[2]?pictureCard5(c):''}
  <div class="b-tabs">${tabs.map(k=>link(coursePath(c,k),tab5(c,k)+' <span>'+bank5(c,k).length+'</span>','',kind===k?'is-current':'')).join('')}${c!=='E'?link(c==='G'?'lectures':url+'/lectures','Лекции <span>'+(c==='G'?L:books[c]).length+'</span>'):''}</div>
  <div class="b-context"><p>${variant?group+' · Вариант '+(part==='A'?'А':'Б')+' · '+link(tab,'Все задачи','','b-text')+'<br>':''}${interval?'По плану · № '+interval.join('–')+'　'+link(tab,'Показать все','','b-text')+'<br>':''}${intro5[c+'-'+kind]||(kind==='qa'?'Ответь вслух и сверься с конспектом.':'Открой тему, чтобы прочитать конспект, доказательства и посмотреть связанные билеты.')}</p>${direct}</div>
  <div class="b-filters"><label class="b-field">${I('search',18)}<input type="search" id="b-query" aria-label="Поиск по списку" placeholder="Поиск"></label>
@@ -5471,7 +5453,6 @@ function top5(p){
  header5.innerHTML=`<a href="#home" class="brand" aria-label="Basis · На главную">${emblem5}Basis<span class="v041">@@version@@</span></a>
  <nav aria-label="Основное меню">${navLink5('home','Главная','home',home)}
  <button class="${!home&&!isSession&&page!=='review'?'active':''}" data-act="subjects5">${I('grid').replace('<svg ','<svg class="mob" ')}Предметы ${I('down',15)}</button>
- ${navLink5('session/calendar','Календарь','cal',isSession&&p==='calendar')}
  <button data-act="library5" class="${isSession&&['archive','sources','journal'].includes(p)?'active':''}">${I('shelf').replace('<svg ','<svg class="mob" ')}Библиотека</button>
  </nav><div class="actions">${page==='english'&&rt[1]&&!['tickets','questions'].includes(rt[1])?trHead():''}<button data-act="search5" class="find" aria-label="Поиск по всем предметам">${I('search',18)}<span>Поиск</span><kbd>/</kbd></button>
  ${ico('theme5',dark?'Светлая тема':'Тёмная тема',dark?'day':'night')}${ico('prefs','Настройки и прогресс','settings')}</div>`
@@ -5480,8 +5461,8 @@ function top5(p){
  const tool=$('#sessionTools')
  if(isSession){
   $('#session').dataset.view=p
-  const session=['home','calendar','guide'].includes(p),code=rt[2]?.match(/^[MGPE]/)?.[0]||(p==='phys'?'P':progress5().subject)||'M'
-  tool.innerHTML=session?[['home','Обзор'],['calendar','Календарь'],['guide','Как готовиться']].map(([k,t])=>link('session/'+k,t,'',p===k?'here':'')).join(''):(['cards','exam'].includes(p)?'':['study','phys'].includes(p)?link(course5[code]?.url||'home','К предмету','prev','b-text'):link('home','На главную','prev','b-text'))
+  const code=rt[2]?.match(/^[MGPE]/)?.[0]||(p==='phys'?'P':progress5().subject)||'M'
+  tool.innerHTML=(['cards','exam'].includes(p)?'':['study','phys'].includes(p)?link(course5[code]?.url||'home','К предмету','prev','b-text'):link('home','На главную','prev','b-text'))
  }
 }
 window.sessionHead=(p,t)=>{document.title=t+' · Basis @@version@@';top5(p)}
@@ -5490,7 +5471,7 @@ function openMenu5(){
 }
 function library5(){
  const drafts=Object.keys(S.drafts5).filter(k=>byId5[k]&&S.drafts5[k]?.trim()).map(k=>byId5[k])
- modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['saved','Закладки курсов','mark'],['english/saved','Закладки английского','talk'],['review','На повторение','reset'],['session/home','Сессия и синхронизация','chart']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div>${drafts.length?fold5('Мои ответы · '+drafts.length,drafts.map(x=>link(x.url,course5[x.c].short+' · '+esc(x.label+' · '+x.title),'','tocitem')).join('')):''}<h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
+ modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['saved','Закладки курсов','mark'],['english/saved','Закладки английского','talk'],['review','На повторение','reset'],['home/overview','Обзор сессии','chart'],['home/guide','Как готовиться','book']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div>${drafts.length?fold5('Мои ответы · '+drafts.length,drafts.map(x=>link(x.url,course5[x.c].short+' · '+esc(x.label+' · '+x.title),'','tocitem')).join('')):''}<h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
 }
 function finish5(){
  offerResult5()
@@ -5524,22 +5505,32 @@ function action5(act,key,b){
  case 'subjects5':case 'subjects':openMenu5();break
  case 'library5':library5();break
  case 'materials5':modal(course5[key].title,courseInfo5(key));break
- case 'guide5':goto('session/guide');break
+ case 'overview5':showHomePart5('overview');break
+ case 'guide5':goto('home/guide');break
  case 'extra5':extraForm5();break
- case 'drop5':dropExtra5(key);break
+ case 'drop5':dropExtra5(dayRows5[key]);break
+ case 'removeMoved5':dropExtra5(calendar5.sent.get(visibleDate5)?.[key]?.row);break
+ case 'moves5':showMoves5();break
+ case 'moveday5':
+  if(pop.open)pop.close()
+  selectPlanDate5(key)
+  $('#b-plan').scrollIntoView({block:'start'});$('#b-plan').focus({preventScroll:true})
+  break
+ case 'late5':setCredit5(calendar5.sent.get(visibleDate5)[key].row,visibleDate5,true);break
  case 'ready5':readiness5(key);break
  case 'jump5':case 'date5':selectPlanDate5(key);break
  case 'month5':selectPlanDate5(shiftMonth5(visibleDate5,+key));break
  case 'result5':resultForm5(key);break
  case 'snooze5':snooze5(key);break
+ case 'nextPicture5':nextPicture5();break
+ case 'zoomPicture5':zoomPicture5();break
  case 'search5':search();break
  case 'theme5':$('#themeBtn').click();top5(rt[1]);break
  case 'shift5':selectPlanDate5(shift5(visibleDate5,+key));break
  case 'now5':selectPlanDate5(today5());break
  case 'credit5':{
-  const row=dayRows5[+key],value=!credit5(row,visibleDate5);for(const id of creditParts5(row))progress5().ext['day:'+visibleDate5+':'+id]=value;B4.persist()
-  refreshPlan5()
-  $('[data-act="credit5:'+key+'"]').focus({preventScroll:true})
+  const row=dayRows5[+key]
+  setCredit5(row,visibleDate5,!credit5(row,visibleDate5))
   break
  }
  case 'rate5':{

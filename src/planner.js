@@ -37,7 +37,22 @@ const soon5=k=>exams5().find(x=>x.d>=k)
 const creditParts5=row=>row.x&&row.pool?.length?row.pool.map(x=>x.uid):[row.id]
 const credit5=(row,k)=>creditParts5(row).every(id=>progress5().ext?.['day:'+k+':'+id]===true)
 let visibleDate5,dayRows5=[],asked5=false
-const dayRoute5=(k,where=page==='session'&&rt[1]==='calendar'?'session/calendar':'home')=>where+'/'+k
+const dayRoute5=k=>'home/'+k
+// Old bookmarks should land on the corresponding part of the single home screen.
+function homeAlias5([root,part,k]){
+ if(root!=='session')return ''
+ if(part==='calendar')return validDay5(k)?dayRoute5(k):'home'
+ if(!part||part==='home')return 'home/overview'
+ return part==='guide'?'home/guide':''
+}
+function showHomePart5(part){
+ const section=part==='guide'?$('#bp-guide'):part==='overview'?$('#bp-overview'):null
+ if(!section)return
+ if(part==='guide')section.open=true
+ const target=section.querySelector('summary,h2')
+ target.focus({preventScroll:true})
+ section.scrollIntoView({block:'start'})
+}
 function pickDay5(k){
  visibleDate5=validDay5(k)?k:validDay5(history.state?.planDate)?history.state.planDate:visibleDate5||today5()
  history.replaceState({...history.state,planDate:visibleDate5},'')
@@ -75,23 +90,26 @@ function studyWindow5(e,k,all){
  const index=dist5(start,k)-[...busy].filter(d=>d<k).length
  return {index,span,available:k>=start&&!busy.has(k)}
 }
-function planned5(k){
+function planned5(k,all){
  if(k<semesterStart5)return []
- const all=allAttempts5(),events=all.filter(e=>!e.result&&e.d>=k),first=events[0],rows=[]
+ const events=all.filter(e=>!e.result&&e.d>=k),first=events[0],rows=[]
  if(!first)return rows
- const add=r=>{if(r&&!rows.some(x=>x.id===r.id))rows.push(r)}
+ let due=first.d
+ const add=r=>{if(r&&!rows.some(x=>x.id===r.id))rows.push({...r,due})}
  if(first.d===k){
   for(const e of events.filter(x=>x.d===k)){
    const b=written5(e)?writtenPool5(e.s):requiredBank5(e.s,major5(e.s)),x=b.find(weak5)||b.find(t=>!done5(t))||b[0]
-   if(x)add(row5(x,'Разминка · '+x.label+' · '+school5(e.s),10,'Перед экзаменом'))
+   if(x)add(row5(x,'Разминка · '+x.label+' · '+school5(e.s),10,'Перед экзаменом',{warmup:true}))
   }
   return rows
  }
  if(k===semesterStart5)for(const c of new Set(events.map(e=>e.s).filter(s=>s==='M'||s==='G'))){
+  due=events.find(e=>e.s===c).d
   const x=requiredBank5(c,major5(c))[0]
   add(row5(x,'Проверить основы · '+school5(c),first.s===c?30:15,x.title))
  }
  for(const e of events){
+  due=e.d
   const {span,index,available}=studyWindow5(e,k,all)
   if(!available)continue
   const c=e.s,left=dist5(k,e.d),primary=e===first
@@ -123,37 +141,7 @@ function planned5(k){
  }
  return rows
 }
-function daily5(k,cache=new Map()){
- const plan=d=>{if(!cache.has(d))cache.set(d,planned5(d));return cache.get(d)}
- const a=plan(k).slice()
- if(rest5(k))return []
- const ext=progress5().ext||{},extra='extra:'+k+':',prefix='day:'+k+':'
- const completed=Object.keys(ext).filter(p=>ext[p]===true&&p.startsWith('day:'))
- for(const [key,mins] of Object.entries(ext)){
-  if(!key.startsWith(extra)||!Number.isInteger(mins)||mins<1||mins>300)continue
-  const x=byId5[key.slice(extra.length)]
-  if(x&&!a.some(v=>v.id===x.uid))a.push(row5(x,x.label+' · '+x.title,mins,school5(x.c)+' · Своё занятие',{custom:true}))
- }
- for(const key of completed.filter(q=>q.startsWith(prefix))){
-  const id=key.slice(prefix.length),x=byId5[id],past=id.match(/^(mock|oral)-([MGP])-[wo]-/)
-  if(a.some(v=>v.id===id))continue
-  if(x)a.push(row5(x,x.label+' · '+x.title,20,'Выполнено по прежнему плану'))
-  else if(past)a.push({id,url:past[1]==='mock'?course5[past[2]].url+'/practice/'+k:'session/exam/'+past[2],title:(past[1]==='mock'?'Пробный письменный':'Репетиция')+' · '+school5(past[2]),mins:past[1]==='mock'?60:20,kind:'Выполнено по прежнему плану'})
- }
- // Carry only one missed item into a study day. A completed carry-over remains visible on this date.
- const now=today5()
- if(k<now||now<=semesterStart5||!a.length||exams5().some(e=>e.d===k)||dist5(now,k)>20)return a
- const allowed=new Set(exams5().filter(e=>e.d>=k).map(e=>e.s)),debt=new Map()
- for(let delta=1;delta<=21;delta++){
-  const prev=shift5(now,-delta);if(prev<semesterStart5)break
-  for(const row of plan(prev)){
-   if(!row.x||!allowed.has(row.x.c)||a.some(y=>y.id===row.id)||done5(row.x)||completed.some(p=>p.endsWith(':'+row.id)))continue
-   if(!debt.has(row.id))debt.set(row.id,row)
-  }
- }
- if(debt.size>dist5(now,k))a.push({...[...debt.values()][dist5(now,k)],mins:15,kind:'Возврат к пропущенному'})
- return a
-}
+@@reschedule@@
 const minutes5=mins=>mins<60?mins+' мин':Math.floor(mins/60)+' ч'+(mins%60?' '+mins%60+' мин':'')
 const examColor5=e=>'exam-'+e.id
 const eventText5=e=>examTitle5(e)+(e.attempt>1?' · пересдача '+(e.attempt-1):'')
@@ -161,40 +149,43 @@ function planBody5(){
  const k=visibleDate5,rows=dayRows5,left=rows.filter(row=>!credit5(row,k)),n=rows.length-left.length
  const when=dist5(today5(),k),day=({0:'Сегодня',1:'Завтра','-1':'Вчера'})[when]||fmtDay5(k,{weekday:'long'})
  const heading=day[0].toUpperCase()+day.slice(1)+', '+fmtDay5(k)
- const top=`<div class="bp-kicker">План дня${rows.length?' · '+minutes5(rows.reduce((s,x)=>s+x.mins,0)):''}</div>
+ const top=`<div class="bp-kicker">План дня</div>
  <div class="b-daytop"><h2>${esc(heading)}</h2><div>${ico('shift5:-1','Предыдущий день','prev')+ico('shift5:1','Следующий день','next')}</div></div>`
  const events=shownExams5().filter(e=>e.d===k).map(e=>`<div class="bp-event ${examColor5(e)}">${link(coursePath(e.s,written5(e)?'tasks':major5(e.s)),esc(eventText5(e))+I('next',16))}${e.d===today5()?button('result5:'+e.id+'~'+e.attempt,'Результат','','clear'):''}</div>`).join('')
+ const sent=sentRows5(k)
  const more=rest5(k)?'':'<div class="bp-add">'+button('extra5','Добавить занятие','plus','clear')+'</div>'
- if(!rows.length)return top+events+`<div class="bp-rest"><div><strong>${rest5(k)?'День отдыха':'Занятий нет'}</strong>${rest5(k)?'<p>Возвращаемся к занятиям 2 января.</p>'+link(dayRoute5(semesterStart5),'К плану на 2 января '+I('arrow',16),'','btn outline'):''}</div>${ring5}</div>`+more
- return top+events+'<div class="b-steps">'+rows.map((row,i)=>{
+ if(!rows.length)return top+events+`<div class="bp-rest" style="--scene-hue:${surfaces5[dayPicture5][1]}"><div><strong>${rest5(k)?'День отдыха':sent?'Занятия перенесены':'Занятий нет'}</strong>${rest5(k)?'<p>К занятиям вернёмся 2&nbsp;января.</p>'+link(dayRoute5(semesterStart5),'К плану на 2 января '+I('arrow',16),'','btn outline'):''}</div>${dayArt5()}</div>`+sent+more
+ const score=`<div class="bp-study" style="--scene-hue:${surfaces5[dayPicture5][1]}"><div><strong>${minutes5(rows.reduce((s,x)=>s+x.mins,0))}</strong>
+ <div class="b-score"><span>${n===rows.length?'Всё готово':'Готово '+n+' из '+rows.length}</span>${progressBar5(n,rows.length)}</div></div>${dayArt5()}</div>`
+ return top+events+score+'<div class="b-steps">' +rows.map((row,i)=>{
   const ok=credit5(row,k)
-  return `<div class="b-step ${ok?'checked':''}"><button data-act="credit5:${i}" role="checkbox" aria-checked="${ok}" aria-label="Выполнено · ${esc(row.title)}">${I('check',15)}</button>
-  <a href="#${esc(row.url)}"><span>${esc(row.title)}</span><small>${esc(row.kind)} · ${row.mins} мин</small>${I('next',17)}</a>
+  return `<div class="b-step ${ok?'checked':''}" data-row-id="${esc(row.id)}" data-minutes="${row.mins}"${row.origin?' data-origin="'+row.origin+'"':''}><button data-act="credit5:${i}" role="checkbox" aria-checked="${ok}" aria-label="Выполнено · ${esc(row.title)}">${I('check',15)}</button>
+  <a href="#${esc(row.url)}"><span>${esc(row.title).replace(/число e$/, "число e")}</span><small>${row.origin?'<b class="bp-from">С '+fmtDay5(row.origin)+'</b> · ':''}${esc(row.kind)} · ${row.mins} мин</small>${I('next',17)}</a>
   ${row.custom?ico('drop5:'+i,'Убрать из плана','close'):''}</div>`
- }).join('')+'</div><div class="b-start">'+(left.length?link(left[0].url,(n?'Продолжить':'Начать занятие')+I('arrow',18),'','btn solid'):button('shift5:1','Следующий день','next','solid'))+'<div class="b-score"><span aria-live="polite">'+(n===rows.length?'Всё готово':'Готово '+n+' из '+rows.length)+'</span>'+progressBar5(n,rows.length)+'</div></div>'+more
+ }).join('')+'</div><div class="b-start">'+(left.length?link(left[0].url,(n?'Продолжить':'Начать занятие')+I('arrow',18),'','btn solid'):button('shift5:1','Следующий день','next','solid'))+more+'</div>'+sent
 }
 
 
 function monthPanel5(){
  const k=visibleDate5,today=today5(),events=shownExams5(),first=k.slice(0,8)+'01',start=shift5(first,-((asDate5(first).getDay()+6)%7)),end=shift5(shiftMonth5(first,1),-1),n=Math.ceil((dist5(start,end)+1)/7)*7
- const full=page==='session',cache=new Map()
  let grid='',total=0,checked=0
  for(let i=0;i<n;i++){
   const d=shift5(start,i),outside=d.slice(0,7)!==k.slice(0,7),ev=events.filter(e=>e.d===d)
-  const rows=d===k?dayRows5:daily5(d,cache),complete=rows.filter(x=>credit5(x,d)).length
+  const rows=d===k?dayRows5:calendar5.rows(d),moved=rows.filter(x=>x.origin&&!credit5(x,d)).length,complete=rows.filter(x=>credit5(x,d)).length
   const mins=rows.reduce((a,x)=>a+x.mins,0),done=mins>0&&complete===rows.length
   if(!outside){total+=rows.length;checked+=complete}
-  const desc=[fmtFull5(d),...ev.map(eventText5),rest5(d)?'Отдых':mins?minutes5(mins)+' · готово '+complete+' из '+rows.length:''].filter(Boolean).join(' · ')
+  const desc=[fmtFull5(d),...ev.map(eventText5),moved?'Перенесено занятий сюда: '+moved:'',rest5(d)?'Отдых':mins?minutes5(mins)+' · готово '+complete+' из '+rows.length:''].filter(Boolean).join(' · ')
   const bands=ev.map(e=>`<i class="bp-dot ${examColor5(e)}" title="${esc(eventText5(e))}"></i>`).join('')
-  const time=mins&&!outside&&!ev.length?(done?I('check',14):full?'<em>'+Math.floor(mins/60)+':'+pad(mins%60)+'</em>':'<i class="bp-load"></i>'):''
-  grid+=`<button type="button" data-act="date5:${d}" title="${esc(desc)}" aria-label="${esc(desc)}" aria-pressed="${d===k}" ${d===today?'aria-current="date"':''} class="bp-day ${outside?'off':''} ${ev.length?'event '+examColor5(ev[0]):''} ${d===k?'selected':''} ${d===today?'today':''} ${done?'complete':''}"><span>${asDate5(d).getDate()}</span><small>${bands||time}</small></button>`
+  const time=mins&&!outside&&!ev.length?(done?I('check',14):'<em>'+Math.floor(mins/60)+':'+pad(mins%60)+'</em>'):''
+  grid+=`<button type="button" data-act="date5:${d}" title="${esc(desc)}" aria-label="${esc(desc)}" aria-pressed="${d===k}" ${d===today?'aria-current="date"':''} class="bp-day ${outside?'off':''} ${ev.length?'event '+examColor5(ev[0]):''} ${d===k?'selected':''} ${d===today?'today':''} ${done?'complete':''}${moved?' bp-has-move':''}"><span>${asDate5(d).getDate()}</span><small>${bands||time}</small></button>`
  }
  const legend=events.filter(e=>e.d>=start&&e.d<=shift5(start,n-1)).map(e=>`<button type="button" class="bp-key ${examColor5(e)}" data-act="jump5:${e.d}"><i></i>${fmtDay5(e.d,{day:'numeric',month:'short'})} ${esc(eventText5(e))}</button>`).join('')
  return `<section class="bp-month b-panel" aria-label="Календарь месяца">
  <div class="bp-monthbar"><h2>${fmtDay5(k,{month:'long',year:'numeric'}).replace(/\s*г\.$/,'')}</h2><div>${ico('month5:-1','Предыдущий месяц','prev')+ico('month5:1','Следующий месяц','next')}</div></div>
  <div class="bp-days" aria-label="Выбор даты">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map(d=>'<b class="bp-weekday">'+d+'</b>').join('')}${grid}</div>
  ${legend?'<div class="bp-legend">'+legend+'</div>':''}
- <div class="bp-calfoot">${button('now5','Сегодня','cal','clear')}<span>${full&&total?'Ч:мин · Выполнено '+checked+' из '+total:'Б03-603'}</span></div></section>`
+ ${calendar5.moves.length?`<button type="button" class="bp-transfers" data-act="moves5">${I('cal',16)}Переносы · ${calendar5.moves.length}${I('next',16)}</button>`:''}
+ <div class="bp-calfoot">${button('now5','Сегодня','cal','clear')}<span>${total?'Ч:мин · Выполнено '+checked+' из '+total:'Б03-603'}</span></div></section>`
 }
 function preparation5(e){
  return written5(e)?writtenPool5(e.s):requiredBank5(e.s,major5(e.s))
@@ -206,7 +197,7 @@ function schedule5(){
  <div class="exam-list">${xs.map(e=>{
   const tasks=preparation5(e),count=tasks.filter(done5).length
   return `<article class="exam-entry b-panel ${examColor5(e)}">
-  <a class="b-date" href="#${dayRoute5(e.d,'session/calendar')}">
+  <a class="b-date" href="#${dayRoute5(e.d)}">
    <b>${fmtDay5(e.d)}</b><small>${daysLeft5(dist5(today5(),e.d))}</small>
    <strong>${course5[e.s].title}</strong><span>${dayFormat5(e)}${e.attempt>1?' · пересдача '+(e.attempt-1):''}</span>
   </a>
@@ -223,8 +214,8 @@ function readiness5(id){
  const links=pool.map(x=>`<a href="#${x.url}" class="ready-line grade-${grade5(x)}"><b>${esc(x.label)}</b><span>${esc(x.title)}</span>${chip5(x)||I('next',16)}</a>`).join('')
  modal(eventText5(e),summary+defs+'<div class="subtools">'+link('session/cards/'+e.s,'Карточки','layers','btn outline')+link(written5(e)?course5[e.s].url+'/practice/'+shift5(e.d,-1):'session/exam/'+e.s,written5(e)?'Пробный вариант':'Устный прогон','clock','btn solid')+'</div>'+links)
 }
-const plannerPair5=()=>'<div class="bp-pair">'+monthPanel5()+'<section id="b-plan" class="b-panel" aria-live="polite">'+planBody5()+'</section></div>'
-function loadDay5(k){pickDay5(k);dayRows5=daily5(visibleDate5)}
+const plannerPair5=()=>'<div class="bp-pair">'+monthPanel5()+'<section id="b-plan" tabindex="-1" class="b-panel" aria-live="polite">'+planBody5()+'</section></div>'
+function loadDay5(k){pickDay5(k);calendar5=calendarPlan5();dayRows5=calendar5.rows(visibleDate5)}
 function refreshPlan5(){
  $('.bp-month').outerHTML=monthPanel5()
  $('#b-plan').innerHTML=planBody5()
@@ -264,39 +255,43 @@ function extraForm5(){
   B4.persist();pop.close();loadDay5(visibleDate5);refreshPlan5()
  }
 }
-function dropExtra5(i){
- const row=dayRows5[i]
+function dropExtra5(row){
  if(!row?.custom)return
  delete progress5().ext['extra:'+visibleDate5+':'+row.id]
  B4.persist();loadDay5(visibleDate5);refreshPlan5()
  if(credit5(row,visibleDate5))toast('Выполненное занятие оставлено в истории')
 }
-function home5(){
- header('План подготовки');loadDay5(rt[1])
- main.innerHTML='<div class="b5 b-home"><div class="bp-eyebrow">ЗИМНЯЯ СЕССИЯ <b>·</b> 2026/27</div><div class="b-heading"><h1>План подготовки</h1>'+link('session/home','Обзор сессии','chart','btn outline')+'</div>'+plannerPair5()+
- '<section class="b-subjects"><div class="b-heading"><h2>Предметы</h2>'+link('review','На повторение · '+catalogue.filter(weak5).length,'reset','b-text')+'</div><div class="b-grid">'+courseCards5()+'</div></section>'+schedule5()+'</div>'
+function home5(arriving){
+ if(arriving||dayPicture5===undefined)dayPicture5=drawPicture5('day',surfaces5.length)
+ header('План подготовки')
+ loadDay5(rt[1])
+ main.innerHTML=`<div class="b5 b-home">
+ <div class="b-heading bp-title"><div><h1>План подготовки</h1><span>Зимняя сессия 2026/27 · Б03-603</span></div>
+ ${button('overview5','К обзору','down','outline')}</div>
+ ${plannerPair5()}
+ <section class="b-subjects" id="bp-overview" aria-label="Обзор сессии">
+ <div class="b-heading"><h2 tabindex="-1">Обзор сессии</h2>${link('review','На повторение · '+catalogue.filter(weak5).length,'reset','b-text')}</div>
+ <div class="b-grid" aria-label="Предметы">${courseCards5()}</div>
+ ${schedule5()}${results5()}</section>
+ ${guide5()}</div>`
 }
 const resultLabel5=e=>e.result?.kind==='grade'?String(e.result.grade)+' / 10':e.result?.kind==='retake'?'Пересдача'+(validDay5(e.result.next)?' · '+fmtFull5(e.result.next):' · дата не указана'):'Не указан'
 function results5(){
  const xs=allAttempts5().filter(e=>e.d<=today5()||e.result)
- return '<section class="bp-results"><div class="b-heading"><h2>Результаты</h2>'+button('dates4','Даты экзаменов','cal','clear')+'</div><div class="b-panel">'+(xs.length?xs.map(e=>'<div class="bp-result"><span class="bp-badge b-'+e.s+'">'+esc(course5[e.s].short)+'</span><div><b>'+esc(dayFormat5(e))+(e.attempt>1?' · попытка '+e.attempt:'')+'</b><small>'+fmtFull5(e.d)+'</small></div><strong>'+esc(resultLabel5(e))+'</strong>'+button('result5:'+e.id+'~'+e.attempt,e.result?'Изменить':'Указать','','outline')+'</div>').join(''):'<p>Оценку можно внести в день экзамена. Самооценки билетов сюда не попадают.</p>')+'</div></section>'
+ return '<section class="bp-results"><div class="b-heading"><h2>Результаты</h2>'+button('dates4','Даты экзаменов','cal','clear')+'</div><div class="b-panel">'+(xs.length?xs.map(e=>'<div class="bp-result"><span class="bp-badge b-'+e.s+'">'+art5(e.s,29)+esc(course5[e.s].short)+'</span><div><b>'+esc(dayFormat5(e))+(e.attempt>1?' · попытка '+e.attempt:'')+'</b><small>'+fmtFull5(e.d)+'</small></div><strong>'+esc(resultLabel5(e))+'</strong>'+button('result5:'+e.id+'~'+e.attempt,e.result?'Изменить':'Указать','','outline')+'</div>').join(''):'<p>Оценку можно внести в день экзамена. Самооценки билетов сюда не попадают.</p>')+'</div></section>'
 }
-function sessionView5(mode){
- const target=$('#main');$('#session').dataset.view=mode
- if(mode==='calendar'){
-  loadDay5(rt[2])
-  target.innerHTML='<div class="b5 b-home bp-session"><div class="bp-eyebrow">СЕССИЯ <b>·</b> Б03-603</div><div class="b-heading"><h1>Календарь</h1>'+link('home','На главную','prev','btn outline')+'</div>'+plannerPair5()+schedule5()+'</div>'
- }else if(mode==='home'){
-  target.innerHTML='<section class="b5 b-home bp-session"><div class="bp-eyebrow">ЗИМНЯЯ СЕССИЯ <b>·</b> Б03-603</div><div class="b-heading"><h1>Обзор</h1>'+link(dayRoute5(visibleDate5||today5(),'session/calendar'),'Календарь','cal','btn outline')+'</div>'+results5()+schedule5()+'<div class="b-heading"><h2>Предметы</h2></div><div class="b-grid">'+courseCards5()+'</div></section>'
- }else{
-  target.innerHTML='<section class="b5 bp-session"><div class="bp-eyebrow">ПОДГОТОВКА <b>·</b> Б03-603</div><div class="b-heading"><h1>Как готовиться</h1></div><div class="bp-guide">'+[
-   ['01','Сначала проверь основы','Со 2 января проверь по памяти основы матанализа и геометрии. Не считай тему выученной только потому, что она уже встречалась на коллоквиуме.',link(dayRoute5(semesterStart5,'session/calendar'),'План на 2 января','cal','b-text')],
-   ['02','Меняй формат по экзамену','Перед письменным решай задачи, затем пройди тренировочный вариант. Перед устным сформулируй условия, докажи результат и проговори билет без подсказок.',link('analysis','К материалам','book','b-text')],
-   ['03','Возвращайся к сложному','Отметка задания на день, самооценка билета и настоящая оценка за экзамен хранятся раздельно. Посмотри трудные вопросы, а после экзамена внеси результат в «Обзоре».',link('review','На повторение','reset','b-text')]
-  ].map(([n,t,p,a])=>'<article class="b-panel"><small>'+n+'</small><h2>'+t+'</h2><p>'+p+'</p>'+a+'</article>').join('')+'</div></section>'
- }
+function guide5(){
+ const parts=[
+  ['Проверь основы','Начни с двух коротких проверок по матанализу и геометрии. Попробуй дать определения по памяти, затем открой конспект.',link(dayRoute5(semesterStart5),'План на 2 января','cal','b-text')],
+  ['Потренируйся к экзамену','Перед письменным реши пробный вариант с таймером. Перед устным сформулируй условия и проговори доказательство без подсказок.',button('subjects5','Выбрать предмет','grid','clear')],
+  ['Повтори трудное','Вернись к вопросам с отметкой «Повторить». Результат экзамена внеси в обзор отдельно от самооценки и выполненных занятий.',link('review','На повторение','reset','b-text')]
+ ]
+ return `<details id="bp-guide"><summary>Как готовиться ${I('down',19)}</summary>
+ <p class="bp-guide-check">Отмечай выполненные занятия галочкой. Со следующего дня Basis распределит пропущенные занятия по ближайшим учебным дням с учётом нагрузки. Если до экзамена не осталось учебных дней, задание останется на исходной дате. Поздняя отметка за этот день отменяет перенос.</p>
+ <div class="bp-guide">${parts.map(([t,p,a])=>`<article><h3>${t}</h3><p>${p}</p>${a}</article>`).join('')}</div></details>`
 }
-window.basisSessionView=sessionView5
+// Support navigation initiated from the embedded archive too.
+window.basisSessionView=mode=>goto(homeAlias5(['session',mode])||'home')
 function showDates5(){
  const xs=baseExams5()
  modal('Даты экзаменов','<p class="muted">Даты экзаменов группы Б03-603. Ручное изменение сразу применяется к календарю и плану. Пересдачи можно назначить в «Результатах».</p><form id="dates4" class="bp-form">'+xs.map(e=>'<label>'+esc(e.full)+'<input name="'+e.id+'" type="date" required value="'+e.d+'"></label>').join('')+'<div class="subtools"><button class="btn solid" type="submit">Сохранить даты</button>'+button('defaultDates','Вернуть исходные даты','','outline')+'</div></form>')
@@ -324,7 +319,10 @@ function resultForm5(key){
   const nextTry=allAttempts5().find(x=>x.id===e.id&&x.attempt===e.attempt+1)
   if(nextTry?.result&&(outcome!=='retake'||next!==nextTry.d))return toast('Для этой пересдачи уже внесён результат. Измени её отдельной записью.')
   progress5().ext[resultKey5(e.id,e.attempt)]=outcome==='retake'?{kind:'retake',next:next||''}:{kind:'grade',grade:+outcome}
-  B4.persist();pop.close();route();toast('Результат сохранён')
+  B4.persist();pop.close();route()
+  const saved=$('.bp-results [data-act="result5:'+key+'"]')
+  saved?.focus({preventScroll:true});saved?.scrollIntoView({block:'center'})
+  toast('Результат сохранён')
  }
 }
 function snooze5(key){try{localStorage.setItem('basis.result-later.'+key,today5())}catch{}$('#bp-nudge')?.remove();if(pop.open)pop.close();toast('Можно вернуться к результату в обзоре')}
@@ -343,7 +341,7 @@ function mock5(c,k){
  const pool=validDay5(k)?mockPool5(c,k):[]
  if(!pool.length)return goto(course5[c].url+'/tasks')
  header('Пробный письменный')
- main.innerHTML=`<article class="b5 bp-session mock-view"><div class="b-crumb">${link(dayRoute5(k,'session/calendar'),'План на '+fmtDay5(k),'prev','b-text')} / ${course5[c].title}</div>
+ main.innerHTML=`<article class="b5 bp-session mock-view"><div class="b-crumb">${link(dayRoute5(k),'План на '+fmtDay5(k),'prev','b-text')} / ${course5[c].title}</div>
  <h1>Пробный письменный</h1><p>Три задачи из письменных работ МФТИ. Это тренировочная подборка, не официальный вариант экзамена.</p>
  <div class="bp-timer"><strong id="mock-display"></strong><button class="btn solid" id="mock-start"></button><button class="btn outline" id="mock-reset">Сбросить</button></div>
  <div class="b-panel">${pool.map(x=>line5(x)).join('')}</div></article>`

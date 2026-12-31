@@ -104,14 +104,17 @@ def render():
     if not paper_path.is_file(): raise ValueError("Missing verified physics papers")
     for c, doc in (("M","content/analysis/program_2026.pdf"),("G","content/geometry/program_ag_2026.pdf")):
         page=page.replace(f"@@programme-{c}@@",base64.b64encode((ROOT/doc).read_bytes()).decode("ascii"))
+    page = page.replace("@@illustrations@@", read("src/illustrations.js"))
+    page = page.replace("@@gallery@@", read("src/gallery.js"))
     page = page.replace("@@planner@@", read("src/planner.js"))
+    page = page.replace("@@reschedule@@", read("src/reschedule.js"))
     page = page.replace("@@consult@@", serialize(load_json("content/geometry/consult.json"), True))
     page = page.replace("@@current-tickets@@", serialize(current_tickets, True))
     analysis_papers = ROOT / "content/analysis/papers.json"
     if not analysis_papers.is_file() or len(load_json(analysis_papers))!=49: raise ValueError("Expected 49 written analysis records")
     page = page.replace("@@analysis-papers@@", serialize(load_json(analysis_papers), True) if analysis_papers.is_file() else "[]")
     page = page.replace("@@reader@@", reader + "\n" + read("src/ticket-reader.js")).replace("@@version@@", VERSION)
-    if re.search(r"@@(file:|data:|planner@@|consult@@|reader@@|version@@)", page):
+    if re.search(r"@@(file:|data:|illustrations@@|gallery@@|planner@@|reschedule@@|consult@@|reader@@|version@@)", page):
         raise ValueError("Unresolved template placeholder")
     return page.encode("utf-8")
 

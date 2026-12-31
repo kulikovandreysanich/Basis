@@ -123,7 +123,9 @@ def planner_chain(browser):
     a.reload(timeout=90000)
     expect(a.locator('.bp-day.selected')).to_have_attribute('data-act','date5:'+day)
     expect(row.get_by_role('checkbox')).to_have_attribute('aria-checked','true')
-    a.locator('#hdr nav a[href="#session/calendar"]').click()
+    a.locator('[data-act="overview5"]').click()
+    expect(a.locator('#bp-overview h2').first).to_be_in_viewport()
+    a.locator('#hdr nav a[href="#home"]').click()
     expect(a.locator('.bp-day.selected')).to_have_attribute('data-act','date5:'+day)
     expect(row.get_by_role('checkbox')).to_have_attribute('aria-checked','true')
     connect(a)
@@ -139,7 +141,7 @@ def planner_chain(browser):
     check_grade(b,'M',n,3)
     assert not errors,errors
     ca.close();cb.close()
-    print("OK: Plan 02.01.2027 → M ticket "+str(n)+" → "+lecture+" → same reading scroll → Знаю → same day's plan → independent checkbox → reload → Calendar → second device: checkbox and visible rating; both through mock GitHub.",flush=True)
+    print("OK: Plan 02.01.2027 → M ticket "+str(n)+" → "+lecture+" → same reading scroll → Знаю → same day's plan → independent checkbox → reload → session overview → second device: checkbox and visible rating; both through mock GitHub.",flush=True)
     # Clear the simulated remote for the independent migration/concurrency tests below.
     remote.update(body=None,sha=None,public=False,conflict=False)
 
