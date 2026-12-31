@@ -21,7 +21,8 @@
             "explain how technology can blur the line between natural and artificial appearance;",
             "share your view on whether technology pushes or undermines inclusivity."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A filter can make one face look like everyone else’s. Technology also lets underrepresented people be seen, so what matters is whether our feed shows different faces or the same ideal."
         },
         {
           "title": "How do newcomers change small towns like Margate?",
@@ -35,7 +36,8 @@
             "say which changes are positive and which are disruptive;",
             "comment on whether small towns should try to preserve their identity."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Shane moved from London to Margate for a quieter life. New artists can support galleries and local shops, but higher rents can push residents out. Affordable premises help a town welcome newcomers without losing its character."
         },
         {
           "title": "Why does Dave keep fighting?",
@@ -45,7 +47,8 @@
           ],
           "prompt": "In the film 'Bank of Dave', why do you think Dave decides to fight the banking system instead of accepting the initial rejection? What drives him to continue despite all obstacles?",
           "points": [],
-          "vocab": "push boundaries, affect, contribute, have a point"
+          "vocab": "push boundaries, affect, contribute, have a point",
+          "short": "Dave keeps going because his neighbours have repaid loans that bigger banks refused. He accepts the need to protect savings but wants fair rules and a bank whose profits help Burnley."
         }
       ]
     },
@@ -70,7 +73,8 @@
             "explain why 'unwanted help' from parents or siblings may feel supportive on the surface but actually prevents you from expressing your real needs;",
             "say whether family members sometimes miss out on the emotional context behind your decisions, and how this misunderstanding affects communication;"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Unwanted advice can feel like care to a parent and pressure to a child. I would thank them, explain what I need and ask them to listen before offering a solution."
         },
         {
           "title": "Whose ambitions should guide my lifestyle?",
@@ -80,7 +84,8 @@
           ],
           "prompt": "How important is it to choose a lifestyle that helps you fulfill your own ambitions rather than meet your family’s expectations? Think about the future: Which lifestyle could benefit you the most, and how would it help you come to terms with who you want to be?",
           "points": [],
-          "vocab": ""
+          "vocab": "",
+          "short": "My family values security; I also need time to try different projects. A flexible routine lets me study and discover a career I actually want without dismissing my family’s concerns."
         },
         {
           "title": "What does the “white van man” remark reveal?",
@@ -94,7 +99,8 @@
             "discuss why such attitudes appear in the film;",
             "give examples of scenes that highlight this division."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Calling Dave a “white van man” exposes class prejudice. The London bankers see an outsider; Burnley sees a neighbour it trusts. Hugh changes his mind after meeting the community."
         }
       ]
     },
@@ -115,7 +121,8 @@
           ],
           "prompt": "In your opinion, did people consider Dave as a role model in the film Bank of Dave? Why or why not? Consider how he behaves, what he fights for, and how others react to his actions.",
           "points": [],
-          "vocab": "influential, engage with, value, contribute to"
+          "vocab": "influential, engage with, value, contribute to",
+          "short": "Dave becomes a role model by listening to people other lenders ignore and taking their plans seriously. Hugh’s decision to help shows how one person’s example can influence another."
         },
         {
           "title": "Can nature help us deal with stress?",
@@ -129,7 +136,8 @@
             "explain why some people choose hiking, cold-water swimming or stargazing instead of scrolling;",
             "say whether 'nature breaks' should be treated as a real form of self-care."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A short walk outdoors breaks the cycle of worrying about the same task. Paying attention to wind, water or the sky gives me a fresh perspective before I return to work."
         },
         {
           "title": "What makes a good parent?",
@@ -143,7 +151,8 @@
             "your understanding of what is more important: being an ideal parent or being a good parent?",
             "at what life stage should the discussion about parenting approaches begin? (when you are planning a family, when you are a parent already or when you shape your personality through the attempts to understand the world around you)"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "I prefer parents who set clear limits and explain them. Strict control leaves little room for decisions, while no limits can feel confusing. Listening helps a child become independent."
         }
       ]
     },
@@ -168,7 +177,8 @@
             "explain why you disliked it as a kid;",
             "say whether you now see this rule differently as a young adult."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Leaving my phone outside the bedroom felt unfair because I missed conversations. Now I understand that one late reply can cost me sleep; a flexible weekend rule would have helped."
         },
         {
           "title": "Can young people bring old traditions back?",
@@ -182,7 +192,8 @@
             "give an example from the article 'Memories are crafted in wool';",
             "do you agree that the interest to the cultures that existed for centuries and now are disappearing can be revived in the era of zoomers?"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A tradition survives when someone learns to do it, not only when people watch a video about it. Young people can use media to find craftspeople and learn skills such as making felt carpets."
         },
         {
           "title": "Are smartphones a blessing for communication?",
@@ -196,7 +207,8 @@
             "make a reference to some practices of banning use of smartphones at family dinners in restaurants;",
             "do you agree that the digital detox is a type of treatment that many need, but few can accept (go through) and recognise its necessity?"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A phone can clear up a misunderstanding by letting two people share a picture immediately. It also distracts us when we meet in person, so I would protect some phone-free time."
         }
       ]
     },
@@ -221,7 +233,8 @@
             "discuss the example of a high-class restaurant chef (Evgeny Vikentiev): is their true 'achievement' the Michelin star, the years of failure, or the ability to stay creative under pressure?",
             "talk about your own achievements: which of them truly shape your future path, and which ones are just 'résumé decorations'?"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "An award shows a result; creativity and persistence explain how the person got there. I value what someone can do and why they do it more than a certificate alone."
         },
         {
           "title": "Will machines ever read our minds?",
@@ -235,7 +248,8 @@
             "discuss the risks of someone 'eavesdropping' on your mind without permission;",
             "speculate what would happen if people suddenly couldn’t lie anymore: which profession, industry or social sphere would collapse first — and why?"
           ],
-          "vocab": "decipher, reveal, privacy, permission, consequences, accuracy, dependence, sensitive information, personal data"
+          "vocab": "decipher, reveal, privacy, permission, consequences, accuracy, dependence, sensitive information, personal data",
+          "short": "Reconstructing music that patients heard is not the same as reading a private thought. The technology might help people communicate, but control of their data must remain with them."
         },
         {
           "title": "How would I measure the success of Dave’s bank?",
@@ -249,7 +263,8 @@
             "discuss whether these indicators are harder to calculate but more “accurate”;",
             "say if big economies should also be judged using similar human-centred criteria."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "I would measure whether previously excluded customers get fair loans and whether their businesses survive. Profit alone misses what changes for the town, just as GDP misses health and education."
         }
       ]
     },
@@ -274,7 +289,8 @@
             "explain how such attitudes may shape a person’s character, confidence, and behaviour;",
             "discuss whether certain parenting styles (for example, authoritative, permissive, or authoritarian) can help a child develop enough self-belief to overcome these limitations."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Judging children by their appearance or background can damage their confidence. Zephaniah’s reading difficulty did not measure his intelligence. Parents can help by recognising strengths and setting achievable goals."
         },
         {
           "title": "Are people ready to leave big cities?",
@@ -288,7 +304,8 @@
             "give an example of the situation in Margate;",
             "provide a number of reasons explaining whether you're ready to live closer to nature or do you prefer the rush of big cities?"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Cheaper housing and a creative community make towns such as Margate attractive. Cities still offer laboratories, universities and jobs, so moving away will not suit everyone."
         },
         {
           "title": "Who should read a burnt Roman scroll?",
@@ -302,7 +319,8 @@
             "explain whether accuracy is more important than intuition while dealing with sensitive or fragile information;",
             "say if you personally can rely on a machine or a human in a high-stakes situation, and why."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "I would use machine learning to find possible traces of writing in a fragile scroll. A specialist must check whether those patterns really form words and whether the interpretation makes sense."
         }
       ]
     },
@@ -327,7 +345,8 @@
             "give a few examples of moments when siblings learn to be considerate, solve problems, or 'figure things out' together;",
             "explain how supporting each other during difficult situations can affect future decisions and attitudes."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A sibling can influence us by giving advice or setting an example, not by deciding for us. Comparing children can harm confidence; sharing an interest can help both develop their own goals."
         },
         {
           "title": "Does our lifestyle reflect our values?",
@@ -341,7 +360,8 @@
             "talk about the lifestyle that you like and the one that you currently have (if the reality differs from expectations, what is the cause of the difference?)",
             "talk about digital nomads: a choice or a necessity?"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Lifestyle reflects both what we value and what circumstances allow. Two people may work remotely for different reasons: one loves travel, while the other needs a place with lower rent."
         },
         {
           "title": "Why should students build professional connections?",
@@ -355,7 +375,8 @@
             "explain whether networking feels natural or awkward for you;",
             "say how you see the role of networking in your future career."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Students learn about projects and internships through people they know. I prefer building a connection through a shared activity or exchanging skills rather than asking a stranger for a favour."
         }
       ]
     },
@@ -380,7 +401,8 @@
             "refer to the practice of banning phones at family dinners to protect “quality time”;",
             "explain whether taking a break from screens can improve well-being, or if it is too difficult for most people."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Phones bring distant relatives closer, but messages can interrupt a conversation at the same table. Agreeing on phone-free time makes it easier to give each other our full attention."
         },
         {
           "title": "How did Benjamin Zephaniah overcome prejudice?",
@@ -394,7 +416,8 @@
             "how his experience with dyslexia affected his education and self-confidence;",
             "what personal qualities allowed him to triumph and become a multi-faceted artist;"
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Prejudice and unrecognised dyslexia made school difficult for Benjamin Zephaniah. Performance and music gave him a way to develop his voice, challenging assumptions about who could become a poet."
         },
         {
           "title": "How does Daisyworld explain James Lovelock’s Gaia theory?",
@@ -408,7 +431,8 @@
             "explain the core idea of his Gaia theory about the Earth's self-regulation;",
             "illustrate the connection between the 'Daisyworld' model and the principles of the Gaia theory."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Lovelock studied interactions between life and the environment. In Daisyworld, dark and light daisies affect temperature differently; the feedback illustrates regulation without conscious planning."
         }
       ]
     },
@@ -433,7 +457,8 @@
             "discuss where online information comes from and whether we can rely on it in different situations: preparing a speaking task, doing research, or checking facts about a film, book or well-known person;",
             "give your own opinion on whether the internet today is more helpful or more misleading as a source of information, and why you take this position."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "I check who made a claim, the original evidence and the conditions under which it holds. A popular post is a starting point, not a substitute for a paper or the original recording."
         },
         {
           "title": "What part of our heritage matters most to me?",
@@ -447,7 +472,8 @@
             "give a clear example of a place, practice, or tradition that illustrates this type of heritage;",
             "say how this element of heritage can help people interpret and understand the past, rather than simply memorise facts."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "The stories attached to an object can tell us more than its appearance alone. Learning who made a traditional carpet, how it was used and how the skill was passed on makes history personal."
         },
         {
           "title": "Has social media made networking easier?",
@@ -461,7 +487,8 @@
             "discuss whether some users try to connect with others mainly for status rather than genuine interest;",
             "say if online networking gives people more real opportunities or creates more anxiety and uncertainty."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Social media lowers the cost of meeting people but can turn networking into collecting names. A specific question or a shared project is more useful than an impressive list of contacts."
         }
       ]
     },
@@ -485,7 +512,8 @@
             "refer to the story of “banana-boy”: what motivated the journalist to write about a young researcher;",
             "how the gap between ambition and financial reality is highlighted."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Money buys time, equipment and opportunities to produce work. Two equally talented researchers may end up with different results because only one can afford to continue a project."
         },
         {
           "title": "Was studying harder for our parents?",
@@ -499,7 +527,8 @@
             "explain whether such stories make you feel pressured, misunderstood, or motivated to prove yourself;",
             "say if you believe modern students really have it easier, or if the challenges today are simply different."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Earlier students often lacked easy access to books; today we face too much information. Finding a source is easier now, but judging it and concentrating still take serious effort."
         },
         {
           "title": "Does being attractive guarantee success and happiness?",
@@ -513,7 +542,8 @@
             "comment on the headline of the article ‘The idea of beauty is always shifting. Today, it’s more inclusive than ever.’;",
             "voice your point of view about a big-tent beauty."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Attractiveness can help with a first impression, not guarantee achievement or happiness. I would choose a dependable project partner over someone who simply looks confident."
         }
       ]
     },
@@ -538,7 +568,8 @@
             "give one example of how a shared goal unites people, make a reference to 'Bank of Dave';",
             "briefly say which factor you personally consider stronger and why."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Hardship can scatter a community, as happened in Tiksi. Shared goals can bring people back together; documenting everyday life preserves memories even when neighbours move away."
         },
         {
           "title": "What one change would make society fairer?",
@@ -552,7 +583,8 @@
             "explain who would notice the change first and how it would improve their everyday life;",
             "say why you think this step could have a long-term impact rather than just a quick temporary effect."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "I would offer paid research placements with clear selection criteria. Students who cannot afford unpaid work could gain experience, and laboratories could discover talent they otherwise miss."
         },
         {
           "title": "Can I have a role model and still be myself?",
@@ -566,7 +598,8 @@
             "name some people who were discussed as part of this course, can they be your role model?",
             "your understanding of the statement given in the question."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "Admiring someone need not mean copying their entire personality. I can adopt a poet’s courage or a scientist’s way of simplifying a problem while still making my own choices."
         }
       ]
     },
@@ -591,7 +624,8 @@
             "explain which methods (planning, asking for help, breaks, routines) make studying easier;",
             "say whether pressure motivates you or makes it harder to learn."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A little pressure helps me start, but several deadlines at once make concentration harder. I break the work into small steps, reserve time for each subject and protect my sleep."
         },
         {
           "title": "Why are traditional crafts disappearing?",
@@ -605,7 +639,8 @@
             "what makes old crafts like rug-making so unappealing to young workers these days;",
             "how losing such crafts might be a consequence of people's wish to live right here and right now."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "A machine-made rug can be cheaper than a handmade one, so fewer young people learn the craft. Paid apprenticeships can preserve the skills and explain why the finished work costs more."
         },
         {
           "title": "How much should students rely on AI?",
@@ -619,7 +654,8 @@
             "discuss how constant AI assistance might weaken essential abilities — critical thinking, problem-solving, writing, or coping with academic pressure without instant digital help;",
             "say whether young people should set limits when using AI for studying and career preparation, and what a healthy balance between human effort and AI tools might look like."
           ],
-          "vocab": ""
+          "vocab": "",
+          "short": "AI is useful for a hint or feedback on my first attempt. If it always provides a finished answer, I stop practising independent judgement. I try first, ask one question and check the result myself."
         }
       ]
     }

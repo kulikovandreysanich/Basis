@@ -1,14 +1,64 @@
 const tickets41=__DATA041__
+
+const physPapers41=__PHYSPAPERS__
+function physFigure41(data,caption,alt){
+ return '<figure class="pp-source"><img decoding="async" loading="lazy" src="data:image/webp;base64,'+data+'" alt="'+esc(alt)+'"><figcaption>'+esc(caption)+'</figcaption></figure>'
+}
+function physPaperBody41(x){
+ const d=physPapers41[x.paperKey||x.id],title='<h2>'+esc(x.title)+'</h2>'
+ if(d.replace)return '<p class="b-muted">Практика Basis · не задание кафедры</p>'+title+'<div class="paper5">'+formatted5(x.statement)+'</div><p class="live-note">Самостоятельная тренировочная замена. Архивный оригинал на этой позиции не перенесён.</p>'
+ const head='<p class="b-muted">МФТИ · '+esc(d.kind)+' · '+esc(d.date)+' · № '+esc(d.label)+'</p>'+title
+ if(d.adaptedOnly)return head+'<p class="b-muted">Тренировочная адаптация, не дословное условие.</p><div class="paper5">'+formatted5(x.statement)+'</div><p class="live-note">Физические объекты заменены; рисунок оригинала здесь не воспроизводится.</p>'+(d.url?official5(d.url,'МФТИ · исходный вариант, с. '+d.page):'')
+ const fig=physFigure41(d.image,'Оригинальное условие и рисунок, если он есть · № '+d.label+' · PDF, с. '+d.page,'Скан условия № '+d.label+' от '+d.date+'. Текстовый пересказ приведён ниже.')
+ return head+fig+fold5('Текстовый пересказ Basis',formatted5(x.statement))+'<div class="b-docs">'+official5(d.url,'Страница оригинала МФТИ · '+d.label)+'</div>'
+}
+function physPaperAnswer41(x){
+ const d=physPapers41[x.paperKey||x.id],hint=fold5(d.replace?'Ответ на тренировочную задачу':'Подсказка Basis (не официальный ключ)',formatted5(x.hint))
+ if(d.replace||d.adaptedOnly)return hint
+ if(d.steps?.length)return hint+fold5('Решение Basis',d.steps.map(s=>'<p>'+formatted5(s)+'</p>').join(''))+(!d.answer?'<p class="b-muted">В доступных материалах нет отдельного ключа кафедры.</p>':'')
+ if(!d.answer)return hint+'<p class="b-muted">Отдельный официальный ответ в доступном комплекте не найден.</p>'
+ return hint+fold5('Ответ кафедры · № '+d.label,physFigure41(d.answer,'Сборник ответов кафедры · PDF, с. '+d.answerPage,'Скан официального ответа для № '+d.label)+(d.erratum?'<p class="live-note">'+esc(d.erratum)+'</p>':'')+official5(d.answerUrl,'Открыть страницу с ответами'))
+}
+
+const physArchMap41=[null,[[1,[]]],[[2,[]]],[[3,[0,1,2]]],[[4,[0,1]]],[[4,[2,3]]],[[3,[3]]],[[5,[]]],[[6,[]]],[[7,[]]],[[8,[0,1,2]]],[[8,[0,3]]],[[9,[]]],[],[[10,[0,1,3,4]]],[[10,[0,2]]],[[11,[]]],[[11,[1]]],[[12,[]]],[[14,[]]],[[13,[]]],[[15,[]]],[[16,[]]],[[17,[]]],[[18,[]]],[[19,[]]],[[20,[]]],[[21,[]],[22,[1]]],[[22,[0,2]]],[[23,[]]],[[24,[0,1,2,3,4,6]]],[[24,[1,5]]],[[25,[0]]],[[25,[1,2,3]]],[[27,[0,1,2,3,4,5]]],[[27,[6]]],[[28,[0,1,2,3]]],[[28,[5]]],[[29,[]]],[[26,[]]],[],[]],physArchSpecial41={"13":{"summary":"Закон всемирного тяготения для двух точечных масс: $\\vec F=-GMm\\,\\vec r/r^3$, где $\\vec r$ направлен от массы $M$ к $m$. Суммирование полей даёт поток через замкнутую поверхность с внешней нормалью: $\\oint\\vec g\\cdot d\\vec S=-4\\pi G M_{\\rm внутри}$. При сферической симметрии $g_r4\\pi r^2=-4\\pi GM(r)$. Снаружи $g_r=-GM/r^2$; внутри однородного шара $M(r)=4\\pi\\rho r^3/3$ и $g_r=-4\\pi G\\rho r/3$. Внутри пустой сферической оболочки поле равно нулю.","lecture":[11,0]},"40":{"summary":"Условия: несжимаемая ньютоновская жидкость; установившееся ламинарное течение в длинной горизонтальной круглой трубе радиуса $R$; прилипания на стенке. Обозначим длину участка $l$, перепад давления $\\Delta p=p_1-p_2>0$ и динамическую вязкость $\\eta$. Для внутреннего цилиндра радиуса $r$ перепад давлений даёт силу $\\pi r^2\\Delta p$, а вязкое сопротивление равно $2\\pi rl\\eta(-dv/dr)$. Баланс сил и условие $v(R)=0$ дают $v(r)=\\Delta p(R^2-r^2)/(4\\eta l)$. Интеграл по сечению даёт объёмный расход $Q=\\int_0^R v(r)2\\pi r\\,dr=\\pi R^4\\Delta p/(8\\eta l)$. Средняя скорость вдвое меньше осевой. Короткий входной участок и турбулентность эта формула не описывает.","pages":[506,507]},"41":{"summary":"При ламинарном течении соседние слои скользят упорядоченно; при турбулентном скорость пульсирует и возникает интенсивное поперечное перемешивание. Для скорости $U$, длины $L$, плотности $\\rho$ и вязкости $\\eta$ число Рейнольдса $\\mathrm{Re}=\\rho UL/\\eta=UL/\\nu$ — отношение характерных сил инерции к силам вязкости. Для трубы за $L$ берут диаметр, за $U$ — среднюю скорость. Переход определяется не только одним числом: важны возмущения на входе и стенки. Для геометрически подобных установок при одинаковых безразмерных начальных и граничных условиях равенство $\\mathrm{Re}$ даёт подобие течений, если существенны только инерция и вязкость. При заметной силе тяжести дополнительно согласуют число Фруда $\\mathrm{Fr}=U/\\sqrt{gL}$; при поверхностном натяжении потребуются дополнительные критерии.","pages":[512,513,514,517]}}
+function physLegacyBody41(x){
+ const d=physPapers41[x.paperKey||x.id],p=x.p
+ if(!d)return ''
+ const source=d.image?physFigure41(d.image,'Оригинальное условие · № '+d.label+' · с. '+d.page,'Архивное условие № '+d.label):doc5(d.photo,'Оригинальная фотография варианта · № '+d.label)
+ return '<p class="b-muted">'+esc(d.kind+' · '+d.date+' · № '+d.label)+'</p>'+source+'<div class="b-docs">'+official5(d.url,'Открыть архивный бланк')+'</div>'+fold5('Текстовая версия Basis',p.cond)
+}
+function physLegacyAnswer41(x){
+ const d=physPapers41[x.paperKey||x.id],p=x.p
+ const original=d.answer?fold5('Ответ из первоисточника · № '+d.label,physFigure41(d.answer,'Официальный ключ · с. '+d.answerPage,'Ответ к задаче № '+d.label)+(d.erratum?'<p class="live-note">'+esc(d.erratum)+'</p>':'')+official5(d.answerUrl,'Документ с ответами')):'<p class="b-muted">В бланке нет отдельного ключа. Ниже — учебный разбор Basis, не официальный ответ.</p>'
+ return original+[['hint','Подсказка'],['plan','План решения'],['ans','Ответ Basis'],['sol','Разбор Basis']].map(([k,title])=>p[k]?fold5(title,p[k]):'').join('')+(d.derivation?fold5('Пошаговый разбор Basis',d.derivation.map((v,i)=>'<p><b>'+String(i+1)+'.</b> '+formatted5(v)+'</p>').join('')):(p.sol?'':'<p class="b-muted">Полного решения нет.</p>'))+link('session/phys/'+p.topic,'Раздел механики по теме','book','b-text')
+}
+function physArchiveAnswer41(x){
+ const i=+x.id,v=physArchSpecial41[i],refs=physArchMap41[i]||[]
+ const fromCurrent=refs.map(([n,indices])=>{
+  const t=tickets41[n],parts=indices.length?indices.map(j=>t.parts[j]):t.parts
+  return parts.map(([q,a])=>'<p><b>'+esc(q)+'</b> '+formatted5(a)+'</p>').join('')+link('work/P-current-'+n,'Открыть полный вывод: программа 2026/27 · № '+n,'book','pt-ref')
+ }).join('')
+ const ext=v?'<p>'+formatted5(v.summary)+'</p><div class="pt-refs">'+(v.lecture?link('physics/read/'+v.lecture[0]+'/sec'+v.lecture[1],'Лекция 11 · Теорема Гаусса','book','pt-ref'):'')+(v.pages||[]).map(pg=>button('manual5:P-'+pg,'Сивухин · с. '+pg,'book','outline')).join('')+'</div>':''
+ return '<section class="pt-note"><small>Архив · программа МФТИ 2022/23 · вопрос '+i+'</small><h3>Что написать по этому вопросу</h3>'+fromCurrent+ext+(i===3?'<p class="b-muted">В источнике № 3 содержит повтор строки. При ответе на сам вопрос достаточно состояния, второго закона и начальных условий.</p>':'')+'</section>'
+}
+
 function full41(x){
  const d=tickets41[x.id],id=x.id
  const inline=t=>t.split('$').map((v,i)=>i%2?'<span class="imath" title="Увеличить формулу">'+math(v.trim())+'</span>':esc(v)).join('').replace(/<\/span>([.,!?])/g,'</span>\u2060$1')
  const jump=(key,t)=>'<button type="button" data-hop="'+key+'">'+t+'</button>'
  const toc=d.steps.map((t,i)=>jump('p41-'+i,'<span>'+pad(i+1)+'</span>'+esc(t))).join('')
- const sources=d.refs.map(([n,j,title])=>link('physics/read/'+n+'/sec'+j,'<strong>§ '+n+'</strong> '+esc(title),'','pt-ref')).join('')
+ const lecture=(i)=>{const v=d.refs[i];if(!v)return '';const [n,j,title]=v;return link('physics/read/'+n+'/sec'+j,'Лекция '+n+' · '+esc(title),'book','pt-ref')}
+ const manual=(pg)=>button('manual5:P-'+pg,'Сивухин · с. '+pg,'book','outline')
+ const reading=i=>d.readings?.[i]?official5(d.readings[i][0],d.readings[i][1]):''
+ const sources=d.refs.map((_,i)=>lecture(i)).join('')+(d.bookPages||[]).map(manual).join('')+(d.readings||[]).map((_,i)=>reading(i)).join('')
+ const parts=(d.parts||[]).map(([q,a],i)=>'<div class="pt-part"><strong>'+pad(i+1)+'. '+esc(q)+'</strong><p>'+inline(a)+'</p></div>').join('')
  const pdfLocal='<a class="pt-ref" download="program_meh_2026.pdf" href="data:application/pdf;base64,__PDF041__">Скачать программу МФТИ · PDF</a>'
  const leads={18:'В § 20 разбирается свободный осциллятор. Вывод с вязким трением дан здесь и в теме 20.',19:'В § 20 разобран маятник с постоянной длиной. Раскачивание разобрано здесь и в теме 21.',20:'Лекция § 20 рассматривает случай без затухания. Разбор с трением есть в теме 22.',25:'В лекции § 22 выведена скорость волны в стержне. Стоячие волны разобраны в теме 27.'}
  let ix=0
  let content=d.body.map(l=>{
+ if(/^@\d+$/.test(l))return '<div class="pt-inref">'+lecture(+l.slice(1))+'</div>'
+ if(/^%\d+$/.test(l))return '<div class="pt-inref">'+manual(+l.slice(1))+'</div>'
+ if(/^≥\d+$/.test(l))return '<div class="pt-inref">'+reading(+l.slice(1))+'</div>'
  if(l[0]==='#')return '<h3 class="pt-h" id="p41-'+ix+'"><span>'+pad(++ix)+'</span>'+esc(l.slice(1))+'</h3>'
  if(l[0]==='!'||l[0]==='=')return '<div class="pt-eq '+(l[0]==='!'?'pt-key':'')+'"><div class="mathscroll" title="Увеличить формулу">'+math(l.slice(1),true)+'</div></div>'
  if(l[0]==='^'){
@@ -24,15 +74,20 @@ function full41(x){
   return sep<0?'<p>'+inline(t)+'</p>':'<p><strong>'+esc(t.slice(0,sep))+'.</strong> '+inline(t.slice(sep+2))+'</p>'
  }).join('')
  const related=x.topics.map(k=>link('session/study/'+k+'/notes','Тема '+k.slice(1)+' · '+esc(topic5(k).title),'','pt-ref')).join('')
- return '<div class="pt-note" id="pt-top"><div class="pt-topline">МФТИ · Механика · 2026/27</div><h2>'+esc(x.title)+'</h2><div class="pt-question">'+esc(d.prompt)+'</div>'+
+ return '<div class="pt-note" id="pt-top"><div class="pt-topline">МФТИ · Механика · 2026/27 · Вопрос программы, тренировочный билет</div><h2>'+esc(x.title)+'</h2><div class="pt-question">'+esc(d.prompt)+'</div>'+(parts?'<details class="pt-q pt-parts"><summary>Подпункты программы и краткие ответы ('+d.parts.length+')</summary>'+parts+'</details>':'')+
  '<div class="pt-nav">'+jump('p41-plan','План')+jump('p41-fig','Схема')+jump('p41-links','Лекции')+jump('p41-end','На экзамене')+jump('b-draft','Мой ответ')+'</div>'+
  '<div class="pt-toc" id="p41-plan">'+toc+'</div><div class="pt-body">'+content+'</div>'+
- '<div id="p41-links"><h3>Лекции и конспект</h3><div class="pt-refs">'+sources+related+pdfLocal+'</div><p>'+(leads[id]||'')+'</p></div>'+
- '<section id="p41-end"><small>Билет '+id+' · Письменный ответ</small><h3>Что написать на экзамене</h3>'+exam+'</section>'+
+ '<div id="p41-links"><h3>Лекции и конспект</h3><div class="pt-refs">'+sources+related+pdfLocal+'</div><p>'+esc(d.scope||leads[id]||'')+'</p></div>'+
+ '<section id="p41-end"><small>Билет '+id+' · Письменный ответ</small><h3>На экзамене — что написать</h3>'+exam+'</section>'+
  '<div class="pt-end">'+jump('pt-top','↑ В начало билета')+jump('b-draft','Написать свой ответ ↓')+'</div></div>'
 }
 function bind41(id){
- const box=$('.pt-note')
+ const box=$('.pt-note'),here=location.hash
+ // Store only this history entry's reading offset, never in the exported study record.
+ box.addEventListener('click',e=>{if(e.target.closest('a[href^="#physics/read/"]')){try{history.replaceState({...history.state,basisPhysPosition:{hash:here,y:scrollY}},'')}catch{}}})
+ const prev=history.state?.basisPhysPosition
+ if(prev?.hash===here&&Number.isFinite(prev.y))requestAnimationFrame(()=>document.fonts.ready.then(()=>requestAnimationFrame(()=>{if(location.hash===here)scrollTo(0,prev.y)})))
+
  box.querySelectorAll('[data-hop]').forEach(b=>b.onclick=()=>{
   const target=document.getElementById(b.dataset.hop)
   if(target.id==='b-draft')target.focus({preventScroll:true})

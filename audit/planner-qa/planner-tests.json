@@ -1,0 +1,13 @@
+{
+  "scenarios": [
+    "1380px light: rest, foundations, history, reload, day/month/today, two same-day exams",
+    "1380px: grade/edit, undated retake, dated retake, second attempt, past schedules hidden against real today",
+    "1380px: four isolated subject banks, answers/cards, marks, timers, physics choice, geometry problem, practice pair",
+    "390px dark: rest, foundations, history, reload, day/month/today, two same-day exams",
+    "390px: grade/edit, undated retake, dated retake, second attempt, past schedules hidden against real today",
+    "390px: four isolated subject banks, answers/cards, marks, timers, physics choice, geometry problem, practice pair",
+    "all current calculus and geometry questions scheduled before their oral; only one overdue material assigned",
+    "changed nearest exam replans priorities; timed mock opens three concrete materials"
+  ],
+  "errors": []
+}

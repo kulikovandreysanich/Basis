@@ -759,3 +759,5 @@ imtask41.png
 manualM.pdf
 manualG.pdf
 manualP.pdf
+beklemishev.pdf
+manualM2.pdf

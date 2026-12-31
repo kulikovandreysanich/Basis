@@ -32,7 +32,7 @@ with sync_playwright() as engine:
             assert page.locator("#p41-end .pt-eq").count() >= 1, n
             # A parse-only check missed the 0.4.1 regression: max-width
             # collapsed each arrow to zero inside KaTeX's accent boxes.
-            page.locator(".pt-q").evaluate("el=>el.open=true")
+            page.locator(".pt-q").evaluate_all("els=>els.forEach(el=>el.open=true)")
             sizes = page.locator(".pt-note .accent-body .overlay svg").evaluate_all(
                 "nodes=>nodes.map(node=>node.getBoundingClientRect().width)")
             assert all(w > 1 for w in sizes), (n, width, sizes)

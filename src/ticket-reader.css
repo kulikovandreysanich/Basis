@@ -1,0 +1,5 @@
+.tkt-note :is(h3,[id]){scroll-margin-top:calc(var(--head,65px) + 85px)}.tkt-note .tkt-part{padding:1rem 0;border-block-end:1px solid var(--line)}.tkt-note .pt-ref{display:inline-flex;gap:.5em;align-items:baseline;margin:.2em .3em .4em 0;text-align:left}.tkt-note .pt-static svg{display:block;max-width:100%;max-height:22rem;margin:auto}.tkt-note .pt-exam{margin:2rem 0;padding:clamp(1rem,3vw,1.8rem);background:var(--paper);border:1px solid var(--line);border-left:.3rem solid var(--iris41);border-radius:1rem}.tkt-note .pt-body,.tkt-note .pt-exam,.tkt-note .pt-q{min-width:0;overflow-wrap:anywhere}.tkt-note .mathscroll{overflow:auto}.tkt-note .pt-nav{flex-wrap:wrap}.tkt-back{margin:1rem 0}
+.en-exam-note{padding:1em 1.2em;margin-top:1em;border-inline-start:3px solid var(--fg);background:var(--paper);border-radius:.6rem}.en-exam-note p{line-height:1.6;margin:.45em 0 0}
+/* Header stays reachable. A second sticky bar obscured source links on the way back. */
+.tkt-note .pt-nav{position:relative;top:auto;z-index:auto}
+.tkt-note .tkt-source,.tkt-back{scroll-margin-block:calc(var(--head,65px) + 1rem) 1rem}

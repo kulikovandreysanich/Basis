@@ -48,7 +48,7 @@ calc:'<path d="M3 6h8M7 2v8m8-4h7M4 15l6 6m0-6-6 6m11-5h7m-7 4h7"/>'
 const I=(k,w=20)=>svg(icons[k]||'',w)
 let S={pins:[],learn:[],done:[],know:[],repeat:[],seen:[],freq:1,pos:{},last:null,font:18,focus:false,drawn:[],exclude:[]},memoryOnly=false
 try{Object.assign(S,JSON.parse(localStorage.getItem(storeKey)||'{}'))}catch{memoryOnly=true}
-function save(){try{localStorage.setItem(storeKey,JSON.stringify(S))}catch{memoryOnly=true}}
+function save(){try{localStorage.setItem(storeKey,JSON.stringify(S));window.SYNC?.changed()}catch{memoryOnly=true}}
 function toggle(a,v){let i=a.indexOf(v);if(i===-1)a.push(v);else a.splice(i,1)}
 function status(a,v,on){if(a.includes(v)!=on)toggle(a,v)}
 const button=(act,label,ic='',cls='soft',extra='')=>`<button type="button" data-act="${act}" class="btn ${cls}" ${extra}>${ic?I(ic):''}${label}</button>`
@@ -60,14 +60,13 @@ function toast(t){let el=$('#toast');el.textContent=t;el.classList.add('show');c
 const tabs=[['home','Обзор','home'],['lectures','Лекции','book'],['tickets','Билеты','ticket'],['tasks','Задачи','pen'],['ref','Справочник','ref']]
 const short=L.map(s=>s.title)
 const typeName={D:'Определение',T:'Теорема',L:'Лемма',U:'Утверждение'}
-const srcBook='https://pdf.lib.vntu.edu.ua/books/2015/Beklemyshev_1987_320.pdf'
 const dataRefs=L.flatMap(s=>[...s.items.filter(x=>typeName[x.k]).map(x=>({...x,group:x.k=='D'?'def':'th',n:s.n})),...s.refs.map(x=>({...x,group:'eq',n:s.n}))])
 const goRef=x=>x.k=='+'?'lex/'+x.n+'/f'+x.id:'lex/'+x.n+'/'+x.id
 let globSearch=[]
 function initSearch(){
  const add=(u,l,d,more='')=>globSearch.push({u,l,d,index:norm(d+' '+l+' '+more),top:norm(d)})
  L.forEach(s=>add('lex/'+s.n,'§ '+s.n,s.title,s.original))
- Q.forEach(x=>add('q/'+x.n,'Билет '+x.n,x.title,x.question))
+ // Current geometry questions are indexed once, under their canonical route, after catalogue registration.
  P.forEach(x=>add('task/'+x.n,'Задача '+x.n,x.title,x.prompt))
  for(let x of dataRefs)add(goRef(x),(typeName[x.k]||'Формула')+' '+(x.num||'')+' · § '+x.n,x.title,x.text||x.eq)
  for(let s of L)for(let x of s.items){
@@ -478,9 +477,13 @@ function reference(){
  if(kind=='def')refs.sort((a,b)=>a.title.localeCompare(b.title,'ru'))
  bindFilter(refs,(x,g,q)=>(g=='all'||x.n==+g)&&norm(x.title+' '+(x.num||'')+' '+(x.eq||x.text)).includes(q),list=>list.map(refCard).join(''))
 }
+function savedTicket5(x){
+ return '<div class="saved-ticket">'+link(x.url,esc(course5[x.c].short+' · '+x.label+' · '+x.title))+pin(x.uid)+'</div>'
+}
 function saved(){
  header('Закладки')
- main.innerHTML=crumbs('Закладки')+pageTitle('Закладки',S.pins.length)+(S.pins.length?'<div class="catalog rows">'+S.pins.slice().reverse().map(key=>{
+ main.innerHTML=link('home','Главная','prev','b-text')+pageTitle('Закладки',S.pins.length)+(S.pins.length?'<div class="catalog rows">'+S.pins.slice().reverse().map(key=>{
+ if(byId5[key]?.current)return savedTicket5(byId5[key])
  if(key.startsWith('t'))return studyRow(B4.db.find(r=>r.id===key.slice(1)))
  if(/^[MP]l/.test(key))return bookRow(key[0],books[key[0]].find(s=>s.n===+key.slice(2)))
  const n=+key.slice(1)
@@ -513,6 +516,7 @@ function lecture(s){
  main.innerHTML=crumbs(link('lectures','Лекции'),'§ '+n)+`<div class="reading-layout"><article class="reader"><div class="flex readtools"><span>§ ${n} · Фото ${s.start}–${s.end}</span><div class="tools">${fontControls()}${ico('toc','Содержание лекции','menu','tocbtn')}${pin('l'+n)}</div></div><h1>${rich(s.head)}</h1><div class="prose">${content}</div><div class="endbuttons">${learnBtn(n)}${n<16?link('lex/'+(n+1),'Следующая лекция','','btn outline'):link('tickets','Перейти к билетам','','btn outline')}</div>${connected(qs)}<div class="source">Основа — конспект, § ${n}, фото ${s.start}–${s.end}. ${button('sources','Источники','','clear')}</div></article><aside class="toc"><p class="sm">В этой лекции</p>${toc}<hr>${link('ref/eq/'+n,'Справочник','ref','local')}${n?link('lex/'+(n-1),'Предыдущая лекция','book','local'):''}${n<16?link('lex/'+(n+1),'Следующая лекция','book','local'):''}</aside></div>`
 }
 function answers(q){
+ if(currentTickets.G[q.n])return writtenTicket('G',q.n,currentTickets.G[q.n],true)+link(currentPath('G',q.n),'Открыть вопрос и отметить результат','','btn outline');
  return `<div class="prose">${q.body.map(x=>block(x)).join('')}<h2>Самопроверка</h2><p>${rich(q.test)}</p><details class="aside self"><summary>Проверить себя${I('down',16)}</summary><p>${rich(q.answer)}</p></details></div>${q.source?'<p class="source">'+q.source+'</p>':''}<section class="connected"><h3>К этому билету</h3>${q.links.map(n=>link('lex/'+n,'§ '+n+'. '+short[n],'book','local')).join('')}${P.filter(p=>p.g==q.n).map(p=>link('task/'+p.n,'Задача '+p.n+'. '+p.title,'pen','local')).join('')}</section><div id="rate${q.n}" class="rating">${rating(q.n)}</div>`
 }
 function rating(n){
@@ -556,7 +560,7 @@ function task(p){
 }
 
 function options(){
- let selected=Q.filter(q=>!S.exclude.includes(q.n)),checks=Q.map(q=>`<label class="chk"><input type="checkbox" value="${q.n}" ${selected.includes(q)?'checked':''}><span>${q.n}. ${q.title}</span></label>`).join('')
+ let selected=Q.filter(q=>!S.exclude.includes(q.n)&&(q.n!==10||S.allowExtraG10)),checks=Q.map(q=>`<label class="chk"><input type="checkbox" value="${q.n}" ${selected.includes(q)?'checked':''}><span>${q.n}. ${q.title}${q.n===10?" · доп. для потока Терёшина":""}</span></label>`).join('')
  modal('Настроить билет',`<div class="flex"><strong>Вопросов в билете</strong><div class="select"><select id="freq" aria-label="Вопросов в билете">${[1,2,3].map(n=>`<option ${n==S.freq?'selected':''}>${n}</option>`).join('')}</select>${I('down',15)}</div></div><p class="muted">Выберите темы своего потока. Вопросы идут без повторов до конца круга.</p>
  <div class="tools choice">${button('all','Все','','clear')}${button('none','Снять выбор','','clear')}${button('need','На повторение','','clear')}</div><div class="checklist">${checks}</div><div class="endbuttons options">${button('todraw','Вытянуть билет','dice','solid')}${button('optSave','Сохранить','','outline')}</div><div id="warning" role="alert"></div>`)
 }
@@ -565,10 +569,10 @@ function configure(){
  if(selected.length<freq){$('#warning').textContent='Выберите как минимум '+freq+' '+plural(freq,'тему','темы','тем')+'.';return false}
  let ex=Q.map(x=>x.n).filter(n=>!selected.includes(n))
  if(String(ex)!=String(S.exclude))S.drawn=[]
- S.freq=freq;S.exclude=ex;save();pop.close();return true
+ S.allowExtraG10=selected.includes(10);S.freq=freq;S.exclude=ex;save();pop.close();return true
 }
 function draw(){
- let bank=Q.map(q=>q.n).filter(n=>!S.exclude.includes(n)),out=[]
+ let bank=Q.map(q=>q.n).filter(n=>!S.exclude.includes(n)&&(n!==10||S.allowExtraG10)),out=[]
  if(bank.length<S.freq)return options()
  let prev=page=='draw'?rt.slice(1).map(Number):page=='q'?[arg]:[]
  for(let j=0;j<S.freq;j++){
@@ -582,17 +586,17 @@ function draw(){
  save();goto('draw/'+out.join('/'))
 }
 function search(){
- modal('Поиск по всем предметам',`<label class="field">${I('search')}<input type="search" id="query" placeholder="Тема, формула или номер параграфа" aria-label="Поиск"></label><div id="hits"></div>`,'searchpop')
+ modal('Поиск по всем предметам',`<label class="field">${I('search')}<input type="search" id="query" placeholder="Тема, формула или номер параграфа" aria-label="Поиск"></label><label class="chk"><input id="include-extra" type="checkbox">Включить дополнительные вопросы потока</label><div id="hits"></div>`,'searchpop')
  const input=$('#query')
  function update(){
   let q=norm(input.value),words=q.split(/\s+/)
-  let entries=q?globSearch.filter(e=>words.every(w=>e.index.includes(w))).sort((a,b)=>Number(b.top.includes(q))-Number(a.top.includes(q))):globSearch.filter(x=>['analysis','physics','geometry','english','session/calendar'].includes(x.u))
+  let entries=q?globSearch.filter(e=>($('#include-extra').checked||e.u!=='geometry/ticket/10')&&words.every(w=>e.index.includes(w))).sort((a,b)=>Number(b.top.includes(q))-Number(a.top.includes(q))):globSearch.filter(x=>['analysis','physics','geometry','english','session/calendar'].includes(x.u))
   $('#hits').innerHTML=(q?'':'<p class="sm">Быстрый доступ</p>')+entries.slice(0,60).map(x=>link(x.u,`<span class="meta">${esc(x.l)}</span><strong>${esc(x.d)}</strong>`,'','hit')).join('')+(entries.length?'':blank('Совпадений нет. Попробуйте часть слова.'))
  }
- input.oninput=update;input.onkeydown=e=>{if(e.key=='Enter')$('#hits a')?.click()}
+ $('#include-extra').onchange=update;input.oninput=update;input.onkeydown=e=>{if(e.key=='Enter')$('#hits a')?.click()}
  update();input.focus()
 }
-function sources(){modal('Материалы курса',`<div class="notes"><h3>Конспект</h3><p>Основа — «Аналитическая геометрия», §§ 0–16, и 76 фотографий тетради в порядке съёмки. В спорных местах раскрывайте пометки «Сверка с тетрадью». Теоремы, утверждения и упражнения пронумерованы отдельно в каждом параграфе.</p><h3>Билеты и задачи</h3><p>Пятнадцать пунктов программы первого семестра с трёх фотографий изложены по темам. В общий список включены и вопросы для отдельных потоков. В настройках билета можно выбрать свои темы. Вопросы для самопроверки и 30 задач составлены к курсу.</p><h3>Дополнения по учебнику</h3><p>Д. В. Беклемишев. <a target="_blank" rel="noopener noreferrer" href="${srcBook}">Курс аналитической геометрии и линейной алгебры</a>. М., Наука, 6-е изд., 1987.</p><p>Для билетов 6–7 использованы с. 56–70, для билета 10 — с. 91–94, для билета 11 — раздел о поверхностях второго порядка, для билетов 14–15 — с. 179–181. Ссылки относятся к этому изданию.</p><h3>Обозначения</h3><p>ОДСК — общая декартова система координат, ПДСК — прямоугольная, ОНБ — ортонормированный базис. ЛЗ и ЛНЗ обозначают линейную зависимость и независимость, ЛК — линейную комбинацию.</p><p class="meta">Формулы набраны в LaTeX и отображаются с помощью KaTeX. Щелчок по значку разворота открывает исходную запись формулы.</p></div>`)}
+function sources(){modal('Материалы курса',`<div class="notes"><h3>Конспект</h3><p>Основа — «Аналитическая геометрия», §§ 0–16, и 76 фотографий тетради в порядке съёмки. В спорных местах раскрывайте пометки «Сверка с тетрадью». Теоремы, утверждения и упражнения пронумерованы отдельно в каждом параграфе.</p><h3>Билеты и задачи</h3><p>Пятнадцать пунктов программы первого семестра с трёх фотографий изложены по темам. В общий список включены и вопросы для отдельных потоков. В настройках билета можно выбрать свои темы. Вопросы для самопроверки и 30 задач составлены к курсу.</p><h3>Дополнения по учебнику</h3><p>Д. В. Беклемишев. <button type="button" data-ticket-book="G" data-pdf-page="1">Курс аналитической геометрии и линейной алгебры · PDF</button>. СПб.: Лань, 13-е изд., 2015. Кнопки «Беклемишев · с. …» в вопросах открывают конкретную страницу этого издания. Умнов оставлен в архиве отдельно.</p><h3>Обозначения</h3><p>ОДСК — общая декартова система координат, ПДСК — прямоугольная, ОНБ — ортонормированный базис. ЛЗ и ЛНЗ обозначают линейную зависимость и независимость, ЛК — линейную комбинацию.</p><p class="meta">Формулы набраны в LaTeX и отображаются с помощью KaTeX. Щелчок по значку разворота открывает исходную запись формулы.</p></div>`)}
 function zoomFig(k,amount=1){
  let x=F[k];modal(x.title,`<div class="figureview">${diagram(k)}</div><div class="tools zoom">${ico('reduce','Уменьшить','minus')}${ico('increase','Увеличить','plus')}</div>`,'largepop');pop.dataset.factor=amount
 }
@@ -616,7 +620,7 @@ document.addEventListener('click',e=>{
   let r=pop.getBoundingClientRect()
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pop.close()
  }
- if(e.target.closest('#session'))return
+ if(e.target.closest('#session')){const b=e.target.closest('[data-act]');if(b){const [act,key]=b.dataset.act.split(':');action5(act,key,b)||extraAction(act,key,b)}return}
  if(trClick(e))return
  let a=e.target.closest('a[href^="#"]')
  if(a){
@@ -650,7 +654,7 @@ document.addEventListener('click',e=>{
  case 'todraw':if(configure())draw();break
  case 'optSave':if(configure())toast('Настройки сохранены');break
  case 'all':case 'need':case 'none':$$('.chk input').forEach(ch=>ch.checked=act=='all'||act=='need'&&S.repeat.includes(+ch.value));$('#warning').textContent=act=='need'&&!S.repeat.length?'Пока нет билетов с оценкой «Повторить».':'';break
- case 'know':case 'repeat':toggle(S[act],n);status(S[act=='know'?'repeat':'know'],n,false);save();$('#rate'+n).innerHTML=rating(n);toast('Оценка сохранена');break
+ case 'know':case 'repeat':{const g=act==='know'?3:1;window.basisTicketProgress.set('G',n,window.basisTicketProgress.get('G',n)===g?0:g)}$('#rate'+n).innerHTML=rating(n);toast('Оценка сохранена');break
  case 'random':{
  let pool=P.filter(p=>p.n!==arg||page!='task')
  if(page=='tasks'&&$('#group')?.value!=='all'){
@@ -722,7 +726,7 @@ function fitMath(){
   let sw=m.scrollWidth
   return sw>Math.max(w+4,w*1.005)&&w>20?Math.floor(parseFloat(getComputedStyle(m).fontSize)*(w-1)/sw*10)/10:0
  })
- nodes.forEach((m,i)=>{if(sizes[i])m.style.fontSize=sizes[i]+'px'})
+ nodes.forEach((m,i)=>{if(sizes[i])m.style.fontSize=Math.max(13,sizes[i])+'px'})
  for(let el of $$('#session mjx-container:not([data-zoom])')){el.dataset.zoom='';el.title='Увеличить формулу'}
 }
 window.fitBasis=fitMath
@@ -1033,7 +1037,7 @@ function enQuestion(q,i,n,draw){
  return `<section class="question" id="speaking-${i+1}"><div class="sm" lang="en">${trLabel('Question',i+1)}</div><h2 lang="en">${trText(q.title)}</h2>
  <details class="enPrompt" open><summary>Полное задание ${I('down',16)}</summary>${enPrompt(q)}</details>
  <details class="reveal"><summary><span class="btn ${draw?'solid':'soft'}">${I('eye',18)}<span class="whenclosed">Показать ответ</span><span class="whenopen">Скрыть ответ</span></span></summary>
- <div class="prose" lang="en">${body}</div>${src}</details></section>`
+ <div class="prose" lang="en">${body}</div>${q.short?'<section class="en-exam-note"><strong>На экзамене · короткий ответ</strong><p lang="en">'+trText(q.short)+'</p></section>':''}${src}</details></section>`
 }
 function enRating(n){
  return `<strong>Как прошёл ответ?</strong><div class="tools">${button('enKnow:'+n,'Знаю','check',E.know.includes(n)?'solid':'outline')}${button('enRepeat:'+n,'Повторить','reset',E.repeat.includes(n)?'solid':'outline')}</div>`
@@ -1130,7 +1134,7 @@ function enAction(act,n,b){
   toast(E.pins.includes(n)?'Добавлено в закладки':'Закладка удалена');break
  case 'enKnow':case 'enRepeat':{
   const known=act==='enKnow',a=known?E.know:E.repeat
-  toggle(a,n);status(known?E.repeat:E.know,n,false);save()
+  const g=known?3:1;window.basisTicketProgress.set('E',n,window.basisTicketProgress.get('E',n)===g?0:g)
   $('#enRate').innerHTML=enRating(n);toast(a.includes(n)?'Оценка сохранена':'Оценка снята');break}
  default:return false
  }
@@ -1204,7 +1208,7 @@ function newCourse(){
   bindFilter(list,(s,g,q)=>(g==='all'||g==='new'&&!S.read4.includes(c+s.n)||g==='ok'&&S.read4.includes(c+s.n)||g==='saved'&&S.pins.includes(c+'l'+s.n))&&norm(s.n+' '+s.title+' '+s.text).includes(q),a=>a.map(s=>bookRow(c,s)).join(''));return
  }
  if(key==='saved'){
-  let content=list.filter(s=>S.pins.includes(c+'l'+s.n)).map(s=>bookRow(c,s)).join('')+bank.filter(r=>S.pins.includes('t'+r.id)).map(r=>studyRow(r)).join('')
+  let content=bank5(c,major5(c)).filter(x=>S.pins.includes(x.uid)).map(savedTicket5).join('')+list.filter(s=>S.pins.includes(c+'l'+s.n)).map(s=>bookRow(c,s)).join('')+bank.filter(r=>S.pins.includes('t'+r.id)).map(r=>studyRow(r)).join('')
   main.innerHTML=top+pageTitle(title)+'<div class="rows catalog">'+(content||blank('В этом курсе пока нет закладок.','Открыть лекции',path('lectures')))+'</div>';return
  }
  if(['tickets','tasks','ref'].includes(key)){
@@ -1288,7 +1292,11 @@ function route(){
  if(!main.hidden)window.studyBridge.leave()
  else main.replaceChildren()
  applyFont()
- switch(page){
+ const isCurrent=['analysis','geometry'].includes(page)&&rt[1]==='ticket'&&/^\d+$/.test(rt[2]||'')
+ if(isCurrent)currentTicket(page==='geometry'?'G':'M',Number(rt[2]))
+ else if(page==='q'&&currentTickets.G[arg])currentTicket('G',arg)
+ else if(page==='work'&&/^(?:M-current|G-tickets)-\d+$/.test(rt[1]||''))currentTicket(rt[1][0],Number(rt[1].split('-')[2]))
+ else switch(page){
  case 'analysis':case 'physics':case 'geometry':case 'english':mainCourse5();break
  case 'work':work5();break
  case 'review':review5();break
@@ -1305,7 +1313,7 @@ function route(){
  case 'task':P[arg-1]?task(P[arg-1]):goto('tasks');break
  default:page='home';home5()
  }
- finish5()
+ finish5();currentBack()
  ;(main.hidden?$('#session'):main).focus({preventScroll:true});window.scrollTo(0,0)
  let hash=location.hash
  const finish=()=>{
@@ -1358,17 +1366,18 @@ function enhanceShell(){
  if(page==='task'&&P[arg-1])$('.connected')?.insertAdjacentHTML('afterbegin',link('session/study/G'+P[arg-1].g+'/tasks','Архивные задачи по теме','ref','local'))
  if(!english())$('#hdr .find')?.setAttribute('aria-label','Поиск по всем предметам')
 }
+function syncSummary(){const x=window.SYNC.status();return x.label+(x.last?' · Последняя успешная синхронизация: '+new Date(x.last).toLocaleString('ru-RU'):'')+(x.message?' · '+x.message:'')}
+window.addEventListener('basis-sync-status',()=>{const target=$('#syncPrefsStatus');if(target)target.textContent=syncSummary()});
+window.basisSyncRefresh=()=>{const y=scrollY,x=scrollX;if(document.querySelector('dialog[open]'))return;route();requestAnimationFrame(()=>scrollTo(x,y))};
 function prefs(){
- modal('Настройки и прогресс','<div class="preferences">'+button('theme4',document.documentElement.dataset.theme==='dark'?'Светлая тема':'Тёмная тема','eye')+button('dates4','Даты экзаменов','clock')+'<h3>Резервная копия</h3><p>Отметки, заметки, закладки и настройки хранятся в этом браузере. Перед переносом на другое устройство или заменой HTML сохрани их в файл.</p>'+button('out4','Сохранить прогресс','done','solid')+button('in4','Загрузить прогресс','reset','outline')+'<h3>Синхронизация</h3><p>GitHub синхронизирует оценки, заметки и ответы раздела «Сессия». Прогресс курсов, черновики и даты входят в резервную копию JSON. '+(window.SYNC.on()?'Подключено.':'Сейчас отключено.')+'</p>'+link('session/home','Открыть «Сессию» для настройки GitHub →','','quietlink')+'</div>')
-}
-window.basisDates=()=>{
- modal('Даты экзаменов','<p class="muted">По умолчанию указан план группы 5 на зиму 2026/27. Свои даты можно задать для обратного отсчёта. Этапы исходного плана останутся для справки.</p><form id="dates4">'+B4.exams.map((e,i)=>'<label>'+esc(e.t)+'<input type="date" required value="'+(S.dates4[i]||e.d)+'"></label>').join('')+'<div class="subtools"><button class="btn solid" type="submit">Сохранить</button>'+button('defaultDates','Сбросить','','outline')+'</div></form>')
- $('#dates4').onsubmit=e=>{e.preventDefault();S.dates4=$$('#dates4 input').map(x=>x.value);B4.dates(S.dates4);save();pop.close();route();toast('Даты сохранены')}
+ modal('Настройки и прогресс','<div class="preferences">'+button('theme4',document.documentElement.dataset.theme==='dark'?'Светлая тема':'Тёмная тема','eye')+button('dates4','Даты экзаменов','clock')+'<h3>Резервная копия</h3><p>Отметки, заметки, закладки и настройки хранятся в этом браузере. Перед переносом на другое устройство или заменой HTML сохрани их в файл.</p>'+button('out4','Сохранить прогресс','done','solid')+button('in4','Загрузить прогресс','reset','outline')+'<h3>Синхронизация</h3><p>GitHub объединяет отметки по билетам и задачам, оценки за экзамены, даты, закладки и черновики в выбранном приватном репозитории.</p><p aria-live="polite" id="syncPrefsStatus">'+esc(syncSummary())+'</p>'+button('syncSettings','Настроить GitHub','settings','outline')+(window.SYNC.on()?button('syncRetry','Синхронизировать сейчас','reset','soft'):'')+'</div>')
 }
 function extraAction(act,key,b){
  switch(act){
  case 'prefs':prefs();break
  case 'theme4':$('#themeBtn').click();top5(rt[1]);prefs();break
+ case 'syncSettings':pop.close();window.SYNC.open();break
+ case 'syncRetry':window.SYNC.sync();break
  case 'out4':$('#backup').click();break
  case 'in4':pop.close();$('#import').click();break
  case 'dates4':window.basisDates();break
@@ -1380,12 +1389,15 @@ function extraAction(act,key,b){
  }
  return true
 }
-window.basisSnapshot=()=>({...S,theme4:document.documentElement.dataset.theme})
-window.basisRestore=x=>{
+window.basisSnapshot=()=>{
+ const data={};for(const k of ['pins','learn','done','know','repeat','seen','freq','pos','last','font','focus','spin','drawn','exclude','english','read4','last4','dates4','drafts5'])if(Object.hasOwn(S,k))data[k]=S[k];
+ return {...data,theme4:document.documentElement.dataset.theme}
+}
+window.basisRestore=(x,opts={})=>{
  const ids=(a,min,max)=>[...new Set((Array.isArray(a)?a:[]).filter(v=>Number.isInteger(v)&&v>=min&&v<=max))]
  if(!Array.isArray(x.learn)||!Array.isArray(x.pins))throw Error('format')
- const allowed=new Set([...L.map(s=>'l'+s.n),...P.map(p=>'p'+p.n),...Q.map(q=>'q'+q.n),...dataRefs.map(d=>'b'+d.id),...B4.db.map(r=>'t'+r.id),...Object.entries(books).flatMap(([c,a])=>a.map(s=>c+'l'+s.n))])
- restore5(x);S.pins=x.pins.filter(v=>allowed.has(v))
+ const allowed=new Set([...catalogue.filter(x=>x.current).map(x=>x.uid),...L.map(s=>'l'+s.n),...P.map(p=>'p'+p.n),...Q.map(q=>'q'+q.n),...dataRefs.map(d=>'b'+d.id),...B4.db.map(r=>'t'+r.id),...Object.entries(books).flatMap(([c,a])=>a.map(s=>c+'l'+s.n))])
+ restore5(x);if(typeof x.spin==='boolean')S.spin=x.spin;else delete S.spin;S.pins=x.pins.filter(v=>allowed.has(v))
  S.learn=ids(x.learn,0,16);S.done=ids(x.done,1,30)
  for(let k of ['know','repeat','seen','exclude','drawn'])S[k]=ids(x[k],1,15)
  S.freq=[1,2,3].includes(x.freq)?x.freq:1
@@ -1397,8 +1409,8 @@ window.basisRestore=x=>{
  E.last=enIds.includes(x.english?.last)?x.english.last:null
  S.read4=Array.isArray(x.read4)?x.read4.filter(s=>typeof s==='string'&&/^[MP]\d{1,2}$/.test(s)):[]
  S.last4={};for(let c of ['M','P'])if(books[c].some(s=>s.n===x.last4?.[c]))S.last4[c]=x.last4[c]
- S.dates4=B4.exams.map((e,i)=>/^\d{4}-\d\d-\d\d$/.test(x.dates4?.[i])&&Number.isFinite(+asDate5(x.dates4[i]))?x.dates4[i]:e.d);B4.dates(S.dates4)
- if(['light','dark'].includes(x.theme4)&&x.theme4!==document.documentElement.dataset.theme)$('#themeBtn').click()
+ S.dates4=(Array.isArray(x.dates4)?x.dates4:[]).slice(0,B4.exams.length).map(d=>/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(+asDate5(d))?d:'');B4.dates(S.dates4)
+ const theme=x.theme4||(opts.merge?'light':'');if(['light','dark'].includes(theme)&&theme!==document.documentElement.dataset.theme)$('#themeBtn').click()
  save()
 }
 window.basisReload=()=>{history.replaceState(null,'','#home');route()}
@@ -3404,23 +3416,12 @@ const edition5={
    "P",
    "e20221A",
    "25",
-   "Отклонение траектории у полюса",
+   "Разные наблюдатели у поворотного стола",
    "1А",
    "Экзамен 2022",
-   "В модели без воздуха тело бросают вдоль меридиана к Северному полюсу с расстояния 50 км. Это предельная дальность при выбранной начальной скорости. Оцени боковой снос из-за вращения Земли.",
-   "Для упрощённой модели считай вертикальную составляющую угловой скорости постоянной. Определи время полёта и направление ускорения Кориолиса.",
-   [
-    [
-     "p13.pdf",
-     "Условия МФТИ · 1А",
-     1
-    ],
-    [
-     "p12.pdf",
-     "Ответы МФТИ · 2022",
-     4
-    ]
-   ]
+   "На гладком вращающемся диске без бортика лежит цветная метка, приклеенная к диску. Как выглядит её траектория для камеры на потолке и для камеры, прикреплённой к диску?",
+   "Для первой камеры метка движется по окружности; для второй она покоится. В обеих системах описана одна и та же метка.",
+   []
   ],
   [
    "P",
@@ -3536,23 +3537,12 @@ const edition5={
    "P",
    "e20221B",
    "25",
-   "Движение от Северного полюса",
+   "Струя на вращающемся подносе",
    "1Б",
    "Экзамен 2022",
-   "Тело бросают с Северного полюса на предельную для его начальной скорости дальность 30 км. Воздуха нет. Каково поперечное смещение относительно траектории в невращающейся модели?",
-   "Прими локальную вертикаль вдоль оси вращения Земли. Рассмотри, как поворачивается система отсчёта за время полёта.",
-   [
-    [
-     "p13.pdf",
-     "Условия МФТИ · 1Б",
-     2
-    ],
-    [
-     "p12.pdf",
-     "Ответы МФТИ · 2022",
-     4
-    ]
-   ]
+   "В опыте с вращающимся подносом струю фотографируют сверху. Что нужно отмечать на каждом кадре, чтобы сравнивать её форму при двух направлениях вращения?",
+   "Отметь центр, текущее направление трубки и пересечение струи с одной и той же контрольной окружностью. Сравнивай знак угла при близких модулях угловой скорости.",
+   []
   ],
   [
    "P",
@@ -3923,18 +3913,12 @@ const edition5={
    "P",
    "c20244A",
    "11,13",
-   "Возвращение в точку старта на экваторе",
+   "Наблюдатель в вагоне",
    "4А",
    "Контрольная 2024",
-   "На сферической Земле без воздуха объект стартует с экватора по касательной на восток. С какой минимальной скоростью относительно Земли он вернётся в точку старта за один виток? Круговая орбита исключается. R = 6400 км, V₁ = 7,9 км/с.",
-   "Согласуй орбитальный период с вращением Земли. По третьему закону Кеплера найди большую полуось, затем скорость в перицентре.",
-   [
-    [
-     "p4.pdf",
-     "Условия МФТИ · 4А",
-     1
-    ]
-   ]
+   "На столе вагона лежит шайба. Назови критерий инерциальности системы вагона и поясни, почему одной фотографии шайбы недостаточно.",
+   "Свободное тело в ИСО движется равномерно и прямолинейно. Для проверки нужны наблюдения во времени и учёт трения и других воздействий.",
+   []
   ],
   [
    "P",
@@ -4025,18 +4009,12 @@ const edition5={
    "P",
    "c20244B",
    "11,13",
-   "Возврат к полюсу",
+   "Вращающаяся система и работа",
    "4Б",
    "Контрольная 2024",
-   "Материальная точка стартует горизонтально с полюса сферической Земли без атмосферы. Найди минимальную скорость возврата в точку старта и высоту апогея. R = 6400 км, V₁ = 7,9 км/с.",
-   "У полюса начальная линейная скорость поверхности равна нулю. Рассмотри предельный случай орбиты, касающейся поверхности.",
-   [
-    [
-     "p4.pdf",
-     "Условия МФТИ · 4Б",
-     2
-    ]
-   ]
+   "Может ли сила Кориолиса сама по себе изменить кинетическую энергию точки относительно вращающегося диска?",
+   "Нет. Её направление перпендикулярно относительной скорости, поэтому скалярное произведение силы на эту скорость равно нулю.",
+   []
   ],
   [
    "P",
@@ -4934,10 +4912,10 @@ P:[
 const major5=c=>c==='P'||c==='M'?'current':'tickets'
 const official5=(url,title)=>`<a class="btn outline live-source" target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(title)}${I('jumpGeo',15)}</a>`
 const pdf5=(key,title,pg=1)=>official5(edition5.sources[key]+'#page='+pg,title)
-const officialProgram5=(c,n=1)=>pdf5(edition5.syllabus[c],'Программа МФТИ · PDF',c==='P'&&n>21||c==='G'&&n>7?2:1)
+const officialProgram5=(c,n=1)=>['M','G'].includes(c)?'<button type="button" class="btn outline" data-ticket-book="Programme-'+c+'" data-pdf-page="'+(currentTickets[c]?.[n]?.programPage||Number(currentTickets[c]?.[n]?.program?.split('#page=')[1])||1)+'">Программа МФТИ · PDF, без сети</button>':pdf5(edition5.syllabus[c],'Программа МФТИ · PDF',n>21?2:1)
 const choice5=()=>official5('https://mipt.ru/institute-departments/kafedra-obshchey-fiziki/question','Правила МФТИ')
 const diskLink5=(n,title)=>official5('https://disk.yandex.ru/d/SOFt0CVHCrcjhg/'+['1 Семестр',...A5.docs[n].path.split('/')].map(encodeURIComponent).join('/'),title)
-const tab5=(c,k)=>k==='tickets'&&major5(c)==='current'?(c==='M'?'Билеты из архива':'Вопросы 2022/23'):k==='tickets'&&c==='G'?'Билеты 2026/27':setTitle[k]
+const tab5=(c,k)=>k==='tickets'&&major5(c)==='current'?(c==='M'?'Билеты из архива':'Вопросы 2022/23'):k==='tickets'&&c==='G'?'Вопросы программы 2026/27':setTitle[k]
 const note5=x=>x.note?'<p class="live-note">'+esc(x.note)+'</p>':''
 function formatted5(text){
  return text.split('$').map((part,i)=>i%2?'<span class="paper-formula">'+math(part)+'</span>':esc(part)).join('')
@@ -4945,6 +4923,7 @@ function formatted5(text){
 function material26(c){
  if(c==='E')return ''
  const links=[officialProgram5(c)]
+ if(c==='G')links.push('<button type="button" class="btn outline" data-ticket-book="G" data-pdf-page="1">Беклемишев · учебник PDF</button>')
  if(c==='M')links.push(diskLink5(342,'Конспект · январь 2026'),official5('https://mipt.ru/institute-departments/kafedra-vysshey-matematiki/ekzameny','Экзамены МФТИ'))
  if(c==='P')links.push(choice5(),official5('https://mipt.ru/institute-departments/kafedra-obshchey-fiziki/1-semestr/exams','Архив кафедры'))
  const half=c==='P'?fold5('Полусеместровые контрольные МФТИ · 2021–2025','<div class="b-docs">'+[3,4,5,7,8].map((v,i)=>pdf5('p'+v+'.pdf','Осень '+(2025-i))).join('')+pdf5('p6.pdf','Ответы · 2021–2023')+'</div>'):''
@@ -4953,13 +4932,24 @@ function material26(c){
 function add26(){
  for(const c of ['M','P','G']){
   syllabi5[c].forEach(([title,prompt,topics,note],i)=>{
-   const n=i+1,q=c==='G'&&Q[i]
-   reg(c,major5(c),n,title,(c==='P'?'Вопрос ':c==='M'?'Пункт ':'Билет ')+n,(topics||[n]).map(t=>c+t),{current:true,prompt,note,search:[prompt,note,q?.title,q?.question].join(' '),...(q?{url:'q/'+n}:{})})
+   const n=i+1,q=c==='G'&&Q[i],d=currentTickets[c]?.[n],extra=!!d?.extra||(c==='G'&&n===10)
+   if(c==='M'&&currentTickets.M?.[n]){const canonical=currentTickets.M[n];title=canonical.title;prompt=canonical.prompt;note=canonical.streamNote||''}
+   reg(c,major5(c),n,d?.title||title,(c==='M'?'Пункт ':'Вопрос ')+n,(topics||[n]).map(t=>c+t),{current:true,extra,prompt:d?.prompt||prompt,note:extra?'Доп. для потока Д. А. Терёшина':note,search:[d?.prompt||prompt,note,q?.title,q?.question,extra?'дополнительно Терёшин':''].join(' '),...(['M','G'].includes(c)?{url:currentPath(c,n)}:{})})
   })
  }
- for(const [c,id,ids,title,label,group,statement,hint,sources] of edition5.papers){
+ const verifiedM=JSON.parse(document.getElementById('basis-analysis-papers')?.textContent||'null')
+ const papers=Array.isArray(verifiedM)&&verifiedM.length?[...verifiedM,...edition5.papers.filter(r=>r[0]!=='M')]:edition5.papers
+ for(const [c,id,ids,title,label,group,statement0,hint0,sources,graph] of papers){
+  const verified=c==='P'?physPapers41[id]:null,statement=verified?.statement||statement0,hint=verified?.hint||hint0
+  if(c==='P'&&physPapers41[id]?.replace){
+   const key='neutral-'+id
+   reg(c,'tasks',key,title,'Тренировочная',ids.split(',').map(n=>c+n),{paper:true,paperKey:id,group:'Тренировочные · самостоятельные',statement,hint,sources:[],search:'Тренировочная '+statement})
+   // Keep links to saved positions working, but do not assign their former grades/drafts to different questions.
+   byId5[c+'-tasks-'+id]=byId5[c+'-tasks-'+key]
+   continue
+  }
   const duplicate=c==='M'&&id==='41v6'
-  reg(c,'tasks',id,title,label,ids.split(',').map(n=>c+n),{paper:true,group,statement,hint,sources,duplicate,second:duplicate?'Также встречается в варианте 21, № 7 за 2022/23 год.':'',search:group+' '+statement+(duplicate?' 2023 21 7':'')})
+  reg(c,'tasks',id,title,label,ids.split(',').map(n=>c+n),{paper:true,group:c==='P'&&/^e202[23]/.test(id)?'Экзаменационная контрольная '+id.slice(1,5):group,statement,hint,sources,graph,duplicate,second:duplicate?'Также встречается в варианте 21, № 7 за 2022/23 год.':'',search:group+' '+statement+(duplicate?' 2023 21 7':'')})
  }
 }
 function currentG5(i){
@@ -4967,7 +4957,7 @@ function currentG5(i){
  return '<section class="current-g"><strong>МФТИ · 2026/27</strong><p>'+esc(x.prompt)+'</p>'+note5(x)+officialProgram5('G',i)+'</section>'
 }
 function physicsVariants5(){
- return [['Экзамены','exam',[2025,2024,2023,2022]],['Контрольные','test',[2025,2024,2023,2022,2021]]].map(([title,id,years])=>'<h3>'+title+'</h3><div class="v5-list">'+years.map(y=>'<div><b>'+y+'</b>'+['A','B'].map(a=>link('physics/tasks/'+id+y+a,'Вариант '+(a==='A'?'А':'Б'),'','b-text')).join('')+'</div>').join('')+'</div>').join('')
+ return [['Письменные экзамены','exam',[2025,2024]],['Экзаменационные контрольные','exam',[2023,2022]],['Контрольные','test',[2025,2024,2023,2022,2021]]].map(([title,id,years])=>'<h3>'+title+'</h3><div class="v5-list">'+years.map(y=>'<div><b>'+y+'</b>'+['A','B'].map(a=>link('physics/tasks/'+id+y+a,'Вариант '+(a==='A'?'А':'Б'),'','b-text')).join('')+'</div>').join('')+'</div>').join('')
 }
 window.physicsVariants5=physicsVariants5
 window.sources26=()=>'<h3>Программы ФАКТ · осень 2026/27</h3><p>В карточках даны учебные формулировки и подсказки Basis. Точные требования и условия открываются на сайтах кафедр. Пары для репетиции матанализа составляются случайно. Фотография 20 билетов хранится отдельно в архиве.</p><div class="b-docs">'+['M','P','G'].map(c=>pdf5(edition5.syllabus[c],course5[c].short)).join('')+'</div><p>21 декабря 2026 года сверены названия и пути 437 файлов первого семестра Диска ФАКИ. У 83 документов страницы включены в сайт, 354 открываются по ссылке. Содержимое проверялось выборочно.</p><div class="b-docs">'+official5('https://disk.yandex.ru/d/SOFt0CVHCrcjhg/1%20Семестр','Диск ФАКИ')+official5('https://mipt.ru/institute-departments/kafedra-vysshey-matematiki/ekzameny','Кафедра высшей математики')+official5('https://mipt.ru/institute-departments/kafedra-obshchey-fiziki/1-semestr/exams','Кафедра общей физики')+'</div>'
@@ -4989,10 +4979,15 @@ const reg=(c,kind,id,title,label,topics=[],extra={})=>{
  const uid=c+'-'+kind+'-'+id
  const item={uid,c,kind,id,title,label,topics,...extra}
  item.url=extra.url||'work/'+uid
- item.search=norm([title,label,...(c==="P"&&item.current?[tickets41[id].prompt,...tickets41[id].steps]:[]),extra.search,...topics.map(k=>topic5(k)?.title)].join(' '))
+ item.search=norm([title,label,...(item.current?(currentTickets[c]?.[id]?.steps||[]):[]),...(c==="P"&&item.current?[tickets41[id].prompt,...tickets41[id].steps]:[]),extra.search,...topics.map(k=>topic5(k)?.title)].join(' '))
  byId5[uid]=item;catalogue.push(item)
 }
 const bank5=(c,kind)=>catalogue.filter(x=>x.c===c&&x.kind===kind)
+// Browsing and search retain optional material; only compulsory practice uses this filter.
+const required5=x=>!!x&&!x.extra&&!x.streamOptional&&!(x.c==='G'&&(x.current&&+x.id===10||x.kind==='tasks'&&x.topics?.length&&x.topics.every(t=>t==='G10')))
+const requiredBank5=(c,kind)=>bank5(c,kind).filter(required5)
+const optionalLine5=s=>/^\s*(?:доп\.|дополнительн(?:о|ый материал)\s*:)/iu.test(String(s||''))
+
 const sets5={M:['current','tasks','tickets','program','topics','qa'],P:['current','tasks','tickets','choice','topics','qa'],G:['tickets','tasks','consult','topics','qa'],E:['tickets','questions']}
 const setTitle={current:'Программа 2026/27',tickets:'Билеты',tasks:'Задачи',program:'План 2022/23',choice:'По выбору',topics:'Темы',qa:'Самопроверка',consult:'Консультация',questions:'Вопросы'}
 const isTask=x=>x.kind==='tasks'
@@ -5010,6 +5005,7 @@ for(const [key,title] of Object.entries(A5.extras))prog5.set(key,{key,title,topi
 const photo5={
  6:'Свойства бесконечно малых последовательностей. Арифметические операции со сходящимися последовательностями.',
  7:'Определение непрерывности функции в точке. Свойства функций, непрерывных в точке. Непрерывность сложной функции. Для всех, кроме потока А. Л. Лукашова, также переход к пределу под знаком непрерывной функции.',
+ 19:'Выпуклость и точки перегиба. Необходимые и достаточные условия выпуклости.',
  16:'Производная функции в точке. Односторонние производные. Дифференцируемость функции в точке. Связь понятий непрерывности и дифференцируемости. Геометрический смысл производной и дифференциала.'
 }
 for(const [i,[a,b,q1,q2]] of A5.pairs.entries())
@@ -5021,20 +5017,36 @@ for(const {key,title,topics,extra} of [...prog5.values()].sort((a,b)=>+a.key.sli
 }
 add26()
 for(const [i,[n,t,moved]] of choiceSource.entries())reg('P','choice',i+1,t,(i<30?'Теория '+(i+1):'Эксперимент '+(i-29)),['P'+n],{moved,doc:180,pg:i>=38?2:1,group:i<30?'Теория':'Эксперимент'})
-for(const [i,[n,t]] of consultSource.entries())reg('G','consult',i+1,t,'Вопрос '+(i+1),i===8?['G6','G7']:['G'+n],{doc:212})
+const consultations=@@consult@@
+for(const v of consultations)reg('G','consult',v.id,v.title,'Вопрос '+v.id,v.id===9?['G6','G7']:['G'+v.ticket],{doc:212,consult:v,search:v.answer})
 const sectionMap=[1,2,2,2,2,3,3,3,4,5,5,5,5,8,8,9,9,10,10,11,11,11,12,12,12,13,14,6,7,7,0]
 for(const p of Object.values(B4.phys.problems).sort((a,b)=>b.id.slice(0,4).localeCompare(a.id.slice(0,4))||a.id[6].localeCompare(b.id[6])||a.id.localeCompare(b.id))){
- const group=p.id.startsWith('2019')?'Экзамен 2019':'Контрольная '+p.id.slice(0,4)
+ const group=p.id.startsWith('2019')?'Экзаменационная контрольная 2019':'Контрольная '+p.id.slice(0,4)
  reg('P','tasks',p.id,plain5(p.cond),p.id.slice(0,4)+' · '+p.id[5]+(p.id[6]==='A'?'А':'Б'),sectionMap.flatMap((v,i)=>'S'+v===p.topic?['P'+(i+1)]:[]),{p,group,search:p.src+' '+B4.phys.sections.find(s=>s.id===p.topic).title})
 }
-for(const [i,g] of A5.geom.entries())reg('G','tasks','a'+(i+1),g.title,'Архив № '+(i+1),[g.topic],{g,second:g.q,search:g.q,group:'Из билетов'})
-for(const p of P)reg('G','tasks','b'+p.n,p.title,'Basis № '+p.n,['G'+p.g],{base:p,url:'task/'+p.n,search:p.prompt,group:'С проверкой ответа'})
+for(const [i,g] of A5.geom.entries())reg('G','tasks','a'+(i+1),g.title,'Архив № '+(i+1),[g.topic],{g,second:g.q,search:g.q,group:'Архивные примеры · происхождение не подтверждено'})
+for(const p of P)reg('G','tasks','b'+p.n,p.title,'Basis № '+p.n,['G'+p.g],{base:p,url:'task/'+p.n,search:p.prompt,group:'Тренировочные · с проверкой ответа'})
 for(const [id,[doc,pg,num,title,ans]] of Object.entries(A5.practice))reg('P','tasks','s'+id,title,'Семинар '+num,[id],{doc,pg,ans,group:'Семинары'})
 for(const r of B4.db){
  reg(r.subject,'topics',r.n,r.title,'Тема '+r.n,[r.id],{url:'session/study/'+r.id+'/notes',search:r.memory})
  for(const kind of ['tasks','qa']){
   const t=kind==='tasks'
-  for(const [i,[text,ans]] of r[kind].entries())reg(r.subject,kind,r.n+'-'+(i+1),text,(t?'Задача ':'Вопрос ')+r.n+'.'+(i+1),[r.id],{ans,group:t?'По темам':'Устные вопросы',review:(t?'t':'q')+i})
+  for(const [i,[text,ans]] of r[kind].entries()){
+   const streamOptional=r.subject==='G'&&(r.n===10||optionalLine5(text)||(t&&((r.n===7&&i===2)||(r.n===11&&i===0))));
+   reg(r.subject,kind,r.n+'-'+(i+1),(streamOptional&&!optionalLine5(text)?'Доп. ':'')+text,(t?'Задача ':'Вопрос ')+r.n+'.'+(i+1),[r.id],{ans,streamOptional,group:t?(['G','M'].includes(r.subject)?'Тренировочные · по темам':'По темам'):'Устные вопросы',review:(t?'t':'q')+i})
+  }
+ }
+}
+// Old thematic links and their grades keep their own IDs. Programme cards point to the actual answer.
+for(const c of ['M','G','P'])for(const [id,d] of Object.entries(currentTickets[c])){
+ const ticket=byId5[c+'-'+major5(c)+'-'+id]
+ for(const [i,[q,a]] of d.qa.entries()){
+  if(bank5(c,'qa').some(x=>norm(x.title)===norm(q)))continue
+  reg(c,'qa','oral-'+id+'-'+i,q,'Вопрос '+id+' · '+(i+1),ticket.topics,{canonical:ticket,ans:a,group:'Самопроверка по программе',streamOptional:ticket.extra||optionalLine5(q),search:a})
+ }
+ for(const line of d.body.filter(l=>l.startsWith('?Тренировочная')&&l.includes('Кудрявцев'))){
+  const [q,a]=line.slice(1).split('|')
+  reg(c,'tasks','kud-'+id,d.title,'Практика '+id,ticket.topics,{canonical:ticket,statement:q,ans:a,group:'Кудрявцев · тренировочные',search:q})
  }
 }
 for(const c of EN){
@@ -5042,7 +5054,27 @@ for(const c of EN){
  for(const [i,q] of c.questions.entries())reg('E','questions',c.n+'-'+i,q.title,'Билет '+c.n+' · Вопрос '+(i+1),[],{url:'english/'+c.n+'/'+(i+1),en:c.n,second:q.prompt,search:enQuestionText(q)})
 }
 const progress5=()=>B4.progress()
+// The numbered routes are presentation; the durable key names the topic.
+const ticketCodec=window.BasisSyncRecords;
+window.basisTicketProgress={
+ stable:ticketCodec.stable,
+ get(c,n){
+  const key=ticketCodec.stable(c,n);if(!key)return 0;
+  const e=progress5().ext||{};
+  if(ticketCodec.isGrade(e[key]))return e[key];
+  const legacy=e['b5:'+c+'-'+major5(c)+'-'+n];
+  if(ticketCodec.isGrade(legacy))return legacy;
+  const t=c==='G'?S:c==='E'?E:null;return t?.know.includes(+n)?3:t?.repeat.includes(+n)?1:0;
+ },
+ set(c,n,g){
+  const key=ticketCodec.stable(c,n);if(!key||!ticketCodec.isGrade(g))return false;
+  const st=progress5();st.ext??={};st.ext[key]=g;delete st.ext['b5:'+c+'-'+major5(c)+'-'+n];
+  const t=c==='G'?S:c==='E'?E:null;if(t){status(t.know,+n,g===3);status(t.repeat,+n,g===1||g===2);save()}
+  B4.persist();window.dispatchEvent(new CustomEvent('basis-ticket-grade',{detail:{course:c,number:+n,grade:g}}));return true;
+ }
+};
 function grade5(item){
+ if(item.current||item.c==='E'&&item.kind==='tickets')return window.basisTicketProgress.get(item.c,item.id);
  const s=progress5(),{c,kind,id,uid,base,topics,review,p}=item
  if(kind==='topics')return s.progress[topics[0]]===3?3:s.progress[topics[0]]?2:0
  if(c==='E'||c==='G'&&kind==='tickets'){
@@ -5057,6 +5089,7 @@ function grade5(item){
 const done5=x=>grade5(x)===3
 const weak5=x=>[1,2].includes(grade5(x))&&x.kind!=='topics'&&!x.en
 function rate5(x,g){
+ if(x.current||x.c==='E'&&x.kind==='tickets')return window.basisTicketProgress.set(x.c,x.id,g);
  const s=progress5()
  if(x.review){
   const r=s.review[x.topics[0]]??={}
@@ -5067,12 +5100,13 @@ function rate5(x,g){
  else delete s.ext[k]
  B4.persist()
 }
-const mainCounts=c=>[bank5(c,major5(c)),bank5(c,c==='E'?'questions':'tasks')]
+const mainCounts=c=>[bank5(c,major5(c)).filter(x=>!x.extra),bank5(c,c==='E'?'questions':'tasks')]
 const primary5=c=>mainCounts(c)[0].concat(c==='E'?[]:mainCounts(c)[1])
 const coursePath=(c,key=major5(c))=>course5[c].url+(key===major5(c)?'':'/'+key)
 const progressBar5=(v,n)=>`<div class="b-track" role="progressbar" aria-label="Выполнено" aria-valuemin="0" aria-valuenow="${v}" aria-valuemax="${n}"><i style="width:${n?100*v/n:0}%"></i></div>`
 for(const [i,d] of demonstrations5.entries())addEntry('physics/read/'+(i+1),'Модель · Физика § '+(i+1),d[0],d[5])
-for(const x of catalogue)if(x.url.startsWith('work/'))addEntry(x.url,course5[x.c].short+' · '+x.label,x.title,x.prompt||x.statement||x.second||'')
+for(const x of catalogue)if(x.url.startsWith('work/'))addEntry(x.url,course5[x.c].short+' · '+x.label,x.title,[x.prompt,x.statement,x.second,x.label,x.group,x.current?currentTickets[x.c][x.id].body.join(' '):'',x.canonical?x.ans:'',x.consult?.answer].join(' '))
+for(const c of ['M','G'])for(const [n,d] of Object.entries(currentTickets[c]))addEntry(currentPath(c,+n),course5[c].short+' · Вопрос '+n+(d.extra||c==='G'&&+n===10?' · Доп. для Терёшина':''),d.title,[d.prompt,...d.steps,...d.short,...d.body,...d.qa.flat()].join(' '))
 for(const c of courses5)addEntry(course5[c].url,'Предмет',course5[c].title,'Билеты Задачи')
 S.drafts5??={}
 function restore5(x){
@@ -5081,7 +5115,7 @@ function restore5(x){
 }
 
 window.chooseTicket5=(sub,weak)=>{
- const pool=catalogue.filter(x=>x.current&&x.c!=='E'&&(sub==='all'||x.c===sub)&&(!weak||!done5(x)))
+ const pool=catalogue.filter(x=>required5(x)&&x.current&&x.c!=='E'&&(sub==='all'||x.c===sub)&&(!weak||!done5(x)))
  const x=pool[Math.floor(Math.random()*pool.length)]
  if(x?.c!=='M')return x
  const other=bank5('M','current').filter(y=>y!==x&&(!weak||!done5(y)))
@@ -5126,103 +5160,8 @@ function art5(c){
  return `<svg class="b-art" viewBox="0 0 180 145" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 25h9m-4.5-4.5v9m125 84h12m-6-6v12" opacity=".6" stroke-width="1.4"/>${graphics[c]}</svg>`
 }
 
-const dayKey5=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())
-const asDate5=k=>new Date(k+'T12:00:00')
-const shift5=(date,n)=>{const d=asDate5(date);d.setDate(d.getDate()+n);return dayKey5(d)}
-const dist5=(a,b)=>Math.round((asDate5(b)-asDate5(a))/86400000)
-const fmtDay5=(date,ops={day:'numeric',month:'long'})=>asDate5(date).toLocaleDateString('ru-RU',ops)
-const today5=()=>dayKey5(new Date())
-const exams5=()=>B4.exams.map((x,i)=>({...x,d:S.dates4[i]||x.d,custom:S.dates4[i]&&S.dates4[i]!==x.d,i})).sort((x,y)=>x.d.localeCompare(y.d))
-const soon5=k=>exams5().find(x=>x.d>=k)
-const written5=x=>x.t.startsWith('Письменный')
-const dayFormat5=x=>written5(x)?'Письменный':'Устный'
-const daysLeft5=n=>n===0?'Сегодня':n===1?'Завтра':n<0?'Прошёл':'Через '+n+' '+plural(n,'день','дня','дней')
-const credit5=(row,k)=>progress5().ext?.['day:'+k+':'+row.id]??(row.pool?row.pool.every(done5):row.x?done5(row.x):false)
-const dayRoute5=k=>k===today5()?'home':'home/'+k
-let visibleDate5,dayRows5=[]
-function daily5(k){
- const exam=soon5(k),steps=[],i=Math.abs(dist5('2026-12-02',k))
- const custom=exams5().some(x=>x.custom)
- const stage=!custom&&B4.plan.find(p=>p.from<=k&&k<=p.to)
- const push=(id,url,kind,title,mins,x)=>steps.push({id,url,kind,title,mins,x})
- const item=(x,title,mins=20,kind)=>push(x.uid,x.url,kind||(isTask(x)?'Практика':x.kind==='topics'?'Теория':'Устный ответ'),title||x.title,mins,x)
- const record=id=>byId5[id]
- const getItem=(c,type,j)=>{const a=bank5(c,type);return a[j%a.length]}
- const drill=(c,type,j,minutes)=>{const x=getItem(c,type,j);item(x,x.label+' · '+(x.topics.length?topic5(x.topics[0]).title:x.title),minutes)}
- if(stage?.title==='Отдых')return []
- if(k==='2026-12-21'&&stage){
-  push('S12','session/phys/S12','Теория','Неинерциальные системы отсчёта',20)
-  item(record('P-tasks-2017-4A'),'Точки Лагранжа',25)
-  item(record('P-tasks-2019-5A'),'Упругие деформации резинового шнура',20)
- }else if(exam?.d===k){
-  for(const x of exams5().filter(x=>x.d===k))push('warm'+x.i,coursePath(x.s,written5(x)?'tasks':major5(x.s)),'Перед экзаменом','Повторить сложные вопросы · '+course5[x.s].short,15)
-  push('weak','review','Повторение','Проверить себя без подсказок',10)
- }else if(stage?.t?.length&&stage.t.length<4){
-  const s=B4.phys.sections.find(x=>x.id===stage.t[0])
-  push(s.id,'session/phys/'+s.id,'Теория',s.title,25)
-  if(stage.t[1])push(stage.t[1],'session/phys/'+stage.t[1],'Теория',B4.phys.sections.find(x=>x.id===stage.t[1]).title,20)
-  const pool=s.problems.length?s.problems:['2017-1A','2018-2A']
-  for(const id of pool.slice(0,3-steps.length))item(record('P-tasks-'+id),'Задача '+id+' · '+topic5(record('P-tasks-'+id).topics[0]).title,20)
-  if(steps.length<3)drill('P','current',Math.max(0,sectionMap.indexOf(s.n)),10)
- }else if(stage&&k==='2026-12-23'){
-  for(const id of ['2019-4A','2019-2B','2017-4B'])item(record('P-tasks-'+id),'Задача '+id+' · '+B4.phys.sections.find(s=>s.id===record('P-tasks-'+id).p.topic).title,20)
- }else if(stage&&k==='2026-12-24'){
-  push('variant','physics/tasks/exam2025','Практика','Решить вариант А по механике · 2025',90)
-  push('review','review','Повторение','Разобрать задачи, которые не получились',20)
-  push('last','session/cards/P/defs','Самопроверка','Повторить определения по механике',10)
- }else if(stage&&k==='2026-12-30'){
-  item(record('G-tickets-1'));item(record('G-tickets-2'))
-  item(record('G-tasks-b1'),'Проверить линейную зависимость векторов',15)
- }else if(stage&&exam&&!written5(exam)&&['2026-12-26','2027-01-10','2027-01-14','2027-01-17'].includes(stage.from)){
-  const c=exam.s,day=dist5(stage.from,k)
-  const range=({'2026-12-26':[[1,10],[11,20],[21,29]],'2027-01-10':[[1,5],[6,9],[10,13]],'2027-01-14':[[3,5],[6,8],[9,10]],'2027-01-17':[[11,13],[14,15]]})[stage.from][day]
-  const half=Math.floor((range[0]+range[1])/2)
-  function batch(a,b){
-   const pool=bank5(c,major5(c)).filter(x=>x.id>=a&&x.id<=b)
-   if(pool.length===1)return item(pool[0],pool[0].label+' · '+pool[0].title,20)
-   const title=course5[c].short+' · '+(c==='P'?'вопросы':c==='M'?'пункты':'билеты')+' № '+a+'–'+b
-   steps.push({id:c+a+'-'+b,url:course5[c].url+'/'+major5(c)+'/'+a+'-'+b,kind:'Устный ответ',title,mins:10*pool.length,pool})
-  }
-  batch(range[0],half);batch(half+1,range[1])
-  if(c==='P')push('choose','physics/choice','Устный ответ','Подготовить вопрос по выбору',15)
-  else if(c==='G'){
-   const x=bank5('G','tasks').find(x=>x.topics.some(t=>+t.slice(1)>=range[0]&&+t.slice(1)<=range[1]))
-   if(x)item(x,x.label+' · '+x.title,25)
-  }else push('trialM','session/exam/M','Самопроверка','Ответить на случайный билет с таймером',10)
- }else if(exam&&written5(exam)){
-  const c=exam.s
-  const range=stage?.r?.[c]||[1,c==='M'?13:31]
-  const n=range[0]+(stage?Math.floor(dist5(stage.from,k)*(range[1]-range[0]+1)/(dist5(stage.from,stage.to)+1)):i%(range[1]-range[0]+1))
-  item(record(c+'-topics-'+n))
-  if(c==='P'&&!stage){
-   drill(c,'tasks',i%12,25);drill(c,'tasks',(i+1)%12,25)
-  }else{
-   const past=c==='M'&&bank5(c,'tasks').find(x=>x.paper&&x.topics.includes(c+n)&&!done5(x))
-   if(past)item(past,past.group+' · '+past.title,25)
-   for(const v of (past?[1]:[1,2]))item(record(c+'-tasks-'+n+'-'+v),'Задача '+n+'.'+v+' · '+topic5(c+n).title,20)
-  }
- }else if(exam){
-  const c=exam.s
-  const n=stage?.r?.[c]?.[0]||1
-  const offset=stage?dist5(stage.from,k):i
-  const j=c==='G'?n-1+offset*3:c==='M'?offset*5:offset*10
-  drill(c,major5(c),j,20)
-  if(c==='G'){
-   const topic=getItem(c,major5(c),j).topics[0]
-   const x=bank5('G','tasks').find(x=>x.topics.includes(topic))||getItem(c,'tasks',j)
-   item(x,x.label+' · '+x.title,25)
-  }else drill(c,major5(c),j+1,20)
-  if(c==='P')push('choose','physics/choice','Устный ответ','Подготовить вопрос по выбору',15)
-  else push('trial'+c,'session/exam/'+c,'Самопроверка','Ответить на случайный билет с таймером',10)
- }else{
-  const c=courses5[i%4]
-  drill(c,major5(c),i,20)
-  if(c!=='E')drill(c,'tasks',i,20)
-  else drill('E','tickets',i+1,20)
-  push('weak','review','Повторение','Проверить сложные вопросы',15)
- }
- return steps
-}
+// One local-calendar model for the home page, session, dates, results and planner.
+@@planner@@
 const courseCards5=()=>courses5.map(c=>{
  const {url,short}=course5[c],[tickets,tasks]=mainCounts(c),all=primary5(c),n=all.filter(done5).length
  const first=tickets.length+' '+(c==='P'?'вопросов':c==='M'?'пунктов':plural(tickets.length,'билет','билета','билетов'))
@@ -5231,79 +5170,125 @@ const courseCards5=()=>courses5.map(c=>{
  <div class="b-course-body"><h3>${link(url,short)}</h3><div class="b-bits">${link(url,first)}<b>·</b>${link(coursePath(c,c==='E'?'questions':'tasks'),second)}</div>
  <div class="b-meter">${progressBar5(n,all.length)}<span title="Освоено ${n} из ${all.length}">${Math.round(100*n/all.length)}%</span></div></div></article>`
 }).join('')
-function countdown5(){
- const e=soon5(today5())
- if(!e)return `<aside class="b-exam">${ring5}<div>Расписание</div><h2>Свободный план</h2><p>Даты экзаменов прошли</p>${button('dates4','Задать даты','cal','soft')}</aside>`
- const d=dist5(today5(),e.d)
- return `<aside class="b-exam">${ring5}
- <div class="b-inside"><span class="b-caption">${I('cal',18)}Ближайший экзамен</span>
- <h2>${course5[e.s].short}</h2><p>${dayFormat5(e)} · ${fmtDay5(e.d)}</p>
- <strong class="b-days">${I('clock',17)}${daysLeft5(d)}</strong>
- ${link(coursePath(e.s,written5(e)?'tasks':major5(e.s)),(written5(e)?'К задачам':e.s==='E'?'К билетам':'К программе')+I('arrow',17),'','btn')}</div></aside>`
+// Subject practice reads the same current ticket record as the full ticket reader.
+// Keep flashcard checks distinct from full-ticket self assessment and formal exam marks.
+let drillMemo5={}
+const drillBank5=c=>{
+ if(c==='E')return EN.map(e=>({id:e.n,prompt:e.questions.map(q=>q.prompt).join(' · '),title:e.topics.join(' · '),short:e.questions.flatMap(q=>q.answer),qa:e.questions.map(q=>[q.prompt,q.answer.join(' ')]),url:'english/'+e.n}))
+ return Object.entries(currentTickets[c]||{}).flatMap(([id,x])=>{
+  const item=byId5[c+'-'+major5(c)+'-'+id]
+  if(!required5(item))return []
+  const parts=(x.parts||[]).filter(v=>Array.isArray(v)&&!optionalLine5(v[0])),prompt=parts.length&&(x.parts||[]).some(v=>optionalLine5(v[0]))?parts.map(v=>v[0]).join(' '):x.prompt
+  return [{...x,id:+id,prompt,parts,qa:(x.qa||[]).filter(row=>!optionalLine5(row[0])),short:(x.short||[]).filter(line=>!optionalLine5(line)),url:item.url}]
+ })
 }
-function planBody5(){
- const k=visibleDate5,rows=dayRows5
- const left=rows.filter(row=>!credit5(row,k)),n=rows.length-left.length
- const when=dist5(today5(),k)
- const day=({0:'Сегодня',1:'Завтра','-1':'Вчера'})[when]||fmtDay5(k,{weekday:'long'})
- return `<div class="b-daytop"><h2>${day[0].toUpperCase()+day.slice(1)}, ${fmtDay5(k)}</h2><div>${when?button('now5','Сегодня','','clear'):''}${ico('shift5:-1','Предыдущий день','prev')+ico('shift5:1','Следующий день','next')}</div></div>
- <div class="b-steps">${rows.map((row,i)=>`<div class="b-step ${credit5(row,k)?'checked':''}">
- <button data-act="credit5:${i}" role="checkbox" aria-checked="${!!credit5(row,k)}" aria-label="Выполнено · ${esc(row.title)}">${I('check',15)}</button>
- <a href="#${row.url}"><span>${esc(row.title)}</span><small>${row.kind} · ${row.mins} мин</small>${I('next',17)}</a></div>`).join('')||'<p>День отдыха. Вернуться к занятиям можно через раздел «Предметы».</p>'}</div>
- <div class="b-start">${left.length?link(left[0].url,(n?'Продолжить':'Начать занятие')+I('arrow',18),'','btn solid'):button('shift5:1','Следующий день','next','solid')}${rows.length?`<div class="b-score"><span aria-live="polite">${n===rows.length?'Всё готово':'Готово '+n+' из '+rows.length}</span>${progressBar5(n,rows.length)}</div>`:''}</div>`
+function drillView5(kind,c,type){
+ if(!course5[c])c=course5[progress5().subject]?progress5().subject:'M'
+ const memo=drillMemo5[kind+c]??={weak:false,type:kind==='cards'?(type||'qa'):'oral',record:null},isCards=kind==='cards'
+ if(isCards&&['qa','defs',...(c==='E'?[]:['tasks'])].includes(type)&&type!==memo.type){memo.type=type;memo.initial=false;memo.visited=new Set()}
+ const bank=drillBank5(c),ext=progress5().ext||{},state=()=>memo.record
+ const shownGrade=r=>window.basisTicketProgress?.get?.(c,r.id)??grade5(byId5[c+'-'+major5(c)+'-'+r.id])
+ const asCard=(r,q,a,key)=>{const s=String(q);let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return {r,q,a,key:(window.basisTicketProgress?.stable?.(c,r.id)||String(r.id))+'-'+(h>>>0).toString(36)}}
+ function pool(all=false){
+  if(!isCards)return bank.map(r=>({r,key:r.id})).filter(o=>all||!memo.weak||shownGrade(o.r)!==3)
+  const p=memo.type==='tasks'?(c==='E'?[]:requiredBank5(c,'tasks')).map(x=>({r:{id:x.id,url:x.url,title:x.title},q:x.statement||x.g?.q||x.base?.prompt||x.title,a:null,key:'task-'+x.uid})):
+   bank.flatMap(r=>memo.type==='defs'?[asCard(r,r.prompt,null,r.id+'-summary')]:r.qa.map(([q,a],i)=>asCard(r,q,a,r.id+'-'+i)))
+  return !all&&memo.weak?p.filter(o=>ext['card:'+c+'-'+o.key]!==true):p
+ }
+ function choose(){
+  const p=pool(),others=p.filter(o=>o.key!==state()?.key)
+  memo.visited??=new Set()
+  let work=p.filter(o=>!memo.visited.has(o.key))
+  if(!work.length){memo.visited.clear();work=others.length?others:p}
+  memo.record=work[Math.floor(Math.random()*work.length)]||null;memo.revealed=false;if(state())memo.visited.add(state().key)
+  if(c==='M'&&!isCards&&state()){
+   const other=p.filter(o=>o.r.id!==state().r.id);memo.pair=other[Math.floor(Math.random()*other.length)]?.r
+  }else memo.pair=null
+  if(c==='G'&&!isCards&&state()){
+   const tasks=requiredBank5('G','tasks').filter(x=>x.g),topic=byId5['G-'+major5('G')+'-'+state().r.id]?.topics||[]
+   const candidates=tasks.filter(x=>x.topics.some(t=>topic.includes(t)));const list=candidates.length?candidates:tasks
+   memo.problem=list[Math.floor(Math.random()*list.length)]||null
+  }else memo.problem=null
+  memo.remaining=600;memo.end=0;stopClock5()
+ }
+ if(!memo.initial){choose();memo.initial=true}
+ const summary=r=>r.short.map(line=>{
+  const v=String(line);if(v.startsWith('='))return '<div class="pt-eq"><div class="mathscroll">'+math(v.slice(1),true)+'</div></div>'
+  const cut=v.indexOf('::');return cut<0?'<p>'+formatted5(v)+'</p>':'<p><strong>'+formatted5(v.slice(0,cut))+'</strong> · '+formatted5(v.slice(cut+2))+'</p>'
+ }).join('')
+ function draw(){
+  const o=state(),r=o?.r,area=$('#main');$('#session').dataset.view=kind
+  const total=pool(true),learned=total.filter(v=>isCards?ext['card:'+c+'-'+v.key]===true:shownGrade(v.r)===3).length
+  const counter='<div class="drill-total"><span>'+(isCards?'Знаю карточек':'Освоено вопросов')+' · '+learned+' из '+total.length+'</span>'+progressBar5(learned,total.length)+'</div>'
+  const label=isCards?'Карточки':'Экзамен',activeSubjects=courses5.filter(k=>k!=='E'||EN.length)
+  const controls='<div class="bp-drillopts"><label>Предмет<select id="bp-drill-course">'+activeSubjects.map(s=>'<option value="'+s+'" '+(c===s?'selected':'')+'>'+course5[s].title+'</option>').join('')+'</select></label>'+
+   (isCards?'<label>Набор<select id="bp-card-type">'+[['qa','Самопроверка'],['defs','Весь вопрос'],...(c==='E'?[]:[['tasks','Задачи']])].map(([v,l])=>'<option value="'+v+'" '+(v===memo.type?'selected':'')+'>'+l+'</option>').join('')+'</select></label>':'')+'<label class="bp-check"><input id="bp-weak" type="checkbox" '+(memo.weak?'checked':'')+'> '+(isCards?'Без отметки «Знаю»':'Только неосвоенные')+'</label></div>'
+  const slot=(v,t)=>'<details class="bp-answer"><summary>'+esc(t)+'</summary>'+summary(v)+link(v.url,'Полный ответ и лекции','book','b-text')+'</details>'
+  const toolbar=!isCards&&r?'<div class="bp-timer"><b id="bp-clock"></b><button type="button" id="bp-clock-toggle">'+(memo.end?'Пауза':'Старт')+'</button><button type="button" id="bp-clock-reset">Сброс</button></div>':''
+  let body=''
+  if(r){
+   const q=isCards?o.q:r.prompt
+   body='<div class="bp-kicker">'+course5[c].short+' · '+(memo.type==='tasks'?'Задача':'Вопрос '+r.id)+'</div><h2>'+formatted5(q)+'</h2>'+
+   (!isCards&&memo.pair?'<div class="bp-kicker">Второй вопрос тренировочной пары · '+memo.pair.id+'</div><h2>'+formatted5(memo.pair.prompt)+'</h2>':'')+
+   (isCards?(o.a||r.short?'<details class="bp-answer"><summary>Показать ответ</summary>'+(o.a?'<p>'+formatted5(o.a)+'</p>':summary(r))+'</details>':'')+link(r.url,memo.type==='tasks'?'Открыть задачу и решение':'Открыть билет','book','b-text')+
+      '<div class="bp-rowactions"><button id="bp-forgot">Повторить</button><button id="bp-know">Знаю карточку</button></div><small class="b-fine">Отметка действует только для этой карточки.</small>':
+      toolbar+(c==='P'?'<section class="bp-answer"><b>Вопрос по выбору</b><label class="bp-form">Моя тема<input id="bp-chosen" maxlength="512" value="'+esc(progress5().physChosen||'')+'" placeholder="Название своей темы"></label>'+link('physics/choice','Перейти к списку тем','book','b-text')+'</section>':memo.problem?'<section class="bp-answer"><b>Тренировочная задача к билету</b><p>'+formatted5(memo.problem.second||memo.problem.title)+'</p>'+link(memo.problem.url,'Открыть задачу и сверить решение','book','b-text')+'</section>':'')+slot(r,'Сверить ответ')+(memo.pair?slot(memo.pair,'Сверить второй вопрос'):'')+'<div class="bp-selfgrades">'+[r,...(memo.pair?[memo.pair]:[])].map(t=>'<div><b>Вопрос '+t.id+'</b>'+[[1,'Повторить'],[2,'С подсказкой'],[3,'Знаю']].map(([v,l])=>'<button type="button" class="'+(shownGrade(t)===v?'active':'')+'" data-ticket-grade="'+t.id+'-'+v+'" aria-pressed="'+(shownGrade(t)===v)+'">'+l+'</button>').join('')+'</div>').join('')+'</div><small class="b-fine">Самооценка билета, а не оценка преподавателя.</small>')
+  }else body='<h2>Подходящих '+(isCards?'карточек':'вопросов')+' нет</h2><p>Попробуй другой набор или сними ограничение.</p>'
+  area.innerHTML='<section class="b5 bp-session"><div class="bp-eyebrow">'+esc(course5[c].title.toUpperCase())+'</div><div class="b-heading"><h1>'+label+'</h1>'+link(course5[c].url,'К предмету','prev','btn outline')+'</div>'+controls+counter+'<article class="bp-drill b-panel">'+body+'<div class="bp-next"><button id="bp-next" class="btn solid">'+(isCards?'Следующая карточка':'Вытянуть билет')+'</button></div></article></section>'
+  $('#bp-drill-course').onchange=e=>goto('session/'+kind+'/'+e.target.value)
+  if($('#bp-card-type'))$('#bp-card-type').onchange=e=>goto('session/cards/'+c+'/'+e.target.value)
+  $('#bp-weak').onchange=e=>{memo.weak=e.target.checked;memo.visited=new Set();choose();draw()}
+  $('#bp-next').onclick=()=>{choose();draw()}
+  if(r&&isCards){const mark=v=>{progress5().ext['card:'+c+'-'+o.key]=v;B4.persist();choose();draw()};$('#bp-know').onclick=()=>mark(true);$('#bp-forgot').onclick=()=>mark(false)}
+  if(r&&!isCards){
+   if($('#bp-chosen'))$('#bp-chosen').onchange=e=>{progress5().physChosen=e.target.value;B4.persist()}
+   $$('#main [data-ticket-grade]').forEach(b=>b.onclick=()=>{const [id,v]=b.dataset.ticketGrade.split('-').map(Number);const item=bank.find(z=>z.id===id);const g=shownGrade(item)===v?0:v;if(window.basisTicketProgress?.set)window.basisTicketProgress.set(c,id,g);else rate5(byId5[c+'-'+major5(c)+'-'+id],g);draw()})
+   const paint=()=>{if(memo.end)memo.remaining=Math.max(0,Math.ceil((memo.end-Date.now())/1000));if(!memo.remaining&&memo.end){memo.end=0;stopClock5();$('#bp-clock-toggle').textContent='Старт'}$('#bp-clock').textContent=pad(Math.floor(memo.remaining/60))+':'+pad(memo.remaining%60)}
+   stopClock5();paint();if(memo.end)timeHandle5=setInterval(paint,300)
+   $('#bp-clock-toggle').onclick=()=>{if(memo.end){paint();memo.end=0}else{if(!memo.remaining)memo.remaining=600;memo.end=Date.now()+memo.remaining*1000}draw()}
+   $('#bp-clock-reset').onclick=()=>{memo.end=0;memo.remaining=600;draw()}
+  }
+ }
+ draw()
 }
-function schedule5(){
- return `<section class="b-agenda"><div class="b-heading"><h2>Расписание экзаменов</h2>${button('dates4','Изменить даты','edit','clear')}</div><div class="b-panel">${exams5().map(x=>`<a href="#${coursePath(x.s,written5(x)?'tasks':major5(x.s))}" class="b-date b-${x.s}"><span>${fmtDay5(x.d)}</span><b>${course5[x.s].title}</b><span>${dayFormat5(x)}</span><small>${daysLeft5(dist5(today5(),x.d))}</small>${I('next',17)}</a>`).join('')}</div>
- <p class="b-fine">${exams5().some(x=>x.custom)?'При своих датах задания подбираются по ближайшему экзамену.':'Даты взяты из плана группы 5 на зиму 2026/27. Их можно изменить.'} ${link('session/calendar','Исходный план на семестр')}</p></section>`
-}
-function home5(){
- header('План подготовки')
- visibleDate5=/^\d{4}-\d{2}-\d{2}$/.test(rt[1])&&Number.isFinite(+asDate5(rt[1]))?rt[1]:today5()
- dayRows5=daily5(visibleDate5)
- main.innerHTML=`<div class="b5 b-home"><div class="b-heading"><h1>План подготовки</h1>${button('guide5','Как готовиться','book','outline')}</div>
- <div class="b-pair"><section id="b-plan" class="b-panel">${planBody5()}</section>${countdown5()}</div>
- <section class="b-subjects"><div class="b-heading"><h2>Предметы</h2>${link('review','На повторение · '+catalogue.filter(weak5).length,'reset','b-text')}</div>
- <div class="b-grid">${courseCards5()}</div></section>${schedule5()}</div>`
-}
-function guide5(){
- modal('Как готовиться',`<div class="b-help"><h3>1. Выбери задание на сегодня</h3><p>Открой строку плана. Длительность — ориентир. Можно перейти к любому предмету ниже или посмотреть план на другой день стрелками.</p><h3>2. Попробуй ответить по памяти</h3><p>Сначала запиши решение или проговори доказательство. Раскрой разбор, сверь ответ и поставь себе оценку. Для письменных задач проверь единицы и знак результата.</p><h3>3. Вернись к ошибкам</h3><p>Оценки «Повторить» и «С подсказкой» добавляют задание в список повторения. Завершённые шаги можно отметить и вручную на главной.</p><p>Цветные шкалы показывают долю освоенных билетов и задач. По английскому считаются билеты целиком, по физике и матанализу — действующая программа и все задачи. Архивные билеты можно повторять отдельно.</p>${link('session/guide','Подробный разбор по предметам','book','btn solid')}</div>`)
-}
-
+window.basisDrillView=drillView5
 const doc5=(id,title,pg=1)=>button('scan5:'+id+'-'+pg,esc(title),'book','outline')
 const intro5={
- 'M-current':'ФАКТ · 13 пунктов программы 2026/27. Один пункт может включать несколько вопросов. Пары с фотографии открываются на вкладке «Билеты из архива».',
- 'P-current':'Механика · 29 билетов по программе 2026/27. В каждом есть подробный вывод, интерактивная схема и краткий ответ для экзамена. Вторую тему можно выбрать во вкладке «По выбору».',
+ 'M-current':'ФАКТ · Я. М. Дымарский · 13 вопросов программы',
+ 'P-current':'Общий поток · Механика · 29 вопросов программы',
  'M-tickets':'20 архивных билетов по два вопроса. Номера совпадают с фотографией из архива МФТИ.',
- 'M-tasks':'31 задача из экзаменов 2022–2025, 18 из семестровых контрольных и 39 тренировочных. Повтор из вариантов 41 и 21 учитывается один раз.',
+ 'M-tasks':'31 экзаменационная задача, 18 заданий контрольных. Варианты 41 и 21 содержат одно общее задание.',
  'P-tickets':'Архив механики за 2022/23 год. В действующей программе 29 вопросов, нумерация изменилась.',
- 'P-tasks':'48 задач из экзаменов МФТИ за 2022–2025 годы и 60 из контрольных 2021–2025. Выбери год в списке разделов. Дальше идут задачи из прежнего архива.',
+ 'P-tasks':'Письменные экзамены 2024–2025, экзаменационные и семестровые контрольные. Адаптации отмечены отдельно.',
  'P-choice':'Кафедра разрешает выбрать свою тему. Для подготовки есть 61 пример из архива. В репетиции можно вписать собственный вопрос.',
  'M-program':'Программа 2022/23 с оговорками для разных потоков. Нумерация в конспекте отличается.',
- 'G-consult':'23 вопроса по материалам консультации 2023 года. Формулировки сокращены, оригинал доступен в материалах.',
- 'G-tickets':'15 пунктов МФТИ на 2026/27 год для общего потока. В карточках отмечены различия по лекторам. При репетиции добавляется задача из архива.',
- 'G-tasks':'41 задача из билетов прошлых лет, 30 задач с проверкой ответа и 45 тренировочных задач по темам.',
+ 'G-consult':'Консультация 2023 года · 23 вопроса с разборами и ссылками на лекции.',
+ 'G-tickets':'Д. А. Терёшин · 14 обязательных вопросов. № 10 и отмеченные подпункты доступны дополнительно.',
+ 'G-tasks':'41 архивный пример без подтверждённой даты и варианта, 30 задач с проверкой ответа и 45 тренировочных задач по темам.',
  'E-tickets':'Speaking B2. В каждом билете три вопроса с опорными словами, примером ответа и переводом.',
  'E-questions':'Выбери вопрос для устной тренировки. Оценка сохраняется за билет целиком.'
 }
 let listState5={},filtered5=[],lastList5='',scrollBank5=0
 function courseInfo5(c){
  const {url,docs}=course5[c]
- const list=c==='E'?[['english/list','Настройки билетов'],['english/saved','Закладки']]:
- [[c==='G'?'lectures':url+'/lectures','Лекции · '+(c==='G'?L:books[c]).length],[c==='G'?'ref':url+'/ref','Справочник'],[c==='G'?'saved':url+'/saved','Закладки'],['session/cards/'+c,'Карточки'],['session/exam/'+c,'Экзамен с таймером'],[url+'/visual','Интерактивная модель']]
- if(c==='P')list.push(['session/phys/VAR','Все варианты по годам'],['session/phys','14 разделов механики'])
+ const list=c==='E'?[['english/list','Настройки билетов'],['english/saved','Закладки'],]:
+ [[c==='G'?'lectures':url+'/lectures','Лекции · '+(c==='G'?L:books[c]).length],[c==='G'?'ref':url+'/ref','Справочник'],[c==='G'?'saved':url+'/saved','Закладки'],[url+'/visual','Интерактивная модель']]
+ if(c==='M')list.push(['analysis/tickets','Архивные билеты'],['analysis/program','Программа 2022/23'])
+ if(c==='P')list.push(['physics/tickets','Вопросы 2022/23'],['session/phys/VAR','Все варианты по годам'],['session/phys','14 разделов механики'])
  return material26(c)+`<div class="b-resources">${list.map(([u,l])=>link(u,l,'','b-text')).join('')}</div>${docs.length?'<h3>Документы из архива</h3><div class="b-docs">'+docs.map(([id,t])=>doc5(id,t)).join('')+'</div>':''}`
 }
 const chip5=x=>{const g=grade5(x);return g?`<span class="b-badge grade${g}">${g===3?I('check',14)+(isTask(x)?'Решено':'Знаю'):g===2?(x.kind==='topics'?'В работе':'С подсказкой'):'Повторить'}</span>`:''}
-const line5=(x,review=false)=>`<a class="b-line b-${x.c}" href="#${x.url}" data-uid="${x.uid}"><div class="b-num">${review?course5[x.c].short+' · ':''}${esc(x.label)}${x.group?'<small>'+esc(x.group)+'</small>':''}</div><div class="b-texts"><strong>${esc(x.title)}</strong>${x.note?'<small class="term">Уточнение по лектору</small>':''}${x.second?'<span>'+esc(x.second)+'</span>':''}${x.moved?'<small>Перенесено на следующий семестр</small>':x.extra?'<small>Дополнительный пункт программы</small>':''}</div>${chip5(x)}${I('next',18)}</a>`
+const line5=(x,review=false)=>`<a class="b-line b-${x.c}" href="#${x.url}" data-uid="${x.uid}"><div class="b-num">${review?course5[x.c].short+' · ':''}${esc(x.label)}${x.group?'<small>'+esc(x.group)+'</small>':''}</div><div class="b-texts"><strong>${x.canonical||x.consult?formatted5(x.title):esc(x.title)}</strong>${x.note?'<small class="term">Уточнение по лектору</small>':''}${x.second?'<span>'+esc(x.second)+'</span>':''}${x.moved?'<small>Перенесено на следующий семестр</small>':x.extra?'<small>Дополнительный пункт программы</small>':''}</div>${chip5(x)}${I('next',18)}</a>`
 const select5=(key,label,options)=>`<label class="b-select"><select id="b-${key}" aria-label="${label}"><option value="">${label}</option>${options.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>${I('down',16)}</label>`
 function course5Page(c){
  const kind=sets5[c].includes(rt[1])?rt[1]:major5(c),all=bank5(c,kind)
  const subject=course5[c],url=subject.url,tab=coursePath(c,kind)
+ const tabs=sets5[c].filter(k=>k===kind||!['M','P'].includes(c)||!['tickets','program'].includes(k))
  header(subject.title)
  const interval=['tickets','current'].includes(kind)&&/^[0-9]+-[0-9]+$/.test(rt[2])?rt[2].split('-').map(Number):null
  const variant=c==='P'&&kind==='tasks'&&/^(exam202[2-5]|test202[1-5])[AB]?$/.test(rt[2])?rt[2].match(/^(exam|test)(202[1-5])([AB]?)$/):null
  const part=variant&&(variant[3]||'A')
- const group=variant&&(variant[1]==='exam'?'Экзамен ':'Контрольная ')+variant[2]
+ const group=variant&&(variant[1]==='exam'?(+variant[2]<2024?'Экзаменационная контрольная ':'Экзамен '):'Контрольная ')+variant[2]
  const items=variant?all.filter(x=>x.paper&&x.group===group&&x.id.endsWith(part)):interval?all.filter(x=>x.id>=interval[0]&&x.id<=interval[1]):all
  const currentUrl=interval||variant?tab+'/'+rt[2]:tab
  let groups=[...new Set(all.map(x=>x.group).filter(Boolean))]
@@ -5311,15 +5296,16 @@ function course5Page(c){
  const topics=B4.db.filter(r=>r.subject===c&&all.some(x=>x.topics.includes(r.id))).map(r=>[r.id,r.n+'. '+r.title])
  const direct=kind===major5(c)&&c!=='E'?officialProgram5(c):c==='P'&&kind==='tasks'?button('variants5','Выбрать вариант','grid','outline'):c==='M'&&kind==='tasks'?doc5(123,'Методичка'):c==='M'&&kind==='tickets'?doc5(125,'Фото билетов'):c==='P'&&kind==='tickets'?doc5(179,'Программа'):c==='P'&&kind==='choice'?choice5():c==='G'&&kind==='consult'?doc5(212,'Оригинал'):''
  main.innerHTML=`<section class="b5 b-bank b-${c}"><div class="b-crumb">${link('home','План подготовки')+I('next',14)}Предметы</div>
- <div class="b-heading"><h1>${subject.title}</h1><div class="b-actions">${button('materials5:'+c,'Материалы','shelf','outline')}<button id="b-draw" class="btn solid">${I('dice')}${kind==='tasks'?'Случайная задача':kind==='tickets'?'Вытянуть билет':kind==='topics'?'Случайная тема':'Случайный вопрос'}</button></div></div>
- <div class="b-tabs">${sets5[c].map(k=>link(coursePath(c,k),tab5(c,k)+' <span>'+bank5(c,k).length+'</span>','',kind===k?'is-current':'')).join('')}${c!=='E'?link(c==='G'?'lectures':url+'/lectures','Лекции <span>'+(c==='G'?L:books[c]).length+'</span>'):''}</div>
+ <div class="b-heading"><h1>${subject.title}</h1><div class="b-actions">${link('session/cards/'+c,'Карточки','layers','btn outline')+link('session/exam/'+c,'Экзамен','clock','btn outline')}${button('materials5:'+c,'Материалы','shelf','outline')}<button id="b-draw" class="btn solid">${I('dice')}${kind==='tasks'?'Дать задачу':kind==='tickets'?'Взять билет':kind==='topics'?'Взять тему':'Взять вопрос'}</button></div></div>
+ <div class="b-tabs">${tabs.map(k=>link(coursePath(c,k),tab5(c,k)+' <span>'+bank5(c,k).length+'</span>','',kind===k?'is-current':'')).join('')}${c!=='E'?link(c==='G'?'lectures':url+'/lectures','Лекции <span>'+(c==='G'?L:books[c]).length+'</span>'):''}</div>
  <div class="b-context"><p>${variant?group+' · Вариант '+(part==='A'?'А':'Б')+' · '+link(tab,'Все задачи','','b-text')+'<br>':''}${interval?'По плану · № '+interval.join('–')+'　'+link(tab,'Показать все','','b-text')+'<br>':''}${intro5[c+'-'+kind]||(kind==='qa'?'Ответь вслух и сверься с конспектом.':'Открой тему, чтобы прочитать конспект, доказательства и посмотреть связанные билеты.')}</p>${direct}</div>
  <div class="b-filters"><label class="b-field">${I('search',18)}<input type="search" id="b-query" aria-label="Поиск по списку" placeholder="Поиск"></label>
+ ${c==='G'&&kind==='tickets'?'<label class="b-select"><select id="b-scope" aria-label="Требования потока"><option value="">Обязательные · Терёшин</option><option value="extra">Дополнительные</option><option value="all">Вся программа</option></select></label>':''}
  ${groups.length?select5('group','Все разделы',groups.map(g=>[g,g])):''}
  ${topics.length&&kind!=='topics'?select5('topic','Все темы',topics):''}
  ${select5('grade','Все статусы',[['new','Не начато'],['weak','Повторить'],['done','Освоено']])}</div>
- <div class="b-stats"><span id="b-count" aria-live="polite"></span>${kind===major5(c)&&c!=='E'?'<div class="b-actions">'+(c==='P'?link('physics/lectures','22 модели','playGeo','b-text'):'')+link('session/exam/'+c,'Экзамен с таймером','clock','b-text')+'</div>':c==='E'?link('english/list','Настройки и перевод','translate','b-text'):''}</div><div id="b-list" class="b-panel"></div>
- <div class="b-panel b-links"><h2>Материалы курса</h2>${courseInfo5(c)}</div></section>`
+ <div class="b-stats"><span id="b-count" aria-live="polite"></span>${kind===major5(c)&&c!=='E'?'<div class="b-actions">'+(c==='P'?link('physics/lectures','22 модели','playGeo','b-text'):'')+'</div>':c==='E'?link('english/list','Настройки и перевод','translate','b-text'):''}</div><div id="b-list" class="b-panel"></div>
+ </section>`
  const fields=$$('.b-filters input,.b-filters select')
  const stored=rt[2]?{}:listState5[tab]||{}
  for(const z of fields){z.value=stored[z.id]||'';if(z.selectedIndex===-1)z.selectedIndex=0}
@@ -5328,9 +5314,9 @@ function course5Page(c){
  function update(){
   listState5[currentUrl]=Object.fromEntries(fields.map(z=>[z.id,z.value]))
   const q=norm($('#b-query').value).split(/\s+/),g=$('#b-group')?.value,t=$('#b-topic')?.value,r=$('#b-grade').value
-  filtered5=items.filter(x=>(!t||x.topics.includes(t))&&(!g||g===x.group||g==='Экзамен 2023'&&x.duplicate)&&(!r||(r==='new'?!grade5(x):r==='weak'?[1,2].includes(grade5(x)):done5(x)))&&q.every(w=>x.search.includes(w)))
+  const scope=$('#b-scope');filtered5=items.filter(x=>(!scope||scope.value==='all'||(scope.value==='extra')===!!x.extra)&&(!t||x.topics.includes(t))&&(!g||g===x.group||g==='Письменный экзамен · 2022/23'&&x.duplicate)&&(!r||(r==='new'?!grade5(x):r==='weak'?[1,2].includes(grade5(x)):done5(x)))&&q.every(w=>x.search.includes(w)))
   $('#b-count').textContent='Показано '+filtered5.length+' из '+all.length+' · Освоено '+all.filter(done5).length
-  $('#b-draw').disabled=!filtered5.length
+  $('#b-draw').disabled=!filtered5.some(required5)
   $('#b-list').innerHTML=filtered5.map(x=>line5(x)).join('')||'<div class="b-empty">По этим условиям ничего нет. <button class="b-text" id="b-reset">Сбросить фильтры</button></div>'
   if($('#b-reset'))$('#b-reset').onclick=()=>{fields.forEach(z=>z.value='');update()}
  }
@@ -5340,7 +5326,7 @@ function course5Page(c){
  else scrollBank5=0
  fields.forEach(f=>f.oninput=()=>{scrollBank5=0;update()})
  $('#b-list').onclick=()=>{scrollBank5=scrollY}
- $('#b-draw').onclick=()=>{const available=filtered5.filter(x=>!done5(x));const pool=available.length?available:filtered5;if(pool.length)goto(pool[Math.floor(Math.random()*pool.length)].url)}
+ $('#b-draw').onclick=()=>{const mandatory=filtered5.filter(required5),available=mandatory.filter(x=>!done5(x));const pool=available.length?available:mandatory;if(pool.length)goto(pool[Math.floor(Math.random()*pool.length)].url)}
  update()
 }
 function review5(){
@@ -5370,22 +5356,45 @@ function topicAnswer5(id){
  const r=topic5(id)
  return html5(r.theory)+r.proof.map(p=>fold5(p.title,html5(p.body))).join('')
 }
+const analysisPhotoMap=[[[[1,1]],[[10,0]]],[[[13,0]],[[6,0]]],[[[1,2,3]],[[10,5]]],[[[3,2]],[[8,2]]],[[[4,2]],[[11,0]]],[[[8,4]],[[2,7,4]]],[[[11,1]],[[5,0,1,2]]],[[[7,0]],[[2,5]]],[[[13,2]],[[10,4]]],[[[10,0],[11,1]],[[3,0,1]]],[[[6,1]],[[10,1]]],[[[6,2]],[[13,1]]],[[[4,4],[5,4]],[[8,3]]],[[[9,0,1,2]],[[10,5]]],[[[8,4]],[[13,2,3]]],[[[2,1]],[[8,0,1]]],[[[10,2]],[[2,6]]],[[[10,3]],[[2,0,2,3]]],[[[4,0]],[[11,2,3]]],[[[8,5]],[[12,0,1]]]]
+function analysisArchiveAnswer(n,indices){
+ const d=currentTickets.M[n]
+ return indices.map(j=>{const val=d.short[j],pos=val.indexOf('::');return '<p><strong>'+rich(val.slice(0,pos))+'.</strong> '+rich(val.slice(pos+2))+'</p>'}).join('')+link(currentPath('M',n),'Полный разбор · вопрос '+n,'book','b-text')
+}
 function examBody5(x){
+ if(x.canonical)return '<div class="b-prompt">'+formatted5(x.statement||x.title)+'</div>'
+ if(x.consult)return '<div class="b-prompt">'+formatted5(x.title)+'</div>'
+ if(x.c==='P'&&x.p&&physPapers41[x.paperKey||x.id]?.legacy)return physLegacyBody41(x)
+ if(x.c==='P'&&x.paper&&physPapers41[x.paperKey||x.id])return physPaperBody41(x)
  const {c,kind,id,title,topics,t,ans,p,g}=x
  if(x.current)return `<p class="b-muted">МФТИ · программа 2026/27</p><h2>${esc(title)}</h2><p class="paper5">${esc(x.prompt)}</p>${note5(x)}`
+ if(x.paper&&x.c==='M')return `<p class="b-muted">МФТИ · Введение в математический анализ · ${esc(x.group)}</p><h2>${esc(title)}</h2><div class="paper5">${formatted5(x.statement)}</div>${x.duplicate?'<p class="live-note">'+esc(x.second)+'</p>':''}`
  if(x.paper)return `<p class="b-muted">МФТИ · ${x.c==='P'?'Вариант '+x.label.slice(-1):'Вариант '+x.label.split(' ')[0]} · ${x.group.startsWith('Контрольная')?'осень ':'зима '}${x.group.slice(-4)}</p><h2>${esc(title)}</h2><div class="paper5">${formatted5(x.statement)}</div>${x.duplicate?'<p class="live-note">'+esc(x.second)+'</p>':''}`
  if(p)return `<p class="b-muted">${esc(p.src)} · ${esc(p.pts)}</p><div class="b-prompt">${p.cond}</div>`
- if(g)return `<h2>${esc(g.title)}</h2><div class="b-prompt">${esc(g.q)}</div>`
- if(c==='M'&&kind==='tickets')return [title,x.second].map((q,i)=>`<div class="b-part"><small>Вопрос ${i+1}</small><h2>${esc(q)}</h2>${i===1&&id===7?'<p>Обе формулировки есть на фотографии билетов.</p>':''}${fold5('Свериться с теорией и доказательствами',topicAnswer5(topics[i]))}${references5(topics[i])}</div>`).join('')
+ if(g)return `<h2>${esc(g.title)}</h2><div class="b-prompt">${esc(g.q)}</div><p class="b-muted">${esc(g.sourceType)} · Лист, № ${g.sourceN}, с. ${g.sourcePage}. Год и вариант не указаны; принадлежность к реальному экзамену не подтверждена. ${esc(g.sourceNote)}</p>`
+ if(c==='M'&&kind==='tickets')return '<p class="b-muted">Архивные примеры с фотографии. Год и принадлежность к потоку не указаны; это не комплект на 2026/27.</p>'+[title,x.second].map((q,i)=>`<div class="b-part"><small>Вопрос ${i+1}</small><h2>${esc(q)}</h2>${i===1&&id===7?'<p>Обе формулировки есть на фотографии билетов.</p>':''}${fold5('Разбор по лекциям и Дымарскому',analysisPhotoMap[id-1][i].map(([n,...parts])=>analysisArchiveAnswer(n,parts)).join(''))}</div>`).join('')
  if(ans)return '<div class="b-prompt">'+html5(title)+'</div>'
  return `<div class="b-prompt">${esc(title)}</div>${x.moved?'<p>В архиве отмечено, что эксперимент перенесён на следующий семестр.</p>':''}`
 }
 function answer5(x){
+ if(x.canonical)return fold5(x.statement?'Решение и ответ':'Показать ответ',formatted5(x.ans)+'<div class="b-docs">'+link(x.canonical.url,x.canonical.label+' · '+esc(x.canonical.title),'book','b-text')+'</div>')
+ if(x.consult){
+  const v=x.consult
+  return fold5('Разбор по лекциям',formatted5(v.answer)+'<p class="b-muted">'+esc(v.source)+'</p><div class="pt-refs">'+v.refs.map(([l,id])=>link('lex/'+l+'/'+id,'Лекция '+l+' · фрагмент '+id,'book','pt-ref')).join('')+link(currentPath('G',v.ticket),'Вопрос программы № '+v.ticket,'ticket','pt-ref')+'</div>')
+ }
+ if(x.c==='P'&&x.kind==='tickets'&&!x.current)return physArchiveAnswer41(x)
+ if(x.c==='P'&&x.p&&physPapers41[x.paperKey||x.id]?.legacy)return physLegacyAnswer41(x)
+ if(x.c==='P'&&x.paper&&physPapers41[x.paperKey||x.id])return physPaperAnswer41(x)
  const {c,id,kind,topics,p,g,ans}=x
+ if(x.paper&&x.c==='M')return fold5('Решение и ответ',formatted5(x.hint)+(x.graph?'<figure><img loading="lazy" style="display:block;width:100%;max-width:560px;height:auto;margin:auto" src="'+esc(x.graph)+'" alt="'+esc('График. '+x.title)+ '"><figcaption>Пунктиром показаны асимптоты, кружками — характерные точки.</figcaption></figure>':''))
  if(x.paper)return fold5('Подсказка Basis',formatted5(x.hint))+ (x.sources.some(z=>z[1].includes('Ответы'))?'<p class="b-muted">Ответы кафедры доступны по ссылке под заданием.</p>':'')
  if(p)return [['hint','Подсказка'],['plan','План решения'],['ans','Ответ'],['sol','Полное решение']].map(([k,t])=>p[k]?fold5(t,p[k]):'').join('')+(p.sol?'':'<p class="b-muted">В исходнике нет полного решения.</p>')+link('session/phys/'+p.topic,'Раздел механики · '+B4.phys.sections.find(s=>s.id===p.topic).title,'book','b-text')
  if(g)return fold5(id==='a37'?'Контрпример и разбор':'Решение и ответ',esc(g.sol)+(id==='a37'?B4.counterFig():''))
  if(ans)return fold5(isTask(x)?'Проверить решение':'Показать ответ',html5(ans))
+ if(c==='M'&&kind==='program'){
+  const n=id<=11?id:id===14?12:id===15?13:0
+  return '<p class="b-muted">Архивная программа 2022/23 · требования этого года не переносятся на 2026/27.</p>'+(n?link(currentPath('M',n),'Общая тема в текущей программе · вопрос '+n,'book','b-text'):'<p>Этот архивный раздел отсутствует в актуальных 13 пунктах. Оригинальная формулировка приведена выше.</p>')
+ }
  if(c==='M'&&kind==='tickets')return ''
  if(x.extra){
   const pages=c==='P'?(id===40?[506]:[512,516]):[90]
@@ -5400,7 +5409,7 @@ function workSources5(x){
  if(x.paper)links.push(...x.sources.map(v=>pdf5(...v)))
  if(x.doc)links.push(doc5(x.doc,x.c==='M'&&x.kind==='tickets'?'Фото билетов':'Оригинал',x.pg))
  if(x.g){
-  links.push(button('cond5:'+x.id.slice(1),'Скан условия','book','outline'))
+  links.push(button('cond5:'+x.id.slice(1),'Скан условия','book','outline'),doc5(x.g.sourceDoc,'Страница сборника · '+x.g.sourcePage,x.g.sourcePage))
   x.g.photos.forEach((v,j)=>links.push(doc5(v,'Рукопись '+(j+1))))
  }
  if(x.c==='P'&&x.kind==='tickets')links.push(doc5(362,'Рукописные билеты'))
@@ -5423,7 +5432,7 @@ function work5(){
  const chosen=progress5().physChosen
  header(x.label+' · '+subject.short)
  main.innerHTML=`<div class="b5 b-work b-${c}"><div class="b-crumb">${link('home','План')+I('next',14)+link(subject.url,subject.short)+I('next',14)+link(back,back==='review'?'На повторение':tab5(c,kind))}</div>
- <div class="b-worktop"><h1>${esc(x.paper?x.group+' · '+x.label:x.label)}</h1><div class="b-actions">${button('timer5','10:00','clock','outline','id="b-timer" aria-label="Запустить таймер на 10 минут"')}${ico('reset5','Сбросить таймер','reset')}</div></div>
+ <div class="b-worktop"><h1>${esc(x.paper?(x.c==='P'&&physPapers41[x.paperKey||x.id]?.replace?'Практика Basis':x.group)+' · '+x.label:x.label)}</h1><div class="b-actions">${is41?pin(uid):''}${button('timer5','10:00','clock','outline','id="b-timer" aria-label="Запустить таймер на 10 минут"')}${ico('reset5','Сбросить таймер','reset')}</div></div>
  <article class="b-panel b-answer">
  ${is41?full41(x):examBody5(x)}${c==='P'&&(kind==='tickets'||x.current)?`<div class="b-second"><b>Вопрос по выбору</b><p>${esc(chosen||'Выбери вторую тему для устного ответа.')}</p>${link('physics/choice',chosen?'Сменить тему':'Выбрать вопрос','','b-text')}</div>`:''}
  ${kind==='choice'?button('choose5',chosen===x.title?'Снять выбор':'Выбрать для экзамена','check','soft','id="b-choose"'):''}
@@ -5470,9 +5479,9 @@ function top5(p){
  $('#trBtn')?.setAttribute('aria-label','Перевод')
  const tool=$('#sessionTools')
  if(isSession){
-  const id=progress5().subject||'M',group=p==='phys'?'P':id
-  const items=[['home','Обзор'],['guide','Как готовиться'],['study','Темы'],['phys','Механика'],['exam','Экзамен'],['cards','Карточки'],['journal','Заметки'],['archive','Архив'],['sources','Учебники']]
-  tool.innerHTML=(['study','phys','exam','cards'].includes(p)?link(course5[group].url,'К предмету','prev','b-text'):'')+items.map(([k,t])=>link('session/'+k,t,'',p===k?'here':'')).join('')
+  $('#session').dataset.view=p
+  const session=['home','calendar','guide'].includes(p),code=rt[2]?.match(/^[MGPE]/)?.[0]||(p==='phys'?'P':progress5().subject)||'M'
+  tool.innerHTML=session?[['home','Обзор'],['calendar','Календарь'],['guide','Как готовиться']].map(([k,t])=>link('session/'+k,t,'',p===k?'here':'')).join(''):(['cards','exam'].includes(p)?'':['study','phys'].includes(p)?link(course5[code]?.url||'home','К предмету','prev','b-text'):link('home','На главную','prev','b-text'))
  }
 }
 window.sessionHead=(p,t)=>{document.title=t+' · Basis @@version@@';top5(p)}
@@ -5480,21 +5489,23 @@ function openMenu5(){
  modal('Предметы',courses5.map(c=>{const d=course5[c];return `<a class="b-menu b-${c}" href="#${d.url}">${art5(c)}<strong>${d.title}</strong>${I('next',18)}</a>`}).join(''))
 }
 function library5(){
- modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['review','На повторение','reset'],['session/cards','Карточки','layers'],['session/home','Сессия и синхронизация','chart']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div><h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
+ const drafts=Object.keys(S.drafts5).filter(k=>byId5[k]&&S.drafts5[k]?.trim()).map(k=>byId5[k])
+ modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['saved','Закладки курсов','mark'],['english/saved','Закладки английского','talk'],['review','На повторение','reset'],['session/home','Сессия и синхронизация','chart']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div>${drafts.length?fold5('Мои ответы · '+drafts.length,drafts.map(x=>link(x.url,course5[x.c].short+' · '+esc(x.label+' · '+x.title),'','tocitem')).join('')):''}<h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
 }
 function finish5(){
+ offerResult5()
  if(page!=='session')top5()
  if(page==="physics"&&rt[1]==="read"){
  mountModel5(+rt[2])
  const last=history.state?.fromTicket41
- if(last&&tickets41[last])$('.reading-layout')?.insertAdjacentHTML('beforebegin',link('work/P-current-'+last,'Вернуться к билету '+last,'prev','btn outline'))
+ if(last&&tickets41[last])$('.reading-layout')?.insertAdjacentHTML('beforebegin','<a class="btn outline" href="#work/P-current-'+last+'" data-ticket-back>'+I('prev',16)+'Вернуться к билету '+last+'</a>')
  }
  if(page==='session')return
  if(page==='work'&&$('.pt-note')){
  const id=+rt[1].split('-').pop()
- for(const elem of $$('.pt-refs a[href^="#physics/read/"]'))elem.addEventListener('click',ev=>{
+ for(const elem of $$('.pt-note a[href^="#physics/read/"]'))elem.addEventListener('click',ev=>{
  if(ev.metaKey||ev.ctrlKey||ev.altKey||ev.shiftKey||ev.button)return
- ev.preventDefault(); history.pushState({fromTicket41:id},'',elem.hash);route()
+ ev.preventDefault(); history.replaceState({...history.state,basisPhysPosition:{hash:location.hash,y:scrollY}},'');history.pushState({fromTicket41:id},'',elem.hash);route()
  })
  }
  const focusTab=$('.b-tabs .is-current')
@@ -5513,15 +5524,21 @@ function action5(act,key,b){
  case 'subjects5':case 'subjects':openMenu5();break
  case 'library5':library5();break
  case 'materials5':modal(course5[key].title,courseInfo5(key));break
- case 'guide5':guide5();break
+ case 'guide5':goto('session/guide');break
+ case 'extra5':extraForm5();break
+ case 'drop5':dropExtra5(key);break
+ case 'ready5':readiness5(key);break
+ case 'jump5':case 'date5':selectPlanDate5(key);break
+ case 'month5':selectPlanDate5(shiftMonth5(visibleDate5,+key));break
+ case 'result5':resultForm5(key);break
+ case 'snooze5':snooze5(key);break
  case 'search5':search();break
  case 'theme5':$('#themeBtn').click();top5(rt[1]);break
- case 'shift5':goto(dayRoute5(shift5(visibleDate5,+key)));break
- case 'now5':goto('home');break
+ case 'shift5':selectPlanDate5(shift5(visibleDate5,+key));break
+ case 'now5':selectPlanDate5(today5());break
  case 'credit5':{
-  const row=dayRows5[+key],k='day:'+visibleDate5+':'+row.id
-  progress5().ext[k]=!credit5(row,visibleDate5);B4.persist()
-  $('#b-plan').innerHTML=planBody5()
+  const row=dayRows5[+key],value=!credit5(row,visibleDate5);for(const id of creditParts5(row))progress5().ext['day:'+visibleDate5+':'+id]=value;B4.persist()
+  refreshPlan5()
   $('[data-act="credit5:'+key+'"]').focus({preventScroll:true})
   break
  }
@@ -5555,6 +5572,7 @@ function action5(act,key,b){
 }
 function mainCourse5(){
  const c=pickCourse(page)
+ if(rt[1]==='practice')return mock5(c,rt[2]);
  if(!rt[1]||sets5[c].includes(rt[1]))return course5Page(c)
  if(c==='G')return rt[1]==='visual'?home():course5Page(c)
  if(c==='E')return enPage()

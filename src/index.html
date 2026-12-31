@@ -26,7 +26,7 @@
 @media(max-width:700px){.maHero .intro h1{font-size:min(10.4vw,54px)}.maTile{padding:15px}.maTile strong{font-size:16px}.maEntry{margin-bottom:0}.maHero .heroactions .btn{padding-inline:4px;font-size:min(3.6vw,14px)}}
 </style><script>(function(){var t;try{t=localStorage.getItem('basis-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script><style>@@file:src/session.css@@</style><style>@@file:src/app.css@@</style><style>
 @@file:src/physics.css@@
-</style></head>
+</style><style>@@file:src/ticket-reader.css@@</style><style>@@file:src/planner.css@@</style></head>
 <body>
 <a class="skip" href="#content">К содержанию</a>
 <header><div class="bar wrap" id="hdr"></div><div id="trShelf" hidden></div></header>
@@ -46,5 +46,12 @@
 <script id="physdata" type="application/json">@@data:physdata@@</script>
 <script>window.MathJax={startup:{typeset:false},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEscapes:true},svg:{fontCache:'none'},options:{enableMenu:false}};</script>
 <script>@@file:vendor/mathjax.js@@</script>
+<script id="basis-analysis-papers" type="application/json">@@analysis-papers@@</script>
+<script type="application/octet-stream" id="programme-M">@@programme-M@@</script>
+<script type="application/octet-stream" id="programme-G">@@programme-G@@</script>
+<script id="basis-current-tickets" type="application/json">@@current-tickets@@</script>
+<script>@@file:src/local-reload.js@@</script>
+<script>@@file:src/sync-records.js@@</script>
+<script>@@file:src/analysis-topics.js@@</script>
 <script>@@file:src/session.js@@</script>
 <script>@@file:src/app.js@@</script>

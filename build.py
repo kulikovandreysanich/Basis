@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import shutil
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
@@ -89,10 +90,28 @@ def render():
     pdf = (ROOT / "content/physics/program_meh_2026.pdf").read_bytes()
     reader = read("src/physics.js").replace("__DATA041__", serialize(tickets, True))
     reader = reader.replace("__PDF041__", base64.b64encode(pdf).decode("ascii"))
+    paper_path = ROOT / "content/physics/paper-index.json"
+    reader = reader.replace("__PHYSPAPERS__", serialize(load_json(paper_path), True) if paper_path.is_file() else "{}")
     page = re.sub(r"@@file:([^@]+)@@", lambda m: read(m[1]), read("src/index.html"))
     page = re.sub(r"@@data:([^@]+)@@", data, page)
-    page = page.replace("@@reader@@", reader).replace("@@version@@", VERSION)
-    if re.search(r"@@(file:|data:|reader@@|version@@)", page):
+    current_tickets = {"M": records("content/analysis/tickets"), "G": records("content/geometry/tickets"), "P": tickets}
+    for course, count in (("M",13),("G",15)):
+        bank=current_tickets[course]
+        if list(bank)!=list(range(1,count+1)): raise ValueError(f"Incomplete {course} programme")
+        for n,d in bank.items():
+            if not all(d.get(k) for k in ("title","prompt","refs","qa","body","steps","short")): raise ValueError(f"Incomplete {course}{n}")
+            if d["steps"] != [s[1:] for s in d["body"] if s.startswith("#")]: raise ValueError(f"Outline mismatch: {course}{n}")
+    if not paper_path.is_file(): raise ValueError("Missing verified physics papers")
+    for c, doc in (("M","content/analysis/program_2026.pdf"),("G","content/geometry/program_ag_2026.pdf")):
+        page=page.replace(f"@@programme-{c}@@",base64.b64encode((ROOT/doc).read_bytes()).decode("ascii"))
+    page = page.replace("@@planner@@", read("src/planner.js"))
+    page = page.replace("@@consult@@", serialize(load_json("content/geometry/consult.json"), True))
+    page = page.replace("@@current-tickets@@", serialize(current_tickets, True))
+    analysis_papers = ROOT / "content/analysis/papers.json"
+    if not analysis_papers.is_file() or len(load_json(analysis_papers))!=49: raise ValueError("Expected 49 written analysis records")
+    page = page.replace("@@analysis-papers@@", serialize(load_json(analysis_papers), True) if analysis_papers.is_file() else "[]")
+    page = page.replace("@@reader@@", reader + "\n" + read("src/ticket-reader.js")).replace("@@version@@", VERSION)
+    if re.search(r"@@(file:|data:|planner@@|consult@@|reader@@|version@@)", page):
         raise ValueError("Unresolved template placeholder")
     return page.encode("utf-8")
 
@@ -136,8 +155,18 @@ def main():
     tmp.replace(out)
     print(digest, out.name)
     if args.zip:
-        with zipfile.ZipFile(out.with_suffix(".zip"), "w", compression=zipfile.ZIP_DEFLATED) as z:
-            z.write(out, out.name)
+        # Fixed metadata: rebuilding on another operating system yields the same ZIP.
+        entry=zipfile.ZipInfo(out.name,(2026,12,30,0,0,0))
+        entry.create_system=3; entry.external_attr=0o100644<<16; entry.compress_type=zipfile.ZIP_DEFLATED
+        archive=out.with_suffix(".zip")
+        with zipfile.ZipFile(archive,"w") as z, out.open("rb") as src, z.open(entry,"w") as dest:
+            shutil.copyfileobj(src,dest,1<<20)
+        with zipfile.ZipFile(archive) as z:
+            if z.namelist()!=[out.name] or z.testzip(): raise ValueError("ZIP integrity check failed")
+            digest_zip=hashlib.sha256()
+            with z.open(out.name) as src:
+                for chunk in iter(lambda:src.read(1<<20),b""): digest_zip.update(chunk)
+            if digest_zip.hexdigest()!=digest: raise ValueError("Archive HTML mismatch")
 
 
 if __name__ == "__main__":

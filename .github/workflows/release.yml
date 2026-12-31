@@ -31,6 +31,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 build.py --check --zip
+          python3 tools/package_audit.py
           python3 -m zipfile -t "dist/Basis_$(cat VERSION).zip"
       - name: Создать выпуск в закрытом репозитории
         shell: bash
@@ -49,4 +50,21 @@ jobs:
           gh release create "v$v" --repo "$repo" --target "$GITHUB_SHA" \
             --title "Basis $v" \
             --notes "Скачайте HTML или распакуйте ZIP. Для переноса отметок используйте раздел «Настройки и прогресс»." \
-            "dist/Basis_$v.html" "dist/Basis_$v.zip" "checksums/$v.sha256"
+            "dist/Basis_$v.html" "dist/Basis_$v.zip" "checksums/$v.sha256" \
+            "dist/Basis_${v}_audit.csv" "dist/Basis_${v}_audit.zip"
+      - name: Проверить файлы после публикации
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v="$(cat VERSION)"
+          [[ "$v" =~ ^[0-9]+[.][0-9]+[.][0-9]+$ ]]
+          out="$(mktemp -d)"
+          gh release download "v$v" --repo "$GITHUB_REPOSITORY" --dir "$out"
+          for file in "dist/Basis_$v.html" "dist/Basis_$v.zip" "checksums/$v.sha256" "dist/Basis_${v}_audit.csv" "dist/Basis_${v}_audit.zip"; do
+            cmp "$file" "$out/${file##*/}"
+          done
+          cd "$out"
+          sha256sum -c "$v.sha256"
+          sha256sum "Basis_$v.html" "Basis_$v.zip"
