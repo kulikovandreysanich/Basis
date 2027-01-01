@@ -1,0 +1,191 @@
+[
+  {
+    "title": "A talk without a script",
+    "module": 1,
+    "look": "Проследи, как менялись заметки докладчика. Запомни рисунок на последней карточке.",
+    "items": [
+      {
+        "q": "Why did the speaker use to write out entire talks?",
+        "options": [
+          "To meet a teacher’s requirement",
+          "To avoid leaving anything out",
+          "To check how long each talk would take"
+        ],
+        "accept": [
+          "To avoid leaving anything out"
+        ],
+        "why": "Докладчик боялся что-нибудь забыть. Выражение leave something out означает «упустить что-то»."
+      },
+      {
+        "q": "What forced the speaker to change plans?",
+        "options": [
+          "Someone interrupted the talk.",
+          "The board fell off the wall.",
+          "A draught scattered the notes."
+        ],
+        "accept": [
+          "A draught scattered the notes."
+        ],
+        "why": "Окно распахнулось, и листы разлетелись. A draught — сквозняк, scatter — разбросать."
+      },
+      {
+        "q": "How did the audience respond to the drawing?",
+        "options": [
+          "They asked about the experiment.",
+          "They helped collect the notes.",
+          "They asked for a written explanation."
+        ],
+        "accept": [
+          "They asked about the experiment."
+        ],
+        "why": "Сразу после рисунка слушатели стали задавать вопросы об опыте. Реплика people started asking questions показывает, что они включились в обсуждение."
+      },
+      {
+        "q": "Which sketch appears on the final cue card?",
+        "options": [
+          "A battery and a lamp",
+          "A swinging pendulum",
+          "A lens and a beam of light"
+        ],
+        "accept": [
+          "A swinging pendulum"
+        ],
+        "why": "На карточке виден шар на нити. Дуга и пунктир отмечают размах маятника. В записи диктор упоминает только a sketch, поэтому здесь важен кадр."
+      }
+    ],
+    "transfer": "A classmate has five minutes to explain a new invention. What would you put on a single cue card, and why?",
+    "reply": "What if they have to quote a figure exactly?",
+    "text": [
+      "I used to write out every word of my talks because I was terrified of forgetting something.",
+      "One afternoon, a window blew open and half my notes went flying across the room.",
+      "I drew the experiment on the board, and suddenly people started asking questions about it.",
+      "These days, I take just one small card with a sketch and three key words."
+    ]
+  },
+  {
+    "title": "What drove up the rent?",
+    "module": 2,
+    "look": "Сопоставь цифры для двух городов. Подумай, какой вывод можно сделать о галерее.",
+    "items": [
+      {
+        "q": "Which building found a new use?",
+        "options": [
+          "A ferry terminal",
+          "A bakery",
+          "A block of flats"
+        ],
+        "accept": [
+          "A ferry terminal"
+        ],
+        "why": "Старый паромный терминал превратили в галерею. Оборот found a new use передаёт идею смены назначения здания."
+      },
+      {
+        "q": "What happened to the bakery’s sales at weekends?",
+        "options": [
+          "They rose by a tenth.",
+          "They started to fall.",
+          "They were twice as high as before."
+        ],
+        "accept": [
+          "They were twice as high as before."
+        ],
+        "why": "Doubled означает, что выручка выросла вдвое. Рост на десятую часть относится к аренде."
+      },
+      {
+        "q": "By how much did the monthly rent in the speaker’s town increase in the chart?",
+        "options": [
+          "£70",
+          "£80",
+          "£100"
+        ],
+        "accept": [
+          "£80"
+        ],
+        "why": "В городе с галереей аренда выросла с 800 до 880 фунтов. Разница составляет 80 фунтов. В соседнем городе прибавка составила 70 фунтов."
+      },
+      {
+        "q": "Why does the comparison matter?",
+        "options": [
+          "It rules out any effect of the gallery.",
+          "It shows that visitors rented most of the flats.",
+          "It suggests other factors may have pushed up rents."
+        ],
+        "accept": [
+          "It suggests other factors may have pushed up rents."
+        ],
+        "why": "В соседнем городе при пустующем терминале аренда выросла на те же 10 %. Сравнение даёт повод изучить другие причины. Влияние галереи остаётся открытым вопросом."
+      }
+    ],
+    "transfer": "A university plans to open a campus in a small town. Who might benefit and who might struggle? Use an example and qualify your conclusion.",
+    "reply": "Wouldn’t new jobs make up for higher rents?",
+    "text": [
+      "When the old ferry terminal became a gallery, visitors started pouring into our seaside town.",
+      "The bakery doubled its weekend sales, but the rent on our flat went up too.",
+      "My neighbours blamed the gallery until we checked the figures for a nearby town.",
+      "Rents had risen there just as fast, even though its ferry terminal was still empty."
+    ]
+  },
+  {
+    "title": "A sandwich after class",
+    "module": 3,
+    "look": "Обрати внимание на очередь и новую систему выдачи. Сравни число заказов с числом полученных сэндвичей.",
+    "items": [
+      {
+        "q": "What problem did the canteen face at closing time?",
+        "options": [
+          "It often ran out of bread.",
+          "It threw away food that was still fresh.",
+          "It had too few places to sit."
+        ],
+        "accept": [
+          "It threw away food that was still fresh."
+        ],
+        "why": "Perfectly good подчёркивает, что сэндвичи были вполне пригодны в пищу. Их всё равно выбрасывали."
+      },
+      {
+        "q": "Why did some students hesitate to take the free food?",
+        "options": [
+          "They felt awkward standing in the queue.",
+          "They had to buy something else first.",
+          "They could only collect it before class."
+        ],
+        "accept": [
+          "They felt awkward standing in the queue."
+        ],
+        "why": "Студентам было неловко в очереди. Felt awkward по смыслу близко к felt uncomfortable."
+      },
+      {
+        "q": "According to the final graphic, how many reserved sandwiches went uncollected?",
+        "options": [
+          "Nine",
+          "Twelve",
+          "Three"
+        ],
+        "accept": [
+          "Three"
+        ],
+        "why": "На экране 12 сэндвичей забронированы, выданы 9. Разница в три сэндвича показывает, почему одних данных о бронировании мало."
+      },
+      {
+        "q": "What does the speaker recommend before expanding the scheme?",
+        "options": [
+          "Checking how many orders are picked up",
+          "Limiting reservations to first-year students",
+          "Installing more lockers beside the canteen"
+        ],
+        "accept": [
+          "Checking how many orders are picked up"
+        ],
+        "why": "Before we buy more lockers задаёт порядок действий. Сначала предлагают проверить фактическую выдачу. Pick up здесь значит «забрать»."
+      }
+    ],
+    "transfer": "Your library wants to lend laptops to students who cannot afford one. Propose a discreet way to collect them and a measure of success.",
+    "reply": "How would you change the plan if a third of the laptops stayed uncollected?",
+    "text": [
+      "Our campus canteen has been throwing away perfectly good sandwiches at the end of each day.",
+      "We tried offering them for free, but the queue made some students feel uncomfortable.",
+      "Now anyone can reserve a sandwich online and collect it from a locker after class.",
+      "Before we buy more lockers, we should check how much food actually gets collected."
+    ]
+  }
+]

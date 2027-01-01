@@ -1,6 +1,8 @@
 * text=auto eol=lf
 *.pdf binary
 *.zip binary
+*.webm binary
+*.mp3 binary
 *.png binary
 *.webp binary
 vendor/** linguist-vendored

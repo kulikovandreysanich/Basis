@@ -1,0 +1,2521 @@
+{
+  "questions": {
+    "1.1": {
+      "title": "Красота и фильтры",
+      "goal": "Разбери один фильтр. Что он меняет на фото и как со временем может изменить представление о красоте?",
+      "links": [
+        [
+          "Ауд. 1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250070"
+        ],
+        [
+          "ДЗ 1.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250106"
+        ]
+      ],
+      "transfer": "A school lets students retouch their yearbook photos. What rule would you suggest, and whose views would you ask for?",
+      "reply": "What if a student would rather miss the photo than show a scar?",
+      "phrases": [
+        {
+          "en": "shape beauty standards",
+          "ru": "формировать стандарты красоты",
+          "gap": "Even the faces on toy boxes can ___ beauty standards.",
+          "accept": [
+            "shape",
+            "influence",
+            "affect",
+            "mould",
+            "mold"
+          ],
+          "example": "The models a sports brand hires can shape beauty standards."
+        },
+        {
+          "en": "blur the line between",
+          "ru": "стирать грань между",
+          "gap": "Filters can blur the line ___ a photo and a drawing.",
+          "accept": [
+            "between"
+          ],
+          "example": "A realistic avatar can blur the line between a person and a character."
+        },
+        {
+          "en": "promote inclusivity",
+          "ru": "помогать разным людям чувствовать себя принятыми",
+          "gap": "Showing different body types can promote ___.",
+          "accept": [
+            "inclusivity",
+            "inclusion"
+          ],
+          "example": "One way to promote inclusivity is to let students choose how they are photographed."
+        }
+      ]
+    },
+    "1.2": {
+      "title": "Маргит и новые жители",
+      "goal": "Свяжи статью о Маргите с видео о Шейне. Кому переезд новых жителей помог и кто из-за него пострадал?",
+      "links": [
+        [
+          "ДЗ 2.0",
+          "https://lms.mipt.ru/mod/page/view.php?id=250115"
+        ],
+        [
+          "Ауд. 2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250082"
+        ]
+      ],
+      "transfer": "A university plans to build a campus in a small town. Who would benefit, and who might have to move?",
+      "reply": "But wouldn’t new jobs make up for the higher rents?",
+      "phrases": [
+        {
+          "en": "undergo a makeover",
+          "ru": "преобразиться внешне",
+          "gap": "The old station is about to undergo a ___.",
+          "accept": [
+            "makeover",
+            "transformation"
+          ],
+          "example": "The council wants the whole seafront to undergo a makeover."
+        },
+        {
+          "en": "drive up rents",
+          "ru": "поднимать стоимость аренды",
+          "gap": "A surge in demand for student flats can drive ___ rents.",
+          "accept": [
+            "up"
+          ],
+          "example": "Short-term holiday lets can drive up rents for local families."
+        },
+        {
+          "en": "benefit from",
+          "ru": "получать пользу от",
+          "gap": "How do residents benefit ___ tourism?",
+          "accept": [
+            "from"
+          ],
+          "example": "Local cafés could benefit from longer library opening hours."
+        }
+      ]
+    },
+    "1.3": {
+      "title": "Почему Дейв не сдаётся",
+      "goal": "Назови препятствие и объясни, что побуждает Дейва продолжать. Подтверди мысль сценой из фильма.",
+      "links": [
+        [
+          "ДЗ 3.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250127"
+        ],
+        [
+          "Ауд. 3.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250095"
+        ]
+      ],
+      "transfer": "Your town twice rejected a plan for an evening bus. How would you decide whether to try a third time?",
+      "reply": "What if the council has good reasons to say no?",
+      "phrases": [
+        {
+          "en": "face rejection",
+          "ru": "сталкиваться с отказом",
+          "gap": "Even experienced writers face ___ when publishers turn down their work.",
+          "accept": [
+            "rejection"
+          ],
+          "example": "Students who face rejection often want feedback on their applications."
+        },
+        {
+          "en": "stand up to",
+          "ru": "дать отпор кому-либо",
+          "gap": "It takes courage to stand up ___ a powerful sponsor.",
+          "accept": [
+            "to"
+          ],
+          "example": "It was easier to stand up to the bully with a friend beside me."
+        },
+        {
+          "en": "make a difference",
+          "ru": "менять что-то к лучшему",
+          "gap": "Would one extra bus really make a ___?",
+          "accept": [
+            "difference"
+          ],
+          "example": "A small grant can make a difference to a family business."
+        }
+      ]
+    },
+    "2.1": {
+      "title": "Личные границы в семье",
+      "goal": "Приведи пример, когда близкие хотели помочь, но помешали человеку высказать свои желания.",
+      "links": [
+        [
+          "Ауд. 1.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250071"
+        ],
+        [
+          "ДЗ 1.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250107"
+        ]
+      ],
+      "transfer": "Your parents keep posting photos of you in a family chat. How would you ask them to stop without starting a row?",
+      "reply": "Would your rule also apply to a photo of the whole family?",
+      "phrases": [
+        {
+          "en": "set boundaries",
+          "ru": "устанавливать личные границы",
+          "gap": "I need to set ___ with relatives who read my messages.",
+          "accept": [
+            "boundaries",
+            "limits"
+          ],
+          "example": "It helps to set boundaries before moving in with a friend."
+        },
+        {
+          "en": "weigh in on",
+          "ru": "высказаться по поводу",
+          "gap": "Everyone wanted to weigh in ___ my choice of degree.",
+          "accept": [
+            "on"
+          ],
+          "example": "I asked my cousins to weigh in on my plans for the summer."
+        },
+        {
+          "en": "mean well",
+          "ru": "желать добра",
+          "gap": "My parents mean ___, but their daily calls put me under pressure.",
+          "accept": [
+            "well"
+          ],
+          "example": "Friends who offer advice usually mean well."
+        }
+      ]
+    },
+    "2.2": {
+      "title": "Свой выбор и ожидания семьи",
+      "goal": "Сравни два образа жизни. Какой поможет тебе добиться своей цели и как на выбор влияют ожидания семьи?",
+      "links": [
+        [
+          "Ауд. 2.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250083"
+        ],
+        [
+          "ДЗ 2.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250116"
+        ]
+      ],
+      "transfer": "You can join the family business or take a low-paid internship abroad. Which would you choose for the next year, and why?",
+      "reply": "How would your answer change if your family depended on your income?",
+      "phrases": [
+        {
+          "en": "live up to expectations",
+          "ru": "оправдывать ожидания",
+          "gap": "It is hard to live up ___ expectations when nobody tells you what they want.",
+          "accept": [
+            "to"
+          ],
+          "example": "He chose law to live up to expectations at home."
+        },
+        {
+          "en": "fulfil an ambition",
+          "ru": "осуществить давнюю мечту",
+          "gap": "Moving to the coast could help her fulfil an ___ to teach sailing.",
+          "accept": [
+            "ambition",
+            "aspiration"
+          ],
+          "example": "Joining the orchestra would help me fulfil an ambition I have had since childhood."
+        },
+        {
+          "en": "come to terms with",
+          "ru": "смириться с чем-либо",
+          "gap": "It took me months to come to terms ___ the change of plan.",
+          "accept": [
+            "with"
+          ],
+          "example": "My father had to come to terms with my decision to leave."
+        }
+      ]
+    },
+    "2.3": {
+      "title": "Лондон и небольшие города",
+      "goal": "Объясни подтекст реплики о провинции. Выбери сцену, в которой видна разница во взглядах героев.",
+      "links": [
+        [
+          "ДЗ 3.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250127"
+        ],
+        [
+          "Ауд. 3.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250095"
+        ]
+      ],
+      "transfer": "A company recruits graduates only from the capital. How would you persuade it to interview candidates from smaller towns?",
+      "reply": "If travel costs are the main problem, does that still count as prejudice?",
+      "phrases": [
+        {
+          "en": "look down on",
+          "ru": "смотреть свысока на",
+          "gap": "Some recruiters look down ___ applicants with a regional accent.",
+          "accept": [
+            "on",
+            "upon"
+          ],
+          "example": "People who look down on rural schools often know very little about them."
+        },
+        {
+          "en": "challenge a stereotype",
+          "ru": "поставить стереотип под сомнение",
+          "gap": "An unexpected success story can challenge a ___.",
+          "accept": [
+            "stereotype",
+            "preconception"
+          ],
+          "example": "One interview can challenge a stereotype about life outside the capital."
+        },
+        {
+          "en": "bridge a divide",
+          "ru": "преодолеть разрыв между группами",
+          "gap": "Can a joint project help bridge a ___ between two communities?",
+          "accept": [
+            "divide",
+            "gap"
+          ],
+          "example": "A student exchange could bridge a divide between city and village schools."
+        }
+      ]
+    },
+    "3.1": {
+      "title": "Дейв как пример",
+      "goal": "Назови поступок Дейва и реакцию окружающих. Что это говорит о нём как о примере для других?",
+      "links": [
+        [
+          "ДЗ 3.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250127"
+        ],
+        [
+          "Ауд. 1.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250072"
+        ]
+      ],
+      "transfer": "A team captain admits that the winning goal broke the rules. What could younger players learn from that decision?",
+      "reply": "Would you still praise the captain if the whole team lost its place in the final?",
+      "phrases": [
+        {
+          "en": "set an example",
+          "ru": "подавать пример",
+          "gap": "Team leaders can set an ___ by admitting mistakes.",
+          "accept": [
+            "example"
+          ],
+          "example": "I try to set an example by arriving before the lesson starts."
+        },
+        {
+          "en": "take the lead",
+          "ru": "взять инициативу на себя",
+          "gap": "Who will take the ___ in organising the first meeting?",
+          "accept": [
+            "lead",
+            "initiative"
+          ],
+          "example": "When nobody knew what to do, a first-year student offered to take the lead."
+        },
+        {
+          "en": "earn respect",
+          "ru": "заслужить уважение",
+          "gap": "You can earn ___ by treating junior staff fairly.",
+          "accept": [
+            "respect"
+          ],
+          "example": "It takes more than a title to earn respect."
+        }
+      ]
+    },
+    "3.2": {
+      "title": "Природа и стресс",
+      "goal": "Опиши, что помогло тебе справиться с напряжением на природе. В каких условиях это может не сработать?",
+      "links": [
+        [
+          "ДЗ 2.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250118"
+        ],
+        [
+          "Ауд. 2.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250084"
+        ]
+      ],
+      "transfer": "You have twenty minutes between exams and it is raining. How would you use the break, and how would you tell if it helped?",
+      "reply": "How could you tell whether the fresh air helped or you just needed a break?",
+      "phrases": [
+        {
+          "en": "cope with pressure",
+          "ru": "справляться с давлением",
+          "gap": "How do you cope ___ pressure before a performance?",
+          "accept": [
+            "with"
+          ],
+          "example": "Talking to a teammate helps me cope with pressure."
+        },
+        {
+          "en": "clear my head",
+          "ru": "проветрить голову",
+          "gap": "I went for a short walk to clear my ___.",
+          "accept": [
+            "head",
+            "mind"
+          ],
+          "example": "When I get stuck on a proof, I go outside to clear my head."
+        },
+        {
+          "en": "feel more focused",
+          "ru": "чувствовать, что мне легче сосредоточиться",
+          "gap": "After a quiet break, I feel more ___ and make fewer mistakes.",
+          "accept": [
+            "focused",
+            "focussed"
+          ],
+          "example": "I feel more focused when I leave my phone in another room."
+        }
+      ]
+    },
+    "3.3": {
+      "title": "Что значит быть хорошим родителем",
+      "goal": "Опиши хотя бы три стиля воспитания, которые обсуждали на занятии. Сравни два из них на примере одной ситуации.",
+      "links": [
+        [
+          "Ауд. 1.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250072"
+        ],
+        [
+          "ДЗ 1.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250107"
+        ]
+      ],
+      "transfer": "A twelve-year-old wants to travel to a new club alone. How might three different parents respond, and which approach would you recommend?",
+      "reply": "Would you say the same if the child had already missed the last bus home once?",
+      "phrases": [
+        {
+          "en": "give someone space",
+          "ru": "дать человеку личное пространство",
+          "gap": "Sometimes the kindest thing is to give someone ___ to think.",
+          "accept": [
+            "space",
+            "room"
+          ],
+          "example": "You can give someone space and still be ready to help."
+        },
+        {
+          "en": "set limits",
+          "ru": "устанавливать ограничения",
+          "gap": "Should parents set ___ on how late a child can stay out?",
+          "accept": [
+            "limits",
+            "restrictions"
+          ],
+          "example": "We set limits on screen time together."
+        },
+        {
+          "en": "encourage independence",
+          "ru": "поощрять самостоятельность",
+          "gap": "Letting children plan a journey can encourage ___.",
+          "accept": [
+            "independence",
+            "self-reliance"
+          ],
+          "example": "One way to encourage independence is to let a child manage a small budget."
+        }
+      ]
+    },
+    "4.1": {
+      "title": "Правила детства",
+      "goal": "Вспомни одно правило из детства. Как ты воспринимал его тогда и что думаешь о нём сейчас?",
+      "links": [
+        [
+          "Ауд. 1.4",
+          "https://lms.mipt.ru/mod/page/view.php?id=250073"
+        ],
+        [
+          "ДЗ 1.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250108"
+        ]
+      ],
+      "transfer": "Your flatmates want to bring back a rule from their childhood homes. Which rule would you accept, change or reject?",
+      "reply": "Should someone who works nights have to follow the same cleaning routine?",
+      "phrases": [
+        {
+          "en": "do household chores",
+          "ru": "выполнять домашние обязанности",
+          "gap": "My brother and I had to do household ___ before we went out.",
+          "accept": [
+            "chores",
+            "tasks"
+          ],
+          "example": "We take turns to do household chores at the weekend."
+        },
+        {
+          "en": "used to resent",
+          "ru": "раньше сердиться из-за чего-либо",
+          "gap": "I used ___ resent having to share a room.",
+          "accept": [
+            "to"
+          ],
+          "example": "I used to resent my early bedtime."
+        },
+        {
+          "en": "in retrospect",
+          "ru": "оглядываясь назад",
+          "gap": "In ___, I can see why we had a curfew.",
+          "accept": [
+            "retrospect"
+          ],
+          "example": "The rule seems quite reasonable in retrospect."
+        }
+      ]
+    },
+    "4.2": {
+      "title": "Возрождение традиций",
+      "goal": "Покажи на примере из статьи о шерстяных изделиях, как мастер мог бы передать навык новому поколению.",
+      "links": [
+        [
+          "ДЗ 2.5.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250120"
+        ],
+        [
+          "Ауд. 2.6",
+          "https://lms.mipt.ru/mod/page/view.php?id=250087"
+        ]
+      ],
+      "transfer": "A museum has money for either a craft video series or a weekly workshop. Which would help local teenagers learn the skill, and why?",
+      "reply": "How would you reach young people who live hours away from the museum?",
+      "phrases": [
+        {
+          "en": "revive a tradition",
+          "ru": "возродить традицию",
+          "gap": "Local dancers hope to revive a ___ that died out decades ago.",
+          "accept": [
+            "tradition",
+            "custom"
+          ],
+          "example": "A village festival can revive a tradition of telling stories in the local language."
+        },
+        {
+          "en": "pass a skill on",
+          "ru": "передавать навык дальше",
+          "gap": "You can pass a skill ___ to a classmate by working together.",
+          "accept": [
+            "on",
+            "down"
+          ],
+          "example": "To pass a skill on, you need to let the learner make mistakes."
+        },
+        {
+          "en": "keep a craft alive",
+          "ru": "сохранять ремесло",
+          "gap": "Can online sales keep a craft ___ if nobody trains apprentices?",
+          "accept": [
+            "alive"
+          ],
+          "example": "Regular orders help keep a craft alive between tourist seasons."
+        }
+      ]
+    },
+    "4.3": {
+      "title": "Смартфоны и общение",
+      "goal": "Обоснуй свою позицию на примере ужина в ресторане. Затем приведи случай, когда телефон сыграл противоположную роль.",
+      "links": [
+        [
+          "ДЗ 3.0",
+          "https://lms.mipt.ru/mod/page/view.php?id=250125"
+        ],
+        [
+          "ДЗ 3.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250126"
+        ]
+      ],
+      "transfer": "At a reunion, one friend is joining by video and everyone else is at the table. How would you handle phones during the meal?",
+      "reply": "Would it be fair to ask the friend on the screen to leave halfway through?",
+      "phrases": [
+        {
+          "en": "stay in touch",
+          "ru": "поддерживать связь",
+          "gap": "We stay in ___ through a weekly video call.",
+          "accept": [
+            "touch",
+            "contact"
+          ],
+          "example": "Voice notes help my grandparents stay in touch with us."
+        },
+        {
+          "en": "interrupt a conversation",
+          "ru": "прервать разговор",
+          "gap": "A single alert can interrupt a ___ just as it gets interesting.",
+          "accept": [
+            "conversation",
+            "discussion",
+            "chat"
+          ],
+          "example": "I try not to interrupt a conversation to check a score."
+        },
+        {
+          "en": "take a digital detox",
+          "ru": "устроить перерыв от цифровых устройств",
+          "gap": "Our group decided to take a digital ___ over the weekend.",
+          "accept": [
+            "detox",
+            "break"
+          ],
+          "example": "You could take a digital detox for a day and see what you miss."
+        }
+      ]
+    },
+    "5.1": {
+      "title": "Достижения и ценности",
+      "goal": "Выбери одно достижение шеф-повара. Что в нём можно измерить и какое личное качество за ним стоит?",
+      "links": [
+        [
+          "ДЗ 1.4.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250110"
+        ],
+        [
+          "Ауд. 1.5",
+          "https://lms.mipt.ru/mod/page/view.php?id=250074"
+        ]
+      ],
+      "transfer": "Two students enter a design contest. One wins a prize and the other builds a tool the whole department uses. Whom would you invite to speak, and why?",
+      "reply": "What if the prize winner spent months helping the other student?",
+      "phrases": [
+        {
+          "en": "measure success",
+          "ru": "измерять успех",
+          "gap": "How do you measure ___ when there are no marks or prizes?",
+          "accept": [
+            "success",
+            "progress"
+          ],
+          "example": "Some teams measure success by the number of returning customers."
+        },
+        {
+          "en": "put in the effort",
+          "ru": "прикладывать усилия",
+          "gap": "Talent alone won’t help if you never put ___ the effort.",
+          "accept": [
+            "in"
+          ],
+          "example": "I was willing to put in the effort once I saw how the project could help."
+        },
+        {
+          "en": "take pride in",
+          "ru": "гордиться чем-либо",
+          "gap": "What part of your work do you take pride ___?",
+          "accept": [
+            "in"
+          ],
+          "example": "I take pride in explaining difficult ideas clearly."
+        }
+      ]
+    },
+    "5.2": {
+      "title": "Сигналы мозга и приватность",
+      "goal": "Сначала опиши, что учёным удалось восстановить по сигналам мозга. Затем предположи, как технология может повлиять на частную жизнь.",
+      "links": [
+        [
+          "ДЗ 2.7.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250122"
+        ],
+        [
+          "ДЗ 3.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250128"
+        ]
+      ],
+      "transfer": "Imagine a headset that estimates how closely students are paying attention. What should a lecturer be allowed to see, and who should decide?",
+      "reply": "If only the class average is shown, would you still ask each student for permission?",
+      "phrases": [
+        {
+          "en": "decode brain activity",
+          "ru": "расшифровывать сигналы мозга",
+          "gap": "The team hopes to decode brain ___ recorded during the task.",
+          "accept": [
+            "activity",
+            "signals",
+            "waves"
+          ],
+          "example": "What could a computer learn to do if it could decode brain activity more accurately?"
+        },
+        {
+          "en": "eavesdrop on",
+          "ru": "тайно подслушивать",
+          "gap": "A hidden microphone could let someone eavesdrop ___ our discussion.",
+          "accept": [
+            "on",
+            "upon"
+          ],
+          "example": "Could an app eavesdrop on a private call without us noticing?"
+        },
+        {
+          "en": "give informed consent",
+          "ru": "давать информированное согласие",
+          "gap": "Participants need time to ask questions before they give informed ___.",
+          "accept": [
+            "consent"
+          ],
+          "example": "How can a volunteer give informed consent if the instructions are unclear?"
+        }
+      ]
+    },
+    "5.3": {
+      "title": "Успех банка Дейва",
+      "goal": "Предложи банку Дейва один финансовый и один социальный показатель. Как собрать данные для второго?",
+      "links": [
+        [
+          "Ауд. 3.5",
+          "https://lms.mipt.ru/mod/page/view.php?id=250097"
+        ],
+        [
+          "ДЗ 3.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250127"
+        ]
+      ],
+      "transfer": "A neighbourhood café trains unemployed teenagers and breaks even. How would you decide whether it deserves another year of support?",
+      "reply": "What if most trainees find jobs but leave the neighbourhood?",
+      "phrases": [
+        {
+          "en": "turn a profit",
+          "ru": "начать приносить прибыль",
+          "gap": "The café covered its costs in March but did not turn a ___ until May.",
+          "accept": [
+            "profit"
+          ],
+          "example": "A new shop may take a year to turn a profit."
+        },
+        {
+          "en": "widen access to credit",
+          "ru": "расширять доступ к кредитам",
+          "gap": "Would smaller loans widen access ___ credit for new businesses?",
+          "accept": [
+            "to"
+          ],
+          "example": "The cooperative wants to widen access to credit in rural areas."
+        },
+        {
+          "en": "have a measurable impact",
+          "ru": "давать измеримый эффект",
+          "gap": "Did the scheme have a measurable impact ___ local employment?",
+          "accept": [
+            "on",
+            "upon"
+          ],
+          "example": "A free bus pass could have a measurable impact on attendance."
+        }
+      ]
+    },
+    "6.1": {
+      "title": "Внешность и происхождение",
+      "goal": "Сравни отношение двух поколений к внешности или происхождению человека. Приведи пример из текста Зефанайи и оговори исключение.",
+      "links": [
+        [
+          "Ауд. 1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250070"
+        ],
+        [
+          "ДЗ 1.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250106"
+        ]
+      ],
+      "transfer": "A music school wants applicants to audition behind a screen. Which assumptions might disappear, and which might remain?",
+      "reply": "Could hiding the performer put someone with strong stage presence at a disadvantage?",
+      "phrases": [
+        {
+          "en": "judge by appearances",
+          "ru": "судить по внешности",
+          "gap": "It is easy to judge ___ appearances when interviews last two minutes.",
+          "accept": [
+            "by",
+            "from"
+          ],
+          "example": "I try not to judge by appearances when I meet a new class."
+        },
+        {
+          "en": "make assumptions",
+          "ru": "делать предположения без достаточных оснований",
+          "gap": "Interviewers sometimes make ___ about a person based on their accent.",
+          "accept": [
+            "assumptions",
+            "judgements",
+            "judgments"
+          ],
+          "example": "A school name alone can lead people to make assumptions about family income."
+        },
+        {
+          "en": "face prejudice",
+          "ru": "сталкиваться с предубеждением",
+          "gap": "Students can face ___ simply because of where they grew up.",
+          "accept": [
+            "prejudice",
+            "discrimination",
+            "bias"
+          ],
+          "example": "Newcomers may face prejudice even when they speak the local language fluently."
+        }
+      ]
+    },
+    "6.2": {
+      "title": "Отъезд из мегаполисов",
+      "goal": "Объясни на примере Маргита, почему люди уезжают из мегаполисов. Что мешает распространить этот вывод на всех?",
+      "links": [
+        [
+          "ДЗ 2.0",
+          "https://lms.mipt.ru/mod/page/view.php?id=250115"
+        ],
+        [
+          "ДЗ 2.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250117"
+        ]
+      ],
+      "transfer": "Most of a company’s employees can now work remotely. What might make them leave a big city, and what could persuade them to stay?",
+      "reply": "Would a cheaper home still appeal if you had to buy a car to get anywhere?",
+      "phrases": [
+        {
+          "en": "move away from",
+          "ru": "уезжать из",
+          "gap": "Some graduates move away ___ the capital to be near their families.",
+          "accept": [
+            "from"
+          ],
+          "example": "I would move away from the city if I could keep my job."
+        },
+        {
+          "en": "a shortage of housing",
+          "ru": "нехватка жилья",
+          "gap": "The town has a shortage ___ affordable housing near the station.",
+          "accept": [
+            "of"
+          ],
+          "example": "A shortage of housing can make it hard for a school to recruit teachers."
+        },
+        {
+          "en": "feel the pinch",
+          "ru": "ощущать нехватку денег",
+          "gap": "When food and rent both go up, students feel the ___.",
+          "accept": [
+            "pinch",
+            "squeeze"
+          ],
+          "example": "Families on a fixed income are often the first to feel the pinch."
+        }
+      ]
+    },
+    "6.3": {
+      "title": "Кто прочтёт свиток",
+      "goal": "Опиши, что удалось различить на свитке с помощью алгоритма. Как независимый эксперт мог бы проверить результат?",
+      "links": [
+        [
+          "ДЗ 3.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250128"
+        ],
+        [
+          "Ауд. 3.4",
+          "https://lms.mipt.ru/mod/page/view.php?id=250096"
+        ]
+      ],
+      "transfer": "An archive has a damaged diary. A computer and a historian read the same name differently. What should appear in the published version?",
+      "reply": "If a second program gives the same name, what else would you check?",
+      "phrases": [
+        {
+          "en": "decipher a scroll",
+          "ru": "расшифровать свиток",
+          "gap": "Faded ink made it hard to ___ a scroll found in the archive.",
+          "accept": [
+            "decipher",
+            "decode",
+            "read"
+          ],
+          "example": "A team might take years to decipher a scroll written in an unfamiliar script."
+        },
+        {
+          "en": "make out the ink",
+          "ru": "разглядеть чернила",
+          "gap": "Even under a bright lamp, I could barely make ___ the ink on the page.",
+          "accept": [
+            "out"
+          ],
+          "example": "Enlarging the image helped us make out the ink near the edge."
+        },
+        {
+          "en": "scrutinise the evidence",
+          "ru": "тщательно изучить доказательства",
+          "gap": "Before accepting a new reading, scholars need to ___ the evidence.",
+          "accept": [
+            "scrutinise",
+            "scrutinize",
+            "examine",
+            "inspect",
+            "review",
+            "assess",
+            "study",
+            "evaluate"
+          ],
+          "example": "Inviting another team to scrutinise the evidence could reveal a mistake."
+        }
+      ]
+    },
+    "7.1": {
+      "title": "Влияние братьев и сестёр",
+      "goal": "Вспомни одну привычку, которую ребёнок перенял у брата или сестры. На какое решение она могла повлиять позже?",
+      "links": [
+        [
+          "Ауд. 1.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250071"
+        ],
+        [
+          "Ауд. 1.4",
+          "https://lms.mipt.ru/mod/page/view.php?id=250073"
+        ]
+      ],
+      "transfer": "Two unrelated students share a room for a year. Which study habit might one copy from the other, and what could change as a result?",
+      "reply": "How would you tell the difference between admiration and pressure to fit in?",
+      "phrases": [
+        {
+          "en": "look up to",
+          "ru": "равняться на кого-либо",
+          "gap": "Who did you look up ___ when you were at school?",
+          "accept": [
+            "to"
+          ],
+          "example": "I look up to my sister because she asks for help when she needs it."
+        },
+        {
+          "en": "pick up a habit",
+          "ru": "перенять привычку",
+          "gap": "Children can pick ___ a habit without noticing it.",
+          "accept": [
+            "up"
+          ],
+          "example": "I tend to pick up a habit more quickly if a friend practises it with me."
+        },
+        {
+          "en": "influence a decision",
+          "ru": "повлиять на решение",
+          "gap": "Could one conversation ___ a decision about where to study?",
+          "accept": [
+            "influence",
+            "affect",
+            "shape",
+            "change",
+            "sway",
+            "alter"
+          ],
+          "example": "A casual remark can influence a decision that matters for years."
+        }
+      ]
+    },
+    "7.2": {
+      "title": "Образ жизни и ценности",
+      "goal": "Сопоставь свой обычный день с тем, как хотелось бы жить. Какие ценности и обстоятельства объясняют разницу?",
+      "links": [
+        [
+          "Ауд. 2.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250083"
+        ],
+        [
+          "ДЗ 2.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250116"
+        ]
+      ],
+      "transfer": "You care about sustainability, but a longer commute would leave less time for your family. How would you choose where to live?",
+      "reply": "Can you name a value you would refuse to compromise on, even to save time?",
+      "phrases": [
+        {
+          "en": "reflect my values",
+          "ru": "отражать мои ценности",
+          "gap": "I want my everyday choices to reflect my ___.",
+          "accept": [
+            "values",
+            "principles",
+            "beliefs"
+          ],
+          "example": "The way I spend my free time should reflect my values."
+        },
+        {
+          "en": "align with",
+          "ru": "согласовываться с чем-либо",
+          "gap": "Does your weekly routine align ___ your long-term goals?",
+          "accept": [
+            "with"
+          ],
+          "example": "A well-paid job may still fail to align with your priorities."
+        },
+        {
+          "en": "make the most of",
+          "ru": "максимально использовать",
+          "gap": "We have only one free afternoon. How can we make the most ___ it?",
+          "accept": [
+            "of"
+          ],
+          "example": "I cycle to campus to make the most of the daylight."
+        }
+      ]
+    },
+    "7.3": {
+      "title": "Знакомства в начале карьеры",
+      "goal": "Придумай первую реплику при знакомстве с наставником. Чем вы могли бы помочь друг другу?",
+      "links": [
+        [
+          "Ауд. 3.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250094"
+        ],
+        [
+          "Ауд. 1.6",
+          "https://lms.mipt.ru/mod/page/view.php?id=252919"
+        ]
+      ],
+      "transfer": "You have two minutes with a researcher you admire after a talk. What would you say, and how would you follow up the next day?",
+      "reply": "What could you offer someone who already knows far more than you do?",
+      "phrases": [
+        {
+          "en": "build a network",
+          "ru": "создать сеть профессиональных контактов",
+          "gap": "A summer school can help you build a ___ of professional contacts.",
+          "accept": [
+            "network",
+            "circle"
+          ],
+          "example": "I started to build a network by volunteering at conferences."
+        },
+        {
+          "en": "approach a mentor",
+          "ru": "обратиться к наставнику",
+          "gap": "How would you ___ a mentor for advice on your first project?",
+          "accept": [
+            "approach",
+            "contact"
+          ],
+          "example": "It is easier to approach a mentor with one specific question."
+        },
+        {
+          "en": "get in touch",
+          "ru": "связаться с кем-либо",
+          "gap": "Please get in ___ with the lab after the seminar.",
+          "accept": [
+            "touch",
+            "contact"
+          ],
+          "example": "A short message is often the easiest way to get in touch."
+        }
+      ]
+    },
+    "8.1": {
+      "title": "Телефоны в семье",
+      "goal": "Предложи семейное правило для телефонов за столом. Обоснуй его примером из видео или статьи и назови исключение.",
+      "links": [
+        [
+          "ДЗ 3.0",
+          "https://lms.mipt.ru/mod/page/view.php?id=250125"
+        ],
+        [
+          "Ауд. 1.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250071"
+        ]
+      ],
+      "transfer": "Three generations meet every Sunday. What phone rule could a teenager, a parent and a grandparent all agree to try for a month?",
+      "reply": "Would you make an exception for a grandparent who uses a phone to hear the conversation better?",
+      "phrases": [
+        {
+          "en": "bring people closer",
+          "ru": "сближать людей",
+          "gap": "Can sharing old family photos bring people ___ even when they live far apart?",
+          "accept": [
+            "closer",
+            "together",
+            "closer together"
+          ],
+          "example": "A shared joke in a group chat can bring people closer."
+        },
+        {
+          "en": "get in the way of",
+          "ru": "мешать чему-либо",
+          "gap": "Constant messages can get in the way ___ a proper conversation.",
+          "accept": [
+            "of"
+          ],
+          "example": "I let work calls get in the way of family dinners."
+        },
+        {
+          "en": "put a phone away",
+          "ru": "убрать телефон",
+          "gap": "Could you put your phone ___ while we eat?",
+          "accept": [
+            "away",
+            "down"
+          ],
+          "example": "I find it easier to put a phone away if everyone else does the same."
+        }
+      ]
+    },
+    "8.2": {
+      "title": "Зефанайя и предубеждения",
+      "goal": "Свяжи эпизод из биографии Зефанайи с его отношением к учёбе. Какое качество помогло ему продолжать?",
+      "links": [
+        [
+          "ДЗ 1.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250106"
+        ],
+        [
+          "Ауд. 1.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250071"
+        ]
+      ],
+      "transfer": "A student tells excellent stories but struggles with written tests. How could a teacher recognise that talent while still helping the student write?",
+      "reply": "Would an audio assignment be fair to classmates who completed a written one?",
+      "phrases": [
+        {
+          "en": "struggle with dyslexia",
+          "ru": "испытывать трудности из-за дислексии",
+          "gap": "How can a tutor support students who struggle ___ dyslexia?",
+          "accept": [
+            "with"
+          ],
+          "example": "The teacher offered extra reading time to students who struggle with dyslexia."
+        },
+        {
+          "en": "overcome prejudice",
+          "ru": "преодолеть предубеждение",
+          "gap": "It can take years to overcome ___ about the way someone learns.",
+          "accept": [
+            "prejudice",
+            "bias",
+            "preconceptions"
+          ],
+          "example": "Getting to know a classmate can help people overcome prejudice."
+        },
+        {
+          "en": "turn a difficulty into an advantage",
+          "ru": "превратить трудность в преимущество",
+          "gap": "Can a change of approach turn a difficulty ___ an advantage?",
+          "accept": [
+            "into"
+          ],
+          "example": "A poet might turn a difficulty into an advantage by developing a distinctive oral style."
+        }
+      ]
+    },
+    "8.3": {
+      "title": "Лавлок и Daisyworld",
+      "goal": "Объясни, как окраска ромашек влияет на температуру в Daisyworld. Как эта температура влияет на рост светлых и тёмных ромашек?",
+      "links": [
+        [
+          "ДЗ 2.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250118"
+        ],
+        [
+          "Ауд. 2.4",
+          "https://lms.mipt.ru/mod/page/view.php?id=250085"
+        ]
+      ],
+      "transfer": "Design a greenhouse that opens its own windows when it gets too hot. How could you use it to explain feedback to a younger student?",
+      "reply": "What might happen if the windows took an hour to respond to a change in temperature?",
+      "phrases": [
+        {
+          "en": "a self-regulating system",
+          "ru": "саморегулирующаяся система",
+          "gap": "A greenhouse with automatic temperature control can work as a ___ system.",
+          "accept": [
+            "self-regulating",
+            "self regulating"
+          ],
+          "example": "In a self-regulating system, a change can trigger a response that limits that change."
+        },
+        {
+          "en": "absorb heat",
+          "ru": "поглощать тепло",
+          "gap": "A tank of water can absorb ___ during the day and release it at night.",
+          "accept": [
+            "heat",
+            "thermal energy"
+          ],
+          "example": "We used a water bath to absorb heat from the equipment."
+        },
+        {
+          "en": "illustrate a principle",
+          "ru": "наглядно показать принцип",
+          "gap": "A working model can illustrate a ___ that is difficult to explain in words.",
+          "accept": [
+            "principle",
+            "concept"
+          ],
+          "example": "I would use a thermostat to illustrate a principle of feedback control."
+        }
+      ]
+    },
+    "9.1": {
+      "title": "Доверие к интернету",
+      "goal": "Возьми одно утверждение из интернета. Покажи, как найти первоисточник и проверить, верно ли его пересказали.",
+      "links": [
+        [
+          "ДЗ 3.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250126"
+        ],
+        [
+          "ДЗ 3.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250128"
+        ]
+      ],
+      "transfer": "A post claims that your department has cancelled an exam. What would you check before forwarding the news to your group?",
+      "reply": "What if two student channels agree but both link to the same screenshot?",
+      "phrases": [
+        {
+          "en": "check a claim",
+          "ru": "проверить утверждение",
+          "gap": "A reporter should ___ a claim before publishing it.",
+          "accept": [
+            "check",
+            "verify",
+            "investigate",
+            "test",
+            "fact-check",
+            "fact check"
+          ],
+          "example": "To check a claim about exam dates, I would look at the official timetable."
+        },
+        {
+          "en": "trace a source",
+          "ru": "найти первоисточник",
+          "gap": "How do you trace a ___ when no author is named?",
+          "accept": [
+            "source"
+          ],
+          "example": "An exact phrase in quotation marks can help you trace a source."
+        },
+        {
+          "en": "misleading information",
+          "ru": "информация, вводящая в заблуждение",
+          "gap": "A chart with the dates removed can give readers ___ information.",
+          "accept": [
+            "misleading",
+            "deceptive",
+            "inaccurate",
+            "false"
+          ],
+          "example": "Even an honest mistake can lead people to share misleading information."
+        }
+      ]
+    },
+    "9.2": {
+      "title": "Наследие и личный выбор",
+      "goal": "Выбери место, предмет или обычай, важный лично для тебя. Что он помогает понять о прошлом?",
+      "links": [
+        [
+          "ДЗ 2.5.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250120"
+        ],
+        [
+          "Ауд. 2.6",
+          "https://lms.mipt.ru/mod/page/view.php?id=250087"
+        ]
+      ],
+      "transfer": "You can save one thing from a closing market for a local museum. What would you choose, and what story would it tell about the people who worked there?",
+      "reply": "How would you help someone unfamiliar with the market understand why it mattered?",
+      "phrases": [
+        {
+          "en": "preserve heritage",
+          "ru": "сохранять наследие",
+          "gap": "Recording old songs is one way to preserve cultural ___.",
+          "accept": [
+            "heritage"
+          ],
+          "example": "We can preserve heritage by teaching children the stories behind local place names."
+        },
+        {
+          "en": "a sense of belonging",
+          "ru": "чувство принадлежности",
+          "gap": "Hearing my home dialect gave me a sense ___ belonging.",
+          "accept": [
+            "of"
+          ],
+          "example": "A familiar recipe can give students abroad a sense of belonging."
+        },
+        {
+          "en": "intangible heritage",
+          "ru": "нематериальное наследие",
+          "gap": "Traditional songs and oral stories are examples of ___ heritage.",
+          "accept": [
+            "intangible"
+          ],
+          "example": "A dance passed down through families is part of a community’s intangible heritage."
+        }
+      ]
+    },
+    "9.3": {
+      "title": "Онлайн-знакомства",
+      "goal": "Сравни первый контакт в соцсети и развитие отношений после него. Как понять, что знакомство полезно обеим сторонам?",
+      "links": [
+        [
+          "Ауд. 3.2",
+          "https://lms.mipt.ru/mod/page/view.php?id=250094"
+        ],
+        [
+          "ДЗ 3.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250126"
+        ]
+      ],
+      "transfer": "You met twelve people at an online event. Which two would you contact again, and how would you keep the conversation going?",
+      "reply": "If neither person replies, how would you decide whether to try again?",
+      "phrases": [
+        {
+          "en": "reach out to",
+          "ru": "первым обратиться к кому-либо",
+          "gap": "I decided to reach out ___ another student after the online workshop.",
+          "accept": [
+            "to"
+          ],
+          "example": "It feels less awkward to reach out to someone when you have a shared interest."
+        },
+        {
+          "en": "maintain contact",
+          "ru": "сохранять связь со временем",
+          "gap": "How do you maintain ___ with teammates after a project ends?",
+          "accept": [
+            "contact",
+            "communication"
+          ],
+          "example": "A monthly discussion group helps us maintain contact after graduation."
+        },
+        {
+          "en": "build trust",
+          "ru": "выстраивать доверие",
+          "gap": "Keeping small promises can build ___ between strangers.",
+          "accept": [
+            "trust",
+            "confidence"
+          ],
+          "example": "To build trust online, I share an early draft and ask for feedback."
+        }
+      ]
+    },
+    "10.1": {
+      "title": "Деньги и талант",
+      "goal": "Приведи по примеру из науки и культуры. Как финансирование помогло бы проявиться таланту в каждом случае?",
+      "links": [
+        [
+          "Ауд. 3.5",
+          "https://lms.mipt.ru/mod/page/view.php?id=250097"
+        ],
+        [
+          "ДЗ 2.4.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250119"
+        ]
+      ],
+      "transfer": "A sponsor can pay for one young scientist’s equipment or ten young artists’ studio fees. How should the sponsor compare the bids?",
+      "reply": "How would you judge an idea if the applicant could not afford to make a prototype?",
+      "phrases": [
+        {
+          "en": "secure funding",
+          "ru": "добиться финансирования",
+          "gap": "The researchers hope to secure ___ for a second round of tests.",
+          "accept": [
+            "funding",
+            "financing",
+            "funds"
+          ],
+          "example": "It is hard to secure funding without a clear plan for the money."
+        },
+        {
+          "en": "gain recognition",
+          "ru": "получить признание",
+          "gap": "A small exhibition helped the artist gain ___ for her early work.",
+          "accept": [
+            "recognition"
+          ],
+          "example": "Young scientists may gain recognition by sharing a useful method."
+        },
+        {
+          "en": "have access to",
+          "ru": "иметь доступ к чему-либо",
+          "gap": "Do all students have access ___ the recording studio?",
+          "accept": [
+            "to"
+          ],
+          "example": "A good idea is easier to test when you have access to a workshop."
+        }
+      ]
+    },
+    "10.2": {
+      "title": "Учёба двух поколений",
+      "goal": "Сравни одну трудность из рассказов старших с тем, что мешает учиться сейчас. Как бы ты ответил на такое сравнение?",
+      "links": [
+        [
+          "Ауд. 1.4",
+          "https://lms.mipt.ru/mod/page/view.php?id=250073"
+        ],
+        [
+          "Ауд. 3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250093"
+        ]
+      ],
+      "transfer": "You can give new students either a free travel pass or a laptop loan. How would you find out which would remove a bigger obstacle to studying?",
+      "reply": "Would the same choice have helped your parents when they were students?",
+      "phrases": [
+        {
+          "en": "have fewer resources",
+          "ru": "иметь в распоряжении меньше ресурсов",
+          "gap": "Small colleges often have ___ resources than larger ones.",
+          "accept": [
+            "fewer"
+          ],
+          "example": "We have fewer resources this year, so we share equipment with another group."
+        },
+        {
+          "en": "face a long commute",
+          "ru": "тратить много времени на дорогу до учёбы или работы",
+          "gap": "Students who live outside town face a long ___ to campus.",
+          "accept": [
+            "commute",
+            "journey"
+          ],
+          "example": "I would face a long commute if I moved back home."
+        },
+        {
+          "en": "be better off",
+          "ru": "быть в более выгодном положении",
+          "gap": "Would students be better ___ if they could attend some lectures online?",
+          "accept": [
+            "off"
+          ],
+          "example": "I would be better off living near campus even if the rent were higher."
+        }
+      ]
+    },
+    "10.3": {
+      "title": "Привлекательность и успех",
+      "goal": "Приведи пример, когда внешность помогает произвести впечатление. Какие ещё условия нужны для долгосрочного успеха?",
+      "links": [
+        [
+          "Ауд. 1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250070"
+        ],
+        [
+          "ДЗ 1.1.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250106"
+        ]
+      ],
+      "transfer": "A company is considering removing photos from job applications. What might change at the first interview, and what might stay the same?",
+      "reply": "Could an applicant’s voice or accent create a similar bias?",
+      "phrases": [
+        {
+          "en": "make a first impression",
+          "ru": "произвести первое впечатление",
+          "gap": "How much time do you have to make a first ___?",
+          "accept": [
+            "impression"
+          ],
+          "example": "You can make a first impression before you say a word."
+        },
+        {
+          "en": "be biased towards",
+          "ru": "быть предвзятым в пользу кого-либо",
+          "gap": "Some judges may be biased ___ candidates who look like them.",
+          "accept": [
+            "towards",
+            "toward",
+            "in favour of",
+            "in favor of"
+          ],
+          "example": "A panel can be biased towards familiar faces without realising it."
+        },
+        {
+          "en": "be no guarantee of",
+          "ru": "не служить гарантией чего-либо",
+          "gap": "A polished appearance is no guarantee ___ success.",
+          "accept": [
+            "of"
+          ],
+          "example": "There can be no guarantee of success, even for a very attractive candidate."
+        }
+      ]
+    },
+    "11.1": {
+      "title": "Трудности и общие цели",
+      "goal": "Сопоставь трудности жизни в Арктике и общую цель в фильме о Дейве. Что объединяет людей надолго и почему?",
+      "links": [
+        [
+          "ДЗ 3.4.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250129"
+        ],
+        [
+          "Ауд. 3.6",
+          "https://lms.mipt.ru/mod/page/view.php?id=250098"
+        ]
+      ],
+      "transfer": "A flood brings neighbours together. Six months later, what shared project could keep them working together, and how would you recognise progress?",
+      "reply": "How would you include people who could not help during the flood?",
+      "phrases": [
+        {
+          "en": "bring people together",
+          "ru": "объединять людей ради общего дела",
+          "gap": "A community garden can bring people ___ to solve a local problem.",
+          "accept": [
+            "together"
+          ],
+          "example": "A shared challenge can bring people together across generations."
+        },
+        {
+          "en": "work towards a goal",
+          "ru": "работать над достижением цели",
+          "gap": "It helps to work ___ a goal that everyone understands.",
+          "accept": [
+            "towards",
+            "toward"
+          ],
+          "example": "We agreed to work towards a goal of reopening the playground by June."
+        },
+        {
+          "en": "strengthen social cohesion",
+          "ru": "укреплять сплочённость общества",
+          "gap": "Can mixed sports teams strengthen social ___ across neighbourhoods?",
+          "accept": [
+            "cohesion",
+            "bonds",
+            "ties"
+          ],
+          "example": "Shared public spaces can strengthen social cohesion if everyone feels welcome there."
+        }
+      ]
+    },
+    "11.2": {
+      "title": "Практическая мера для общества",
+      "goal": "Назови тех, кому поможет твоя идея, оцени затраты и выбери показатель, по которому можно будет судить об успехе.",
+      "links": [
+        [
+          "ДЗ 3.4.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250129"
+        ],
+        [
+          "ДЗ 2.2.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250117"
+        ]
+      ],
+      "transfer": "Your university can fund one small project to help students who work evenings. What would you propose, and how would you measure the effect after a term?",
+      "reply": "What would you keep if the university cut your budget in half?",
+      "phrases": [
+        {
+          "en": "tackle inequality",
+          "ru": "бороться с неравенством",
+          "gap": "How could a free tutoring scheme tackle ___ in education?",
+          "accept": [
+            "inequality",
+            "inequity",
+            "inequalities"
+          ],
+          "example": "To tackle inequality, we first need to know who cannot use existing services."
+        },
+        {
+          "en": "put forward a proposal",
+          "ru": "выдвинуть предложение",
+          "gap": "Two students plan to put ___ a proposal at the next meeting.",
+          "accept": [
+            "forward",
+            "forth"
+          ],
+          "example": "You can put forward a proposal even if you are new to the committee."
+        },
+        {
+          "en": "address a need",
+          "ru": "удовлетворять потребность",
+          "gap": "An evening bus would address a ___ that the current timetable ignores.",
+          "accept": [
+            "need"
+          ],
+          "example": "We want to address a need identified by students themselves."
+        }
+      ]
+    },
+    "11.3": {
+      "title": "Пример и индивидуальность",
+      "goal": "Выбери героя курса. Какой принцип ты бы у него позаимствовал и что сделал бы по-своему?",
+      "links": [
+        [
+          "Ауд. 1.3",
+          "https://lms.mipt.ru/mod/page/view.php?id=250072"
+        ],
+        [
+          "ДЗ 1.5.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=252847"
+        ]
+      ],
+      "transfer": "Imagine working with your favourite teacher for a term. Which part of their style would you borrow, and which would you change to suit yourself?",
+      "reply": "How would you know whether your students were hearing your own ideas?",
+      "phrases": [
+        {
+          "en": "draw inspiration from",
+          "ru": "черпать вдохновение в чём-либо",
+          "gap": "I draw inspiration ___ the way my tutor explains a mistake.",
+          "accept": [
+            "from"
+          ],
+          "example": "You can draw inspiration from several people at once."
+        },
+        {
+          "en": "follow in someone’s footsteps",
+          "ru": "пойти по чьим-либо стопам",
+          "gap": "I never planned to follow in my mother’s ___ and become an engineer.",
+          "accept": [
+            "footsteps"
+          ],
+          "example": "You can follow in someone’s footsteps and still choose your own speciality."
+        },
+        {
+          "en": "retain my identity",
+          "ru": "сохранить свою индивидуальность",
+          "gap": "I want to retain my ___ even when I work in a close-knit team.",
+          "accept": [
+            "identity",
+            "individuality"
+          ],
+          "example": "I can learn a new style and still retain my identity as a writer."
+        }
+      ]
+    },
+    "12.1": {
+      "title": "Академическое давление",
+      "goal": "Назови конкретный источник нагрузки, выбери способ справиться с ней и объясни, как проверишь результат.",
+      "links": [
+        [
+          "Ауд. 1.0",
+          "https://lms.mipt.ru/mod/page/view.php?id=250069"
+        ],
+        [
+          "Ауд. 1.6",
+          "https://lms.mipt.ru/mod/page/view.php?id=252919"
+        ]
+      ],
+      "transfer": "A lab report, a presentation and a maths test are due in two days. What would you do in the next hour, and how would you check your plan tonight?",
+      "reply": "What would you drop if a teammate suddenly became unavailable?",
+      "phrases": [
+        {
+          "en": "set priorities",
+          "ru": "расставлять приоритеты",
+          "gap": "When deadlines clash, how do you set ___ for the day?",
+          "accept": [
+            "priorities"
+          ],
+          "example": "I set priorities by checking which tasks depend on other people."
+        },
+        {
+          "en": "break a task down",
+          "ru": "разбить задачу на части",
+          "gap": "It helps to break a task ___ into steps you can finish in half an hour.",
+          "accept": [
+            "down",
+            "up"
+          ],
+          "example": "I break a task down before I estimate how long it will take."
+        },
+        {
+          "en": "hit a wall",
+          "ru": "зайти в тупик",
+          "gap": "After solving the first two problems, I hit a ___ on the third.",
+          "accept": [
+            "wall"
+          ],
+          "example": "When I hit a wall, I explain the problem aloud to a friend."
+        }
+      ]
+    },
+    "12.2": {
+      "title": "Исчезновение ремёсел",
+      "goal": "Объясни, почему молодому мастеру трудно зарабатывать ткачеством. Что могло бы помочь ему сохранить ремесло?",
+      "links": [
+        [
+          "ДЗ 2.5.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250120"
+        ],
+        [
+          "ДЗ 2.6.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250121"
+        ]
+      ],
+      "transfer": "A weaving cooperative is considering selling beginner kits online. Could this attract apprentices and still pay experienced weavers fairly?",
+      "reply": "Would the kits still be worthwhile if most customers only tried the craft once?",
+      "phrases": [
+        {
+          "en": "a labour-intensive craft",
+          "ru": "трудоёмкое ремесло",
+          "gap": "Hand weaving is a ___ craft, so wages make up much of the cost.",
+          "accept": [
+            "labour-intensive",
+            "labor-intensive",
+            "labour intensive",
+            "labor intensive"
+          ],
+          "example": "A labour-intensive craft is hard to sustain if buyers expect factory prices."
+        },
+        {
+          "en": "weave a rug",
+          "ru": "соткать ковёр",
+          "gap": "How long does it take to ___ a rug on a traditional loom?",
+          "accept": [
+            "weave"
+          ],
+          "example": "I would like to weave a rug using wool from a local farm."
+        },
+        {
+          "en": "intricate patterns",
+          "ru": "замысловатые узоры",
+          "gap": "The weaver combines simple shapes to create intricate ___.",
+          "accept": [
+            "patterns",
+            "designs",
+            "motifs"
+          ],
+          "example": "The intricate patterns are easier to see from across the room."
+        }
+      ]
+    },
+    "12.3": {
+      "title": "ИИ в начале карьеры",
+      "goal": "На одном примере покажи, когда ИИ помогает новичку и в какой момент начинает мешать освоению навыка.",
+      "links": [
+        [
+          "Ауд. 3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250093"
+        ],
+        [
+          "ДЗ 3.3.1",
+          "https://lms.mipt.ru/mod/page/view.php?id=250128"
+        ]
+      ],
+      "transfer": "A new engineer uses AI to draft a weekly report. Which steps should they complete alone, and what should they check before sending it?",
+      "reply": "How would you tell whether the engineer could still do the job without the tool?",
+      "phrases": [
+        {
+          "en": "rely too heavily on",
+          "ru": "слишком сильно полагаться на",
+          "gap": "Junior staff may rely too heavily ___ automatic suggestions.",
+          "accept": [
+            "on",
+            "upon"
+          ],
+          "example": "I worry that I rely too heavily on a tool when I cannot explain its answers."
+        },
+        {
+          "en": "develop expertise",
+          "ru": "развивать профессиональные навыки и знания",
+          "gap": "You need practice and feedback to develop ___ in a new field.",
+          "accept": [
+            "expertise",
+            "skills",
+            "competence"
+          ],
+          "example": "Reviewing other people’s code helped me develop expertise in testing."
+        },
+        {
+          "en": "verify an output",
+          "ru": "проверять результат работы системы",
+          "gap": "How would you ___ an output before using it in a report?",
+          "accept": [
+            "verify",
+            "check",
+            "validate",
+            "test"
+          ],
+          "example": "One way to verify an output is to repeat the calculation by hand."
+        }
+      ]
+    }
+  },
+  "grammar": [
+    {
+      "module": 1,
+      "level": 0,
+      "topic": "Чувство и его причина",
+      "prompt": "I was ___ when my parents showed my childhood photos to my friends.",
+      "options": [
+        "embarrassing",
+        "embarrassed",
+        "embarrass"
+      ],
+      "accept": [
+        "embarrassed"
+      ],
+      "why": "Смущение испытывает рассказчик. I was embarrassed описывает его чувство. Чтобы охарактеризовать ситуацию, скажи It was embarrassing."
+    },
+    {
+      "module": 1,
+      "level": 0,
+      "topic": "Состояние или действие",
+      "prompt": "I can’t answer yet. I ___ about the offer right now.",
+      "options": [
+        "am thinking",
+        "think",
+        "thought"
+      ],
+      "accept": [
+        "am thinking"
+      ],
+      "why": "Решение ещё не принято. Think about здесь описывает процесс. Для готового мнения подойдёт I think it’s a good offer."
+    },
+    {
+      "module": 1,
+      "level": 0,
+      "topic": "Фон и событие",
+      "prompt": "I ___ home when I heard my name. I was still two streets away.",
+      "options": [
+        "have walked",
+        "walk",
+        "am walking",
+        "was walking"
+      ],
+      "accept": [
+        "was walking"
+      ],
+      "why": "По дороге произошло короткое событие. Was walking задаёт фон в прошлом, heard обозначает само событие."
+    },
+    {
+      "module": 1,
+      "level": 0,
+      "topic": "Семья слов",
+      "prompt": "Her work finally received international ___ (recognise).",
+      "options": [],
+      "accept": [
+        "recognition"
+      ],
+      "why": "После received нужно назвать то, что она получила. Recognition — существительное со значением «признание»."
+    },
+    {
+      "module": 1,
+      "level": 1,
+      "topic": "Прошлое и настоящее",
+      "prompt": "I first met my tutor in 2024 and I ___ her ever since. Use know.",
+      "options": [
+        "knew",
+        "have been knowing",
+        "have known"
+      ],
+      "accept": [
+        "have known"
+      ],
+      "why": "Знакомство продолжается сейчас. В значении «знать человека» know обозначает состояние, поэтому подходит Present Perfect Simple."
+    },
+    {
+      "module": 1,
+      "level": 1,
+      "topic": "Привычки прошлого",
+      "prompt": "As a child, I ___ own a tiny telescope, but I sold it years ago.",
+      "options": [
+        "would",
+        "used to",
+        "am used to"
+      ],
+      "accept": [
+        "used to"
+      ],
+      "why": "Own обозначает владение. Used to описывает прежнее состояние. Would хорошо передаёт повторявшееся действие, например Every Friday I would watch the stars."
+    },
+    {
+      "module": 1,
+      "level": 1,
+      "topic": "Вопрос в письме",
+      "prompt": "“Is accommodation included?” → Could you let me know ___?",
+      "options": [],
+      "accept": [
+        "whether accommodation is included",
+        "if accommodation is included"
+      ],
+      "why": "После whether или if сохраняй прямой порядок слов. Сначала accommodation, затем is included."
+    },
+    {
+      "module": 1,
+      "level": 1,
+      "topic": "Расписание",
+      "prompt": "Use the Present Simple for the published timetable. The last train ___ (leave) at 10.15 tomorrow.",
+      "options": [],
+      "accept": [
+        "leaves"
+      ],
+      "why": "Расписание допускает Present Simple даже с tomorrow. Подлежащее the last train требует окончания -s."
+    },
+    {
+      "module": 1,
+      "level": 2,
+      "topic": "Процесс и результат",
+      "prompt": "I ___ the first paragraph all morning, and it’s still only half done.",
+      "options": [
+        "have rewritten",
+        "have been rewriting",
+        "had been rewriting"
+      ],
+      "accept": [
+        "have been rewriting"
+      ],
+      "why": "All morning задаёт длительность ещё не законченной работы. Сравни с I’ve rewritten three paragraphs, где важен уже полученный результат."
+    },
+    {
+      "module": 1,
+      "level": 2,
+      "topic": "Последовательность событий",
+      "prompt": "Use the Past Perfect. By the time we reached the final, we ___ (already / lose) twice to the same team.",
+      "options": [],
+      "accept": [
+        "had already lost"
+      ],
+      "why": "Оба поражения предшествуют другому моменту в прошлом. В Past Perfect поставь already между had и третьей формой lost."
+    },
+    {
+      "module": 1,
+      "level": 2,
+      "topic": "Вежливый запрос",
+      "prompt": "“When does the course start?” → I would be grateful if you could tell me ___.",
+      "options": [],
+      "accept": [
+        "when the course starts"
+      ],
+      "why": "Внутри просьбы вопросительное слово остаётся, а does исчезает. Окончание третьего лица возвращается к starts."
+    },
+    {
+      "module": 1,
+      "level": 2,
+      "topic": "Сохранение смысла",
+      "prompt": "I last spoke to my coach six months ago. → I ___ to my coach for six months. Use speak.",
+      "options": [],
+      "accept": [
+        "haven’t spoken",
+        "have not spoken"
+      ],
+      "why": "For задаёт период до настоящего момента. С отрицанием Present Perfect передаёт отсутствие контакта за всё это время."
+    },
+    {
+      "module": 2,
+      "level": 0,
+      "topic": "Пассив в прошлом",
+      "prompt": "The council turned the warehouse into a gallery last year. → The warehouse ___ into a gallery last year.",
+      "options": [
+        "was turned",
+        "is turned",
+        "turned"
+      ],
+      "accept": [
+        "was turned"
+      ],
+      "why": "На первый план выходит здание. Last year задаёт прошлое, а действие над зданием передаёт was + третья форма глагола."
+    },
+    {
+      "module": 2,
+      "level": 0,
+      "topic": "Реальное условие",
+      "prompt": "If rents ___ again next month, some tenants will move out.",
+      "options": [
+        "will rise",
+        "would rise",
+        "rise"
+      ],
+      "accept": [
+        "rise"
+      ],
+      "why": "Для возможного события в будущем после if здесь подходит Present Simple. Will уже есть в части о последствии."
+    },
+    {
+      "module": 2,
+      "level": 0,
+      "topic": "Степень сравнения",
+      "prompt": "A room here costs twice as much. It is ___ more expensive than a room back home.",
+      "options": [
+        "very",
+        "far",
+        "slightly"
+      ],
+      "accept": [
+        "far"
+      ],
+      "why": "Здесь цена вдвое выше, чем дома. Far подчёркивает большую разницу. Slightly грамматически подходит, но означало бы небольшую разницу."
+    },
+    {
+      "module": 2,
+      "level": 0,
+      "topic": "Сравнение с as",
+      "prompt": "The bus is as fast ___ the train on this route. Use one word.",
+      "options": [],
+      "accept": [
+        "as"
+      ],
+      "why": "В сравнении на равенство два as окружают прилагательное. Вариант с than потребовал бы faster."
+    },
+    {
+      "module": 2,
+      "level": 1,
+      "topic": "Маловероятное условие",
+      "prompt": "We can’t afford a studio here. If rent ___ by half, we could stay.",
+      "options": [
+        "will fall",
+        "would fall",
+        "fell"
+      ],
+      "accept": [
+        "fell"
+      ],
+      "why": "Past Simple после if обозначает гипотезу о ситуации сейчас. Could stay показывает, какая возможность тогда появилась бы."
+    },
+    {
+      "module": 2,
+      "level": 1,
+      "topic": "Услуга по заказу",
+      "prompt": "A builder fixed our roof for us yesterday. → We ___ yesterday. Use four words, including had and a form of fix.",
+      "options": [],
+      "accept": [
+        "had our roof fixed",
+        "had the roof fixed"
+      ],
+      "why": "В конструкции had + предмет + третья форма владелец заказывает работу исполнителю. Had fixed our roof означало бы, что мы сами починили крышу к определённому моменту."
+    },
+    {
+      "module": 2,
+      "level": 1,
+      "topic": "Пассив с предлогом",
+      "prompt": "Residents called for a review on Monday. → A review ___ on Monday. Use three words.",
+      "options": [],
+      "accept": [
+        "was called for"
+      ],
+      "why": "У call for в значении «потребовать» предлог остаётся на месте и в пассиве. A review стоит в единственном числе."
+    },
+    {
+      "module": 2,
+      "level": 1,
+      "topic": "Сравнение количества",
+      "prompt": "There are ___ empty flats this year than last year. Use the comparative of few.",
+      "options": [],
+      "accept": [
+        "fewer"
+      ],
+      "why": "Число квартир можно сосчитать. У few сравнительная степень fewer. С неисчисляемым space получилось бы less space."
+    },
+    {
+      "module": 2,
+      "level": 2,
+      "topic": "Иное прошлое",
+      "prompt": "The researchers noticed the pattern and made a discovery. If they ___ the pattern, they might have missed the discovery. Use ignore.",
+      "options": [],
+      "accept": [
+        "had ignored"
+      ],
+      "why": "Оба события уже произошли. В условии нужен Past Perfect. Might have missed оставляет результат предположительным, а would have missed выражало бы большую уверенность."
+    },
+    {
+      "module": 2,
+      "level": 2,
+      "topic": "Группа и её участники",
+      "prompt": "Use a plural verb to highlight individual members in British English. The team ___ packing their own bags right now.",
+      "options": [
+        "are",
+        "is",
+        "was"
+      ],
+      "accept": [
+        "are"
+      ],
+      "why": "В британском английском team допускает множественное согласование, когда каждый действует отдельно. Подсказка — their own bags. При описании команды как целого возможно единственное число."
+    },
+    {
+      "module": 2,
+      "level": 2,
+      "topic": "Условие и пассив",
+      "prompt": "The workshop closed because the grant was withdrawn. → If the grant ___, the workshop would have stayed open. Use withdraw.",
+      "options": [],
+      "accept": [
+        "had not been withdrawn",
+        "hadn’t been withdrawn",
+        "had never been withdrawn"
+      ],
+      "why": "Грант отозвали, поэтому требуется пассив. Для противоположного условия в прошлом соедини had not been и третью форму withdrawn."
+    },
+    {
+      "module": 2,
+      "level": 2,
+      "topic": "Сравнение без потери смысла",
+      "prompt": "The old route took 40 minutes and the new one takes 20. → The new route takes ___ the old one. Use five words, including half and time.",
+      "options": [],
+      "accept": [
+        "half as much time as",
+        "half the time taken by"
+      ],
+      "why": "Двадцать минут составляют половину сорока. С существительным time подходит half as much time as. В этой конструкции сравниваются длительности."
+    },
+    {
+      "module": 3,
+      "level": 0,
+      "topic": "Вывод о настоящем",
+      "prompt": "I have the only key here with me in Paris. The one you’re holding in London ___ be mine.",
+      "options": [
+        "must",
+        "can’t",
+        "might"
+      ],
+      "accept": [
+        "can’t"
+      ],
+      "why": "Предмет не может находиться в двух местах одновременно. Для вывода о невозможности подходит can’t be."
+    },
+    {
+      "module": 3,
+      "level": 0,
+      "topic": "Отрицательная приставка",
+      "prompt": "I can’t read a single word. The handwriting is ___ (legible).",
+      "options": [],
+      "accept": [
+        "illegible"
+      ],
+      "why": "Перед l отрицательная приставка in- принимает форму il-. Две буквы l на стыке дают illegible."
+    },
+    {
+      "module": 3,
+      "level": 0,
+      "topic": "Предложение помощи",
+      "prompt": "“I can carry those boxes for you.” → Leo offered ___ the boxes.",
+      "options": [
+        "carrying",
+        "carry",
+        "to carry"
+      ],
+      "accept": [
+        "to carry"
+      ],
+      "why": "Лео сам предлагает выполнить действие. После offer для этого нужен инфинитив с to."
+    },
+    {
+      "module": 3,
+      "level": 0,
+      "topic": "Простая косвенная речь",
+      "prompt": "“I am tired,” Maya said after class. → Maya said that ___ tired. Shift the tense back.",
+      "options": [],
+      "accept": [
+        "she was"
+      ],
+      "why": "Местоимение I относится к Майе и меняется на she. При заданном сдвиге времени am переходит в was."
+    },
+    {
+      "module": 3,
+      "level": 1,
+      "topic": "Возможная причина в прошлом",
+      "prompt": "The room was empty when we arrived. Perhaps the class finished early. → The class ___ early. Keep the uncertainty.",
+      "options": [
+        "must have finished",
+        "might have finished",
+        "can’t have finished"
+      ],
+      "accept": [
+        "might have finished"
+      ],
+      "why": "Мы допускаем версию, но у нас нет доказательств. Might have finished сохраняет эту степень уверенности и относит действие к прошлому."
+    },
+    {
+      "module": 3,
+      "level": 1,
+      "topic": "Совет с suggest",
+      "prompt": "“Let’s test it again,” the student said. → The student suggested ___ it again. Use one word derived from test.",
+      "options": [],
+      "accept": [
+        "testing"
+      ],
+      "why": "Если исполнителя не указывают, после suggest подходит форма на -ing. Другой вариант с подлежащим — suggested that we test it again."
+    },
+    {
+      "module": 3,
+      "level": 1,
+      "topic": "Предупреждение",
+      "prompt": "“Don’t post the photo,” she told us. → She warned ___ the photo. Use an infinitive.",
+      "options": [],
+      "accept": [
+        "us not to post",
+        "us to not post"
+      ],
+      "why": "Сначала назови адресата us, затем действие. Обычный порядок для запрета — not to post."
+    },
+    {
+      "module": 3,
+      "level": 1,
+      "topic": "Косвенный вопрос",
+      "prompt": "“Did the model identify the letters?” → She asked ___. Shift the tense back.",
+      "options": [],
+      "accept": [
+        "whether the model had identified the letters",
+        "if the model had identified the letters"
+      ],
+      "why": "Общий вопрос вводят через whether или if. Убери did и поставь подлежащее перед had identified. Здесь требуется сдвиг Past Simple в Past Perfect."
+    },
+    {
+      "module": 3,
+      "level": 2,
+      "topic": "Упрёк о прошлом",
+      "prompt": "“You knew about the delay and said nothing!” → You ___ me about the delay! Use could and warn to express criticism.",
+      "options": [],
+      "accept": [
+        "could have warned",
+        "could’ve warned"
+      ],
+      "why": "Could have warned здесь указывает на упущенную возможность и выражает упрёк. В другой ситуации та же форма могла бы передавать предположение."
+    },
+    {
+      "module": 3,
+      "level": 2,
+      "topic": "Обвинение",
+      "prompt": "“You copied my design,” the artist told Sam. → The artist accused ___ her design. Use copy.",
+      "options": [],
+      "accept": [
+        "Sam of copying",
+        "Sam of having copied"
+      ],
+      "why": "После accuse назови человека, затем поставь of и форму на -ing. Вариант having copied подчёркивает предшествующее действие."
+    },
+    {
+      "module": 3,
+      "level": 2,
+      "topic": "Косвенный вопрос в пассиве",
+      "prompt": "“Where were the photos taken?” → The editor asked ___. Shift the tense back.",
+      "options": [],
+      "accept": [
+        "where the photos had been taken"
+      ],
+      "why": "Оставь where и поставь the photos перед сказуемым. При сдвиге в Past Perfect пассив were taken превращается в had been taken."
+    },
+    {
+      "module": 3,
+      "level": 2,
+      "topic": "Неуверенный вывод в пассиве",
+      "prompt": "Perhaps someone edited the clip before it went online. → The clip ___ before it went online. Use a modal verb and edit.",
+      "options": [],
+      "accept": [
+        "might have been edited",
+        "may have been edited",
+        "could have been edited",
+        "might’ve been edited",
+        "could’ve been edited"
+      ],
+      "why": "Здесь важны три детали. Might или may сохраняют неуверенность, have относит вывод к прошлому, а been edited показывает действие над роликом. Could тоже допускает эту версию."
+    }
+  ],
+  "lessons": [
+    {
+      "module": 1,
+      "label": "Ауд. 1.0",
+      "title": "Questionnaire",
+      "task": "Вместо good или interesting выразить точное отношение к учёбе. Из видео о пользе безделья собрать сочетания и написать в паре резюме на 70–80 слов.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250069"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.1",
+      "title": "Appearance and Character",
+      "task": "Обсудить меняющиеся представления о красоте, объяснить сочетания в статье, описать характер. Сравнить состояние и действие в Present Simple и Continuous.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250070"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.2",
+      "title": "Family and Friends",
+      "task": "Объяснить, что семья может сделать для ребёнка с трудностями в учёбе. Отработать -ed/-ing, образование слов и связь прошлого с настоящим.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250071"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.3",
+      "title": "Role Models",
+      "task": "Восстановить факты о Мэй Маск, обсудить стили воспитания, услышать и произнести слова с непроизносимыми согласными. Написать 45–50 слов в ответ на один вопрос.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250072"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.4",
+      "title": "Childhood Memories",
+      "task": "Озаглавить изображение, объяснить выражения из текста и вспомнить детские привычки. Различать длительное состояние и повторявшееся действие.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250073"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.5",
+      "title": "Achievements",
+      "task": "Собрать устойчивые пары слов в правильном порядке. Заполнить факты о поварах по записи, задать вопросы и сравнить результат с длительностью процесса.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250074"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.6",
+      "title": "Achievements & Ambitions",
+      "task": "Чек-лист первого выступления. Обосновать тему, подготовить заметки, проверить новую лексику, опоры и репетицию.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=252919"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.7",
+      "title": "Future Plans and Challenges",
+      "task": "Выбрать жанр переписки в зависимости от адресата и объяснить выбор. Короткая вводная страница, без отдельной развёрнутой грамматической части.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250076"
+    },
+    {
+      "module": 1,
+      "label": "Ауд. 1.8",
+      "title": "Life Challenges",
+      "task": "Написать запрос организаторам мероприятия на 180–220 слов. Сформулировать цель обращения, уточнить условия и вежливо завершить письмо.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250077"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.1.1",
+      "title": "Appearance and Character",
+      "task": "Бенджамин Зефанайя и дислексия. Упорядочить биографию по видео, сопоставить слова с определениями, найти в статье фразовые глаголы и употребить их.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250106"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.2.1",
+      "title": "Family and Friends",
+      "task": "Заполнить пропуски по интервью, восстановить семейства слов. Выбрать прилагательное для причины переживания или для самого переживания.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250107"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.3.1",
+      "title": "Role Models",
+      "task": "Выбрать фон и событие в прошлом, разобрать письмо с предложением. Составить сочетания, менять часть речи и подобрать одно слово к разным контекстам.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250108"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.4.1",
+      "title": "Achievements",
+      "task": "Статья об экспериментах шеф-повара Евгения Викентьева. Предположить состав блюда, объяснить лексику по контексту и найти подходящие фразовые глаголы.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250110"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.5.1",
+      "title": "Achievements / Ambitions",
+      "task": "Один из пяти личных сюжетов. Подготовить монолог на 4–5 минут с 6–10 визуальными опорами. Разрешены заметки, чтение готового текста исключено.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=252847"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.6.1",
+      "title": "Future Plans & Ambitions",
+      "task": "Развести предсказание, намерение, расписание и договорённость. Выбрать форму будущего, расставить запятые, подобрать объяснения к словам.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=253542"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.7.1",
+      "title": "Future Plans & Challenges",
+      "task": "Распределить формулы письма по ситуациям и регистру. Объединять предложения в Present Perfect Simple и Continuous, восстанавливать частицы.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250111"
+    },
+    {
+      "module": 1,
+      "label": "ДЗ 1.8.1",
+      "title": "Life Challenges",
+      "task": "Словообразование по смыслу и позиции в предложении. Выбор устойчивого выражения в контексте. Контраст survivor и survival.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250112"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.1",
+      "title": "Urban Life",
+      "task": "Составить городские словосочетания. Решить, когда важен объект действия, восстановить пассивные формы и разобрать have/get something done.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250082"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.2",
+      "title": "Lifestyles",
+      "task": "Сопоставить преимущества и ограничения жизни цифрового кочевника, минимализма и других укладов. Аргументировать выбор.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250083"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.3",
+      "title": "Lifestyles and Nature",
+      "task": "Определить, обозначает ли собирательное существительное целую группу или её участников. Разобрать эпизод документального фильма о минимализме.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250084"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.4",
+      "title": "Wonders of Nature & Discoveries",
+      "task": "Сгруппировать изображения. Восстановить историю открытия по видео об Урбене Леверье и пересказать её от лица учёного.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250085"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.5",
+      "title": "Mysteries & Discoveries",
+      "task": "Продолжить гипотетические ситуации со вторым условным. Сформулировать альтернативу и объяснить её последствия.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250086"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.6",
+      "title": "Historical Heritage",
+      "task": "Материал о Деймоне Албарне и Gorillaz. Восстановить последовательность по аудио, отработать дифтонги и связное произношение.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250087"
+    },
+    {
+      "module": 2,
+      "label": "Доп. 2",
+      "title": "Extra Lesson · Tom Cruise",
+      "task": "Дополнительный урок о риске и кино. Прогноз по постеру, чтение вслух, сопоставление терминов и восстановление пропусков по видео.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250089"
+    },
+    {
+      "module": 2,
+      "label": "Ауд. 2.7",
+      "title": "Cultural Diversity",
+      "task": "Соотнести цель открытого письма с адресатом, ранжировать цели и подкрепить тезис доказательствами. Написать 250–275 слов.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250088"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.0",
+      "title": "Urban Life",
+      "task": "Маргит. Сопоставить статью о переезде горожан с видео о художнике Шейне, восстановить предлоги и пассив. Обсудить рост цен и выгоды для города.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250115"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.1.1",
+      "title": "Urban Life",
+      "task": "Преобразовать предложения в пассив с сохранением предлогов. Перейти от глагола к существительному, определить образ жизни и обсудить его признаки.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250116"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.2.1",
+      "title": "Lifestyles",
+      "task": "Региональное неравенство и рост стоимости жизни. Предложить причины и решения до просмотра, затем проверить идеи по видео.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250117"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.3.1",
+      "title": "Wonders of Nature",
+      "task": "Степени сравнения и перефразирование. Разобрать интервью с Джеймсом Лавлоком, отделить противоречие от отсутствия информации, дополнить резюме о Daisyworld.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250118"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.4.1",
+      "title": "Discoveries",
+      "task": "Сравнить реальное и маловероятное условие. Пятиминутный рассказ о научном открытии от первого лица — учёного или самого объекта.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250119"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.5.1",
+      "title": "Historical Heritage",
+      "task": "По видео о персидских коврах восстановить этапы работы. Объяснить слова из статьи о традиционном ремесле, подобрать предлоги, составить пять третьих условных.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250120"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.6.1",
+      "title": "Historical Heritage",
+      "task": "Сочетания, пассив, сравнения и формы глагола. Разобрать два открытых письма и определить, чем обращение к адресату отличается от эссе. Наметить проблему.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250121"
+    },
+    {
+      "module": 2,
+      "label": "ДЗ 2.7.1",
+      "title": "Cultural Diversity",
+      "task": "Одно слово для двух предложений, третье условное и альтернативный ход событий. Обсудить восстановление звука по сигналам мозга.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250122"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.1",
+      "title": "Social Relationships",
+      "task": "Оценивать вероятность по имеющимся данным. Предсказать устройство школы с ИИ, проверить предположения по видео и обсудить ошибки коммуникации.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250093"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.2",
+      "title": "Networking",
+      "task": "Различить вывод о настоящем и прошлом. На материале об утраченных технологиях объяснить, что могло произойти и какие свидетельства нужны.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250094"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.3",
+      "title": "Ethics",
+      "task": "Восстановить содержание Bank of Dave, перефразировать выводы модальными глаголами. В интервью проверить утверждения и дополнить резюме с изменением формы слова.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250095"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.4",
+      "title": "Digital World",
+      "task": "Объяснить лексику партнёру, подобрать приставки, сверить пропуски с видео. Передать слова другого человека и выбрать глагол сообщения.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250096"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.5",
+      "title": "Money Matters",
+      "task": "Сопоставить термины и определения, обсудить сравнение экономик. Восстановить порядок частей текста и передать обещание или предложение без потери смысла.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250097"
+    },
+    {
+      "module": 3,
+      "label": "Ауд. 3.6",
+      "title": "Helping Others",
+      "task": "Арктика и фотография. Восстановить сочетания, продолжить статью и после трейлера Haulout описать эмоции героя в 50–60 словах.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250098"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.0",
+      "title": "Social Issues",
+      "task": "Обсудить запрет телефонов в ресторанах и роль жестов в общении. Выбрать глаголы, естественно сочетающиеся с одним существительным.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250125"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.1.1",
+      "title": "Social Relationships",
+      "task": "Сделать вывод по признакам. После материала о бесконечной прокрутке объяснить лексику, ответить на вопросы и выразить ту же мысль иначе.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250126"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.2.1",
+      "title": "Bank of Dave",
+      "task": "Фильм. Подобрать контекстные синонимы, восстановить сочетания и обсудить решения героев с опорой на сюжет.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250127"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.3.1",
+      "title": "Digital World",
+      "task": "Исторический контекст и проект Vesuvius Challenge. Объяснить, как ИИ помогает читать повреждённые свитки, оценить ценность находки и ограничения метода.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250128"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.4.1",
+      "title": "Community Matters",
+      "task": "Пятиминутный питч. Выбрать проблему местного сообщества, предложить практическую инициативу, убедить аудиторию её поддержать.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250129"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.5.1",
+      "title": "Helping Others",
+      "task": "Статья о фотографе Евгении Арбугаевой и Арктике. Извлечь значение из контекста, выполнить преобразования с ограничением по словам и косвенной речью.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250130"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.6.1",
+      "title": "Society",
+      "task": "Пересказать диалог и вопросы с прямым порядком слов, выбрать reporting verbs. По видео составить десять предложений с модальными выводами.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250132"
+    },
+    {
+      "module": 3,
+      "label": "ДЗ 3.7.1",
+      "title": "Social Agenda",
+      "task": "Финальное обобщение лексики. Сочетания, замена описания одним словом, глаголы сообщения, общее слово для трёх контекстов, перефразирование.",
+      "url": "https://lms.mipt.ru/mod/page/view.php?id=250133"
+    }
+  ]
+}

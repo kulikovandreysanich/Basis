@@ -1,0 +1,67 @@
+{
+  "short": {
+    "title": "Пример для подражания · короткий ответ",
+    "prompt": "Who taught you a useful habit without ever giving you advice?\n\nWrite one paragraph for a student magazine. Describe a moment when you saw this person in action. Explain what you now do differently and give one result.",
+    "min": 45,
+    "max": 50,
+    "minutes": 7,
+    "guide": [
+      "Сразу назови человека и привычку, которую ты у него перенял.",
+      "Вспомни один конкретный поступок. Для эпизода в прошлом пригодится Past Simple.",
+      "Заверши абзац наблюдаемым результатом. Что изменилось в твоей работе или учёбе?"
+    ],
+    "example": "My lab partner taught me to keep a record of mistakes. One afternoon, I saw her use an old notebook to spot a loose connection in seconds. I now write down what went wrong after each experiment. Last week my notes saved us an entire afternoon."
+  },
+  "para": {
+    "title": "Арктика · эмоции героини",
+    "prompt": "Imagine a short film set at an Arctic field station. A photographer has waited weeks for a supply boat. When a light appears offshore, she grabs her coat. The light moves past the bay. She slowly folds the coat and puts it back.\n\nDescribe how her feelings might change. Use two details from the scene and explain what each one suggests.",
+    "min": 50,
+    "max": 60,
+    "minutes": 8,
+    "guide": [
+      "Выбери два момента, между которыми меняется настроение героини.",
+      "Свяжи каждый вывод с движением или деталью кадра. Покажи, почему этот жест важен.",
+      "Отдели наблюдение от догадки. О прошлом можно сказать she may have felt или she might have expected."
+    ],
+    "example": "At first, the photographer seems to feel a rush of relief. She grabs her coat as soon as she sees the light, as if she expects to greet the crew within minutes. As the light passes the bay, she may be trying to manage her disappointment by concentrating on the simple task of folding her coat."
+  },
+  "enquiry": {
+    "title": "Письмо-запрос · летняя мастерская",
+    "prompt": "You want to attend a three-day summer workshop on making short documentaries. The advert mentions field trips and a student fee but gives no details about equipment, accommodation or financial support. The application deadline is next Friday.\n\nWrite a formal email to the organisers. Introduce yourself, explain what you would like to film and ask about all three issues. Mention a travel constraint and request a reply in time to apply. Use a fictional name.",
+    "min": 180,
+    "max": 220,
+    "minutes": 25,
+    "guide": [
+      "Начни с обращения и цели письма. В двух предложениях представь себя и замысел фильма.",
+      "Сгруппируй вопросы об оборудовании, проживании и финансовой поддержке. После Could you tell me whether сохраняй прямой порядок слов.",
+      "Объясни ограничение по времени. Укажи, когда нужен ответ, поблагодари организаторов и подпишись вымышленным именем."
+    ],
+    "example": "Dear Workshop Team,\n\nI am a first-year physics student and I am writing to ask about your summer documentary workshop. I would like to make a short film about the volunteers who repair bicycles at our university. Your field trips sound like a good opportunity to practise interviewing people while they work.\n\nI usually film on my phone. Could you let me know whether that would be suitable for the practical sessions? I would also like to know if I could borrow a microphone, as the repair shed can be quite noisy.\n\nThe only direct train from my town arrives the evening before the course begins. Would it be possible to book a room in the student residence for that night as well as for the two nights of the course? I would appreciate an estimate of the total cost.\n\nFinally, do you offer any travel grants for students? If so, could you tell me which documents I should submit?\n\nI would be grateful for a reply by Wednesday so that I can plan my journey and apply before Friday’s deadline.\n\nThank you for your time.\n\nKind regards,\nAlex Reed"
+  },
+  "letter": {
+    "title": "Открытое письмо · мастерская в музее",
+    "prompt": "Your town museum plans to replace its Saturday weaving classes with a permanent display. The director says this will cut costs. In a survey, eighteen of the twenty-four regular learners said they had no other local place to practise. A nearby college has offered a classroom twice a month.\n\nWrite an open letter to the museum board for the local newspaper. Use the survey accurately. Explain what the town could lose, acknowledge the budget problem and propose a trial with the college. Say how to judge the trial and ask the board to take a specific next step. Sign as a local student.",
+    "min": 250,
+    "max": 275,
+    "minutes": 35,
+    "guide": [
+      "Обратись к совету музея. Объясни, что посетитель узнаёт именно на занятии с мастером.",
+      "Приведи результат опроса и укажи, кого опрашивали. Признай ограничение бюджета и предложи, как использовать аудиторию колледжа.",
+      "Опиши срок пробного проекта, способ оценить результат и конкретное решение, которое совет может принять на ближайшем заседании."
+    ],
+    "example": "Dear Members of the Museum Board,\n\nLast Saturday I spent half an hour trying to work out why the edges of my first rug were curling. A weaver watched me for a minute, showed me how to loosen the thread and handed the loom back to me. That small exchange is what I fear we will lose when the museum replaces its weaving classes with a permanent display.\n\nA display could introduce thousands of visitors to the patterns our town is known for. Yet anyone who wants to learn how to make those patterns needs somewhere to practise. In a recent survey, eighteen of the twenty-four regular learners said they had no other local place to do so.\n\nI understand that opening the teaching room every Saturday is expensive. Could we try a different arrangement for three months? The nearby college has offered a classroom twice a month. The museum could pay a weaver to teach those six sessions, while student volunteers could handle bookings and set up the room. We could start with small hand looms that are easy to transport.\n\nAt the end of the trial, the board could compare the cost per learner with that of the current classes. It could also ask beginners to demonstrate a technique they have learnt. That would tell us whether the new arrangement helps people develop a skill as well as saving money.\n\nPlease put the college’s offer on the agenda for your next meeting and invite a weaver and a student to discuss the practical details before you vote.\n\nYours sincerely,\nA local student"
+  },
+  "notice": {
+    "title": "Социальное объявление · бесплатный прокат",
+    "prompt": "Your student union is starting a free lending scheme for students who need equipment for a short time. The first collection day is next Saturday in the campus library. Anyone can borrow, even if they have nothing to donate.\n\nWrite a public announcement for the student community page. Give a clear headline, explain who can benefit, and show how to donate, borrow and return items. Include a time, a meeting point, a way to ask questions and an invitation to volunteer. Invent practical details that fit the scheme.",
+    "min": 250,
+    "max": 275,
+    "minutes": 35,
+    "guide": [
+      "В заголовке назови пользу для читателя. Открой текст ситуацией, знакомой студенту, которому вещь нужна лишь на несколько дней.",
+      "Раздели инструкции для тех, кто отдаёт вещи, и тех, кто берёт их на время. Укажи, где и когда их можно получить и вернуть.",
+      "Проверь, что новичок поймёт, как задать вопрос и чем помочь. Дай конкретное приглашение волонтёрам."
+    ],
+    "example": "Need a tripod for one weekend? Borrow one for free\n\nYou have a presentation to film next Sunday, and the only thing holding your phone upright is a pile of textbooks. The photography club has donated three tripods to our new lending scheme, and you could borrow one for your project.\n\nLook for the student union lending desk beside the main entrance to the campus library. Our first collection day is next Saturday, from ten in the morning until four in the afternoon. Every student can borrow equipment for free, even if you have nothing to donate.\n\nIf you have a spare calculator, desk lamp, tripod or set of drawing tools, please bring it to the desk on Saturday. Check that it works and include any cables it needs. We will add donated items to the library catalogue as we receive them.\n\nTo borrow something, bring your student card and ask a volunteer what is available. You can take one item home for a week. Return it to the main library counter during opening hours on or before the date printed on your receipt. If you need more time, ask the library staff for an extension before the item is due.\n\nWant to help us get started? We need volunteers to photograph equipment and show new borrowers how to search the catalogue. Even an hour on Saturday would help.\n\nSend a message to the student union through this page to ask a question or sign up for a shift. If you are volunteering, please tell us when you can come."
+  }
+}

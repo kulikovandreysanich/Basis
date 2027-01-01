@@ -1,0 +1,1391 @@
+{
+  "reading": [
+    [
+      {
+        "title": "The campus on the high street",
+        "instruction": "Match each paragraph to its main heading. Use five of the six headings once each. One heading is extra.",
+        "text": [
+          "A department store in the centre of Westbridge had stood empty for six years when the university took it over. A student team turned the old shoe department into a design studio. Where customers once tried on winter coats, visitors can now watch students building model bridges.",
+          "The town’s paper welcomed the campus with the headline “Forty new jobs”. A shopkeeper wrote in to point out that twelve of the staff had simply moved from another university site. The editor replied that all forty posts were new to Westbridge. Both sides were counting jobs, but they were answering different questions.",
+          "On Saturdays, the high street was so full that cafés ran out of chairs. During the week it was another story. Students who lived elsewhere spent their evenings on the last train home. By seven most cafés were empty, and two owners had cut staff hours.",
+          "In the studio, retired builders started showing students how to spot weaknesses in a wooden frame. The students returned the favour by teaching the builders how to draw plans on a computer. Within a month both groups were staying late on Wednesdays.",
+          "The university offered local clubs free access to the studio on weekday evenings. The small print, however, guaranteed this arrangement only until the end of the academic year. Club leaders are already asking where they will meet next autumn."
+        ],
+        "items": [
+          {
+            "q": "Paragraph 1",
+            "options": [
+              "A. An exchange of practical skills",
+              "B. A cheaper way to reach the town",
+              "C. Disagreement over a single figure",
+              "D. A new use for an empty building",
+              "E. A promise with a time limit",
+              "F. A problem hidden by busy weekends"
+            ],
+            "accept": [
+              "D. A new use for an empty building"
+            ],
+            "why": "Бывший универмаг пустовал шесть лет. Описания отделов одежды и обуви показывают, как переоборудовали здание."
+          },
+          {
+            "q": "Paragraph 2",
+            "options": [
+              "A. An exchange of practical skills",
+              "B. A cheaper way to reach the town",
+              "C. Disagreement over a single figure",
+              "D. A new use for an empty building",
+              "E. A promise with a time limit",
+              "F. A problem hidden by busy weekends"
+            ],
+            "accept": [
+              "C. Disagreement over a single figure"
+            ],
+            "why": "Число 40 можно понимать по-разному. Газета считает рабочие места в городе, а предприниматель вычитает переведённые должности."
+          },
+          {
+            "q": "Paragraph 3",
+            "options": [
+              "A. An exchange of practical skills",
+              "B. A cheaper way to reach the town",
+              "C. Disagreement over a single figure",
+              "D. A new use for an empty building",
+              "E. A promise with a time limit",
+              "F. A problem hidden by busy weekends"
+            ],
+            "accept": [
+              "F. A problem hidden by busy weekends"
+            ],
+            "why": "Субботняя толпа скрывает нехватку клиентов по будням. Поезд объясняет отъезд студентов, о снижении стоимости поездки речи нет."
+          },
+          {
+            "q": "Paragraph 4",
+            "options": [
+              "A. An exchange of practical skills",
+              "B. A cheaper way to reach the town",
+              "C. Disagreement over a single figure",
+              "D. A new use for an empty building",
+              "E. A promise with a time limit",
+              "F. A problem hidden by busy weekends"
+            ],
+            "accept": [
+              "A. An exchange of practical skills"
+            ],
+            "why": "«Returned the favour» показывает взаимность. Строители передают опыт работы с деревом, студенты учат создавать чертежи на компьютере."
+          },
+          {
+            "q": "Paragraph 5",
+            "options": [
+              "A. An exchange of practical skills",
+              "B. A cheaper way to reach the town",
+              "C. Disagreement over a single figure",
+              "D. A new use for an empty building",
+              "E. A promise with a time limit",
+              "F. A problem hidden by busy weekends"
+            ],
+            "accept": [
+              "E. A promise with a time limit"
+            ],
+            "why": "«Only until the end of the academic year» ограничивает срок бесплатного доступа. Поэтому клубы уже думают об осени."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Something to show for it",
+        "instruction": "Complete the summary with one word from the text in each gap.",
+        "text": [
+          "When my sister asked me to join the local running club, I said yes because I wanted to win a medal. At the first session I came last. I was so embarrassed that I nearly stopped going. My sister suggested keeping a diary and writing down one thing that went well after each run.",
+          "For the first month I mostly wrote about the weather. Then I noticed a change. I could get to the top of the hill behind our school without stopping for a rest. A few weeks later I could talk to my sister on the way up.",
+          "At the end of the year the coach asked me to run with beginners. I still haven’t won anything. But yesterday a new member reached the top of the hill for the first time and asked to borrow my diary."
+        ],
+        "items": [
+          {
+            "q": "At first the runner hoped to earn a ___.",
+            "options": [],
+            "accept": [
+              "medal"
+            ],
+            "why": "В начале рассказа «I wanted to win a medal» называет первоначальную цель. В конце критерием успеха становится помощь другим."
+          },
+          {
+            "q": "Coming last made the runner feel ___.",
+            "options": [],
+            "accept": [
+              "embarrassed"
+            ],
+            "why": "В тексте «I was so embarrassed». Форма с -ed передаёт чувство человека. Форма с -ing описывала бы причину этого чувства."
+          },
+          {
+            "q": "Most early diary entries were about the ___.",
+            "options": [],
+            "accept": [
+              "weather"
+            ],
+            "why": "Слова «for the first month» и «mostly» соответствуют выражению «most early diary entries»."
+          },
+          {
+            "q": "The first sign of progress was reaching the top of a ___ without a break.",
+            "options": [],
+            "accept": [
+              "hill"
+            ],
+            "why": "Бегун перестал останавливаться на подъёме. Способность разговаривать во время бега появилась через несколько недель."
+          },
+          {
+            "q": "Later the coach asked the runner to accompany ___.",
+            "options": [],
+            "accept": [
+              "beginners"
+            ],
+            "why": "«Accompany» здесь заменяет «run with». Во множественном числе в тексте употреблено «beginners»."
+          }
+        ]
+      },
+      {
+        "title": "Whose face is in the yearbook?",
+        "instruction": "Select True if the text supports the statement, False if it contradicts it, or Not Given if there is not enough information.",
+        "text": [
+          "A week before our college yearbook went to print, the photographer sent us two versions of each portrait. In the second, a filter had smoothed our skin and slightly changed the shape of our faces. We were invited to choose. As editor, I thought this was fair until a classmate asked which version would be printed if she did nothing. It was the filtered one.",
+          "We reversed the default and sent another email. By the deadline, twice as many students had actively requested the filtered picture as had asked for the natural one before the change. This hardly settled the debate. A friend who had requested an edited portrait explained that she wanted to hide a spot that had appeared on the morning of the shoot. She had no idea that the filter had narrowed her nose too.",
+          "In the end, we asked the photographer to separate temporary changes, such as covering a spot, from alterations to facial features. He agreed to offer the two services independently for next year’s edition."
+        ],
+        "items": [
+          {
+            "q": "The photographer originally supplied only edited photographs.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "«Two versions of each portrait» опровергает «only edited». Вторая версия была обработана фильтром."
+          },
+          {
+            "q": "The first arrangement required a student to act if they wanted an unfiltered portrait.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "При отсутствии ответа печатали фото с фильтром. Для исходной версии студенту нужно было сообщить о своём выборе."
+          },
+          {
+            "q": "More than half the students wanted edited portraits after the second email.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "Not Given"
+            ],
+            "why": "Сравниваются два числа активных запросов при разных условиях. Общее количество студентов и доля сторонников ретуши неизвестны."
+          },
+          {
+            "q": "The editor’s friend had deliberately chosen to alter the shape of her nose.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Подруга хотела скрыть временное пятно и даже не знала об изменении формы носа. «Had no idea» исключает намеренный выбор."
+          },
+          {
+            "q": "The photographer agreed to give students more control over editing in the following edition.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "Слова «offer the two services independently» означают возможность отдельно выбирать виды обработки в следующем выпуске."
+          },
+          {
+            "q": "The new editing options will cost students extra.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "Not Given"
+            ],
+            "why": "В абзаце о договорённости с фотографом нет сведений о цене. Отсутствие указания на доплату не доказывает бесплатность."
+          }
+        ]
+      },
+      {
+        "title": "The portrait in the corridor",
+        "instruction": "Read this account of a student exhibition. Choose the answer best supported by the writer’s language and evidence.",
+        "text": [
+          "Outside the engineering lecture theatre hangs a portrait of a graduate who built a successful business in her twenties. Beneath it, a brass plate quotes her advice to students to follow their instincts. The line appealed to me so much that, when I was asked to curate an exhibition about her first invention, I planned to have it painted across the entrance.",
+          "It was her notebooks that got in the way. In them I found page after page of objections to the design, each signed by a different technician. On one page she had crossed out her own calculations and copied a mechanic’s alternative in the margin. When I rang her, she remembered his name at once. She also remembered arguing with him for a fortnight.",
+          "I asked whether we should take down the plaque. She laughed. Trusting her instincts, she explained, had meant hiring people prepared to tell her she was wrong. The quotation came from an interview about recruiting her first team. The interviewer’s question had been dropped to make the words fit the plate.",
+          "We left the portrait alone. At the entrance to the exhibition we displayed two versions of the same calculation, side by side. Visitors have to walk past both before they find out whose design went into production."
+        ],
+        "items": [
+          {
+            "q": "What initially attracted the writer to the quotation?",
+            "options": [
+              "It seemed to challenge an established view of the graduate.",
+              "It seemed to offer a fitting theme for the exhibition.",
+              "It appeared to explain why the first design had failed."
+            ],
+            "accept": [
+              "It seemed to offer a fitting theme for the exhibition."
+            ],
+            "why": "Автор настолько увлёкся фразой, что собирался поместить её над входом. Сомнения появились позже."
+          },
+          {
+            "q": "In paragraph 2, what did the notebooks “get in the way” of?",
+            "options": [
+              "The writer’s original concept for the exhibition",
+              "The technicians’ ability to challenge a design",
+              "The graduate’s attempt to contact a mechanic"
+            ],
+            "accept": [
+              "The writer’s original concept for the exhibition"
+            ],
+            "why": "Помешали записи именно первоначальному замыслу автора. Они показали, сколько чужих замечаний стояло за изобретением."
+          },
+          {
+            "q": "What does the reference to a fortnight reveal?",
+            "options": [
+              "The mechanic was hired on a short contract.",
+              "The first version went into production within two weeks.",
+              "Taking someone else’s advice had involved considerable debate."
+            ],
+            "accept": [
+              "Taking someone else’s advice had involved considerable debate."
+            ],
+            "why": "Героиня спорила с механиком целых две недели. «A fortnight» относится к спору, срок найма и дата запуска не приведены."
+          },
+          {
+            "q": "Why could the words on the plaque be misleading in isolation?",
+            "options": [
+              "The interviewer had invented the advice.",
+              "They lost the context of a decision about hiring.",
+              "They were spoken by a different member of the team."
+            ],
+            "accept": [
+              "They lost the context of a decision about hiring."
+            ],
+            "why": "Реплика относилась к подбору сотрудников. Вопрос интервьюера убрали, и совет стал похож на призыв полагаться лишь на собственное мнение."
+          },
+          {
+            "q": "What does the final display invite visitors to do?",
+            "options": [
+              "Consider both proposals before learning the outcome",
+              "Rank the technicians by the number of objections",
+              "Decide whether the portrait should be removed"
+            ],
+            "accept": [
+              "Consider both proposals before learning the outcome"
+            ],
+            "why": "Два расчёта поставлены рядом, а результат становится известен дальше. Читателю сначала предлагают рассмотреть обе версии."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A lighter suitcase",
+        "instruction": "Read the travel blog. Choose the correct answer and complete the notes with one word from the text in each gap.",
+        "text": [
+          "When we moved to a small flat near the sea, I gave away most of my clothes and kept only one suitcase. I thought that owning fewer things would save me money. Then winter came. Without a warm coat, I had to buy another one just like the one I had given away.",
+          "My flatmate had a different idea. She asked the neighbours which things they needed only once or twice a year. People mentioned camping equipment, extra chairs and large cooking pots. We made a list and put it on the wall by the lift. Beside each object was the number of a flat where someone was happy to lend it.",
+          "I still travel light. The difference is that I now keep my coat in the cupboard at home. And when I go camping, I borrow a tent from the family upstairs."
+        ],
+        "items": [
+          {
+            "q": "What was the writer’s original reason for giving things away?",
+            "options": [
+              "To earn money by selling clothes",
+              "To spend less in future",
+              "To help out a neighbour"
+            ],
+            "accept": [
+              "To spend less in future"
+            ],
+            "why": "«Owning fewer things would save me money» прямо указывает на финансовую цель. Одежду раздавали бесплатно."
+          },
+          {
+            "q": "In winter the writer had to replace a ___.",
+            "options": [],
+            "accept": [
+              "coat"
+            ],
+            "why": "Зимой пришлось купить такое же пальто. «Replace» передаёт смысл слов «buy another one»."
+          },
+          {
+            "q": "Which objects did the flatmate ask about?",
+            "options": [
+              "Things people rarely used",
+              "Things too heavy for the lift",
+              "Things neighbours wanted to sell"
+            ],
+            "accept": [
+              "Things people rarely used"
+            ],
+            "why": "Оборот «only once or twice a year» говорит о редком использовании."
+          },
+          {
+            "q": "Each item on the list appeared beside the number of a ___.",
+            "options": [],
+            "accept": [
+              "flat"
+            ],
+            "why": "Рядом с предметом указан номер квартиры. «Flat» здесь означает квартиру, где можно попросить вещь."
+          },
+          {
+            "q": "Which habit has the writer kept?",
+            "options": [
+              "Giving away winter clothing",
+              "Buying equipment before a trip",
+              "Travelling with little luggage"
+            ],
+            "accept": [
+              "Travelling with little luggage"
+            ],
+            "why": "«I still travel light» означает, что автор по-прежнему путешествует налегке. Теперь он берёт палатку взаймы."
+          }
+        ]
+      },
+      {
+        "title": "A second life for a weaving shed",
+        "instruction": "Read the article and complete the summary. Use one word or number from the article for each gap.",
+        "text": [
+          "The last person in North Bay who could weave fishing baskets was planning to retire. When the museum asked to buy the contents of his shed, he agreed on one condition. For at least two winters, the tools would have to remain in use. The museum could move them anywhere it liked, provided somebody was learning the craft.",
+          "At first the museum ran weekend demonstrations. Visitors enjoyed them, but at the end of the season the basket maker was still the only person who could finish a basket without help. Weaving the sides was fairly straightforward. It was the base that took weeks of practice to get right.",
+          "A restaurant owner suggested ordering small bread baskets for every table. The museum used the deposit to pay two apprentices for the time they spent learning. Rather than risk an entire order, the owner asked for a sample first. By spring both apprentices could complete one on their own.",
+          "The restaurant has since placed a second order. It remains to be seen whether the apprentices can earn a living from the craft once the tables are full."
+        ],
+        "items": [
+          {
+            "q": "The sale required the tools to be used for at least ___ winters.",
+            "options": [],
+            "accept": [
+              "two",
+              "2"
+            ],
+            "why": "Условие продажи касается срока использования. Музей мог переместить инструменты, если продолжал обучать ремеслу."
+          },
+          {
+            "q": "Initial weekend ___ attracted an audience but produced no independent basket makers.",
+            "options": [],
+            "accept": [
+              "demonstrations"
+            ],
+            "why": "Зрителям нравились демонстрации. К концу сезона закончить корзину без помощи по-прежнему мог лишь мастер."
+          },
+          {
+            "q": "The hardest part of a basket to master was the ___.",
+            "options": [],
+            "accept": [
+              "base"
+            ],
+            "why": "«It was the base that …» выделяет дно корзины. Боковые стенки давались сравнительно легко."
+          },
+          {
+            "q": "The museum paid its learners out of the restaurant’s ___.",
+            "options": [],
+            "accept": [
+              "deposit"
+            ],
+            "why": "«Used the deposit to pay» означает, что на оплату обучения направили аванс заказчика."
+          },
+          {
+            "q": "To limit the risk, the owner initially requested a ___.",
+            "options": [],
+            "accept": [
+              "sample"
+            ],
+            "why": "«Rather than risk an entire order» объясняет, зачем сначала понадобился один образец."
+          },
+          {
+            "q": "Despite another order, it is unclear whether the apprentices can earn a ___ this way.",
+            "options": [],
+            "accept": [
+              "living"
+            ],
+            "why": "«It remains to be seen» указывает на неопределённость. «Earn a living» означает зарабатывать себе на жизнь."
+          }
+        ]
+      },
+      {
+        "title": "Two reports from the same island",
+        "instruction": "Compare the field notes and the funding officer’s reply. Choose the best answer to each question.",
+        "text": [
+          "Field notes, 12 October. In May we planted two strips of beach grass below the cliffs, leaving a third strip bare. By October the planted strips had lost half as much sand as the bare one. The tourism office wants to use our photographs in a campaign for restoring the whole bay. I would gladly lend them the camera.",
+          "Field notes, 18 October. A fisherman who had watched us unpack in May asked why we had left the only gap in the sea wall directly in front of the bare strip. We hadn’t. A storm had opened it three weeks after we planted the grass. Our monthly photographs, all taken facing inland, show no trace of the breach.",
+          "Funding officer’s reply, 2 November. The difference in sand loss is striking. A second season in precisely the same locations would tell us whether that difference persists. It would still leave us wondering how much credit to give the grass. We could afford to plant just one more strip, if you can find a site opposite the gap.",
+          "Field notes, 3 November. I rang the tourism office back. This time I offered them the photographs, on condition that they print the fisherman’s question underneath."
+        ],
+        "items": [
+          {
+            "q": "What is implied by the writer’s first offer to the tourism office?",
+            "options": [
+              "The office needs better photography equipment.",
+              "The writer is willing to endorse a campaign without payment.",
+              "The writer is reluctant to let the photographs stand as proof."
+            ],
+            "accept": [
+              "The writer is reluctant to let the photographs stand as proof."
+            ],
+            "why": "Просили снимки, а автор иронично предлагает камеру. Дальше выясняется, почему снимки могут создать слишком убедительное впечатление."
+          },
+          {
+            "q": "Which detail explains why the photographs offer an incomplete record?",
+            "options": [
+              "The camera pointed away from the sea wall.",
+              "The team took no photographs after the storm.",
+              "The fisherman moved the camera between visits."
+            ],
+            "accept": [
+              "The camera pointed away from the sea wall."
+            ],
+            "why": "«Facing inland» означает, что камера смотрела в сторону суши. Пролом в стене со стороны моря оставался за кадром."
+          },
+          {
+            "q": "What does “We hadn’t” specifically deny?",
+            "options": [
+              "That a storm had occurred",
+              "That the team had left a gap in the wall",
+              "That the bare strip faced the sea"
+            ],
+            "accept": [
+              "That the team had left a gap in the wall"
+            ],
+            "why": "Отрицается действие из вопроса рыбака «why we had left …». Пролом действительно существовал, но появился после шторма."
+          },
+          {
+            "q": "Why does the funding officer propose another planted strip opposite the gap?",
+            "options": [
+              "To check whether the storm caused the breach",
+              "To compare photographs taken from different angles",
+              "To compare grass and bare sand under more similar conditions"
+            ],
+            "accept": [
+              "To compare grass and bare sand under more similar conditions"
+            ],
+            "why": "Пролом мог изменить условия для полосы без травы. Новая полоса напротив того же пролома поможет отделить влияние растительности."
+          },
+          {
+            "q": "What has changed by the final entry?",
+            "options": [
+              "The writer has found a way to share the images while signalling their limits.",
+              "The officer has supplied proof that grass alone protects the shore.",
+              "The fisherman has agreed to repair the wall before the campaign."
+            ],
+            "accept": [
+              "The writer has found a way to share the images while signalling their limits."
+            ],
+            "why": "Подпись с вопросом рыбака укажет на возможное альтернативное объяснение. Влияние травы по-прежнему требует проверки."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The empty chairs",
+        "instruction": "Read the notice and the follow-up message. Select True, False or Not Given. Use Not Given only if the messages do not say enough to decide.",
+        "text": [
+          "Monday’s notice. Our student club has six spare chairs in its evening computer class. Local residents can join us free of charge from next week. Bring a notebook. The college provides a computer for each learner. If you would like a place, please phone the office before Friday.",
+          "Saturday’s message. All six places have now been taken. Three people who called us work in the evening and asked for a morning group. Two volunteers have offered to teach it. We still need a classroom, so please wait for a new notice before you make any plans.",
+          "If you have already booked an evening place and cannot come, please tell us at once. We can then offer your seat to someone on the waiting list."
+        ],
+        "items": [
+          {
+            "q": "The club originally offered local residents six places.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "В понедельник свободны шесть мест. «Spare chairs» в объявлении означает места в группе."
+          },
+          {
+            "q": "Evening learners must bring their own computers.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Колледж предоставляет каждому компьютер. Принести просят тетрадь."
+          },
+          {
+            "q": "The club received more than twenty calls.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "Not Given"
+            ],
+            "why": "Известно, сколько человек просили утреннюю группу, но общее число звонков не указано."
+          },
+          {
+            "q": "By Saturday, the club had secured a room for the morning group.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "«We still need a classroom» означает, что помещение пока ищут. Преподаватели уже нашлись."
+          },
+          {
+            "q": "Someone else may use a place if a learner cancels.",
+            "options": [
+              "True",
+              "False",
+              "Not Given"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "Последнее предложение объясняет, как место передадут человеку из списка ожидания."
+          }
+        ]
+      },
+      {
+        "title": "Who said the bridge was closed?",
+        "instruction": "Trace the claim through the article. Select the best answer and complete each gap with one word from the text.",
+        "text": [
+          "Just before lunch, a message appeared in our student chat saying that the footbridge to the main campus would close for a month. It included a photograph of a council notice. Several students immediately bought bus passes, and one lecturer moved an afternoon class online.",
+          "The photograph gave a starting date but no year. I found the same image on a local newspaper’s website, in a story published eighteen months earlier. The current council calendar listed work on the bridge for the following weekend only. To check whether the calendar was up to date, I called the number on the council website.",
+          "The engineer in charge confirmed the weekend dates and added a detail I had missed. Only cyclists would need to take another route. People on foot could still cross the bridge throughout the work.",
+          "When I posted the correction, a student asked why I had linked to the calendar instead of sharing a screenshot. I wanted readers to be able to check for later changes without having to rely on me."
+        ],
+        "items": [
+          {
+            "q": "Which effect of the original message is directly reported?",
+            "options": [
+              "The council added an extra bus route.",
+              "The newspaper removed a photograph.",
+              "A teacher changed how a class would be held."
+            ],
+            "accept": [
+              "A teacher changed how a class would be held."
+            ],
+            "why": "Один преподаватель перенёс занятие в онлайн. Это конкретная реакция на сообщение до проверки источника."
+          },
+          {
+            "q": "The date in the photograph did not show the ___.",
+            "options": [],
+            "accept": [
+              "year"
+            ],
+            "why": "Была видна дата начала работ, но отсутствовал год. Это позволило принять старое объявление за действующее."
+          },
+          {
+            "q": "The current calendar scheduled the work for the following ___ only.",
+            "options": [],
+            "accept": [
+              "weekend"
+            ],
+            "why": "В календаре указаны ближайшие выходные. Срок в один месяц взят из сообщения в чате."
+          },
+          {
+            "q": "Why did the writer contact the council?",
+            "options": [
+              "To verify that the published schedule was still accurate",
+              "To request compensation for unused bus passes",
+              "To find out who had posted the photograph"
+            ],
+            "accept": [
+              "To verify that the published schedule was still accurate"
+            ],
+            "why": "Автор звонит «to check whether the calendar was up to date». Дополнительное уточнение об участниках движения стало результатом звонка."
+          },
+          {
+            "q": "According to the engineer, only ___ would have to use a different route.",
+            "options": [],
+            "accept": [
+              "cyclists"
+            ],
+            "why": "Инженер различает велосипедистов и пешеходов. Слова «on foot» указывают на тех, кто сможет пройти."
+          },
+          {
+            "q": "Why did the writer prefer a link to a screenshot?",
+            "options": [
+              "It concealed the writer’s source.",
+              "It enabled people to check future updates themselves.",
+              "It included the original newspaper story."
+            ],
+            "accept": [
+              "It enabled people to check future updates themselves."
+            ],
+            "why": "Ссылка ведёт к календарю, где читатели смогут сами проверить изменения. Снимок экрана отражает только один момент."
+          }
+        ]
+      },
+      {
+        "title": "The mentoring experiment",
+        "instruction": "Read the exchange in a university magazine. Decide whose view each statement expresses. Choose Both only when both writers explicitly support it.",
+        "text": [
+          "Programme coordinator. When we opened our online mentoring scheme, any student could ask a graduate for a meeting. By June we had logged three times as many first conversations as the old scheme had managed in a year. A first conversation is an achievement in its own right. For a student with no professional contacts, even a single exchange can make an unfamiliar career seem possible.",
+          "I accept that we need to follow up with participants after six months. I would also publish the number of first meetings each term. If we wait for job offers before reporting anything, valuable work will go unnoticed. For the coming year, I want to spend our spare funds on recruiting more graduates.",
+          "Student representative. The first meeting I had through the scheme gave me the confidence to apply for a placement. I can see why the coordinator values that first step. Still, I would keep the meeting totals out of public reports until we know how many different students they represent. I had four first meetings myself.",
+          "A questionnaire six months later would be worthwhile. It should ask students which introductions led to further contact, including those who never found a placement. Given the choice, I’d use the remaining budget to train students to write a second message. Several friends of mine were invited to get back in touch but had no idea what to say."
+        ],
+        "items": [
+          {
+            "q": "An initial exchange can be valuable even before it leads to any further contact.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "Both"
+            ],
+            "why": "Координатор называет первый разговор самостоятельным достижением. Представитель студентов рассказывает, как уже первая встреча помогла решиться подать заявку."
+          },
+          {
+            "q": "First-meeting totals should be published regularly without waiting for more information.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "The coordinator"
+            ],
+            "why": "Координатор предлагает публиковать число первых встреч каждый семестр. Представитель студентов просит сначала уточнить количество уникальных участников."
+          },
+          {
+            "q": "A single student may be counted repeatedly in the meeting figures.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "The student representative"
+            ],
+            "why": "«I had four first meetings myself» иллюстрирует повторный учёт. О числе уникальных участников говорит только представитель студентов."
+          },
+          {
+            "q": "It is worth contacting participants again after half a year.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "Both"
+            ],
+            "why": "Оба автора прямо называют шесть месяцев. Координатор предлагает связаться с участниками, а представитель студентов уточняет содержание анкеты."
+          },
+          {
+            "q": "Additional money should go towards expanding the pool of mentors.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "The coordinator"
+            ],
+            "why": "«Recruiting more graduates» означает привлечение новых наставников. У второго автора есть другой план расходов."
+          },
+          {
+            "q": "Students should be taught how to continue an exchange once an introduction has been made.",
+            "options": [
+              "The coordinator",
+              "The student representative",
+              "Both"
+            ],
+            "accept": [
+              "The student representative"
+            ],
+            "why": "Представитель студентов хочет научить участников писать второе сообщение. Его знакомым было трудно продолжать уже начатое общение."
+          }
+        ]
+      }
+    ]
+  ],
+  "listening": [
+    [
+      {
+        "title": "An evening at the library",
+        "text": [
+          "Welcome to the library's new recording room. Anyone with a library card can book it, including people who aren't students. We used to close at six, but on Thursdays you can now record until eight. Please collect the key upstairs, even though the studio itself is on the ground floor. We provide microphones. You'll need your own headphones. If you want us to keep a copy of your recording, tick the box on the screen before you leave. Otherwise, the file disappears at midnight."
+        ],
+        "instruction": "Listen to the library announcement. Decide whether each statement is true or false.",
+        "items": [
+          {
+            "q": "You must be a student to book the recording room.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Достаточно читательского билета. Фраза «including people who aren’t students» прямо включает тех, кто не учится."
+          },
+          {
+            "q": "On Thursdays, people can now record for two hours longer than before.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "Раньше закрывались в шесть, теперь по четвергам можно записываться до восьми. «Used to» указывает на прежнее правило."
+          },
+          {
+            "q": "You pick up the key on the same floor as the studio.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Ключ выдают наверху, а студия находится на первом этаже. «Even though» подчёркивает это различие."
+          },
+          {
+            "q": "Users need to bring their own headphones.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "Своими должны быть наушники. Из оборудования библиотека предоставляет микрофоны."
+          },
+          {
+            "q": "The library keeps a copy automatically unless you ask it to delete the file.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Чтобы копия сохранилась, нужно самому поставить галочку. Утверждение меняет условие на противоположное."
+          },
+          {
+            "q": "An unsaved recording is removed at midnight.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "«Otherwise» относится к случаю, когда галочку не поставили. Тогда файл исчезает в полночь."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Learning to cook",
+        "text": [
+          "When I was twelve, my brother and I took turns making dinner on Fridays. I used to spend hours looking for exciting recipes, but I always forgot something at the shops. Then my brother showed me a trick. Before choosing a dish, he wrote down what we already had in the fridge. Last week I taught the same trick to seven new students at our cooking club. We made soup together, and nobody had to go shopping."
+        ],
+        "instruction": "Complete the story with one word or number from the recording in each gap.",
+        "items": [
+          {
+            "q": "The speaker was ___ years old when the children took turns cooking.",
+            "options": [],
+            "accept": [
+              "twelve",
+              "12"
+            ],
+            "why": "Словами «when I was twelve» рассказчик указывает свой возраст. Число семь дальше относится к участникам клуба."
+          },
+          {
+            "q": "The children were responsible for dinner on ___.",
+            "options": [],
+            "accept": [
+              "Fridays",
+              "Friday"
+            ],
+            "why": "«On Fridays» означает «по пятницам». Во фразе про кулинарный клуб говорится уже о прошлой неделе."
+          },
+          {
+            "q": "Before picking a recipe, the brother checked what was in the ___.",
+            "options": [],
+            "accept": [
+              "fridge"
+            ],
+            "why": "Сначала брат записывал, что уже есть в холодильнике. Обрати внимание на «before choosing a dish»."
+          },
+          {
+            "q": "At the club, the speaker passed the trick on to ___ newcomers.",
+            "options": [],
+            "accept": [
+              "seven",
+              "7"
+            ],
+            "why": "Уловка пригодилась семи новым участникам. «Passed the trick on» здесь означает «показал приём другим»."
+          },
+          {
+            "q": "The group used the food they already had to make ___.",
+            "options": [],
+            "accept": [
+              "soup"
+            ],
+            "why": "В конце звучит «we made soup together». Покупать продукты не пришлось."
+          }
+        ]
+      },
+      {
+        "title": "A difficult favour",
+        "text": [
+          "My mother offered to check my application for a summer placement. By breakfast she'd rewritten the whole thing. It sounded impressive, but I couldn't imagine saying any of it in an interview. I thanked her and sent her a fresh draft with three questions in the margin. This time she just answered the questions. I didn't get the placement. A week later, though, the interviewer asked permission to show my opening paragraph to next year's applicants. That was the one part I'd left untouched from my very first draft."
+        ],
+        "instruction": "Listen to an applicant describing a favour. Choose the best answer to each question.",
+        "items": [
+          {
+            "q": "What had the mother originally offered to do?",
+            "options": [
+              "Write the application from scratch",
+              "Review the application",
+              "Practise interview questions"
+            ],
+            "accept": [
+              "Review the application"
+            ],
+            "why": "Глагол «check» описывает исходное предложение матери. «Rewritten» относится к тому, что она в итоге сделала."
+          },
+          {
+            "q": "What troubled the applicant about the new version?",
+            "options": [
+              "It sounded unlike the applicant.",
+              "It was too short to make an impression.",
+              "It no longer mentioned the summer placement."
+            ],
+            "accept": [
+              "It sounded unlike the applicant."
+            ],
+            "why": "Текст производил впечатление, но автор не представлял, что мог бы так говорить на собеседовании."
+          },
+          {
+            "q": "How did the applicant limit the help on the next draft?",
+            "options": [
+              "By setting a strict deadline",
+              "By sending only the introduction",
+              "By asking for feedback on specific points"
+            ],
+            "accept": [
+              "By asking for feedback on specific points"
+            ],
+            "why": "Три вопроса на полях ограничили объём помощи. На этот раз мать только ответила на них."
+          },
+          {
+            "q": "What happened a week after the unsuccessful application?",
+            "options": [
+              "A different employer offered an interview.",
+              "The interviewer requested permission to share an extract.",
+              "The mother offered to write a reference."
+            ],
+            "accept": [
+              "The interviewer requested permission to share an extract."
+            ],
+            "why": "Вопрос касается просьбы «asked permission to show». Место автор так и не получил."
+          },
+          {
+            "q": "Why is the final sentence significant?",
+            "options": [
+              "The passage the interviewer admired was the applicant’s own original work.",
+              "The interviewer objected to the one passage the mother had written.",
+              "The opening was the last part the applicant rewrote."
+            ],
+            "accept": [
+              "The passage the interviewer admired was the applicant’s own original work."
+            ],
+            "why": "Речь о первом абзаце. «Left untouched» означает, что автор сохранил этот отрывок ещё с самого первого черновика."
+          }
+        ]
+      },
+      {
+        "title": "The spare slide",
+        "text": [
+          "People keep asking how I got over my fear of public speaking. If only I had! Before the final round I was still rehearsing every pause. Then a judge interrupted to ask why we'd left a village off our map. I had a slide in reserve, yet all it showed was the very gap she'd spotted. So I asked my teammates to explain how the survey had fallen through. We came second. The judge later said she'd learnt more about our work from those unscripted ninety seconds than from the entire pitch."
+        ],
+        "instruction": "Listen for implied meaning in a speaker’s account of a competition. Choose the interpretation best supported by the recording.",
+        "items": [
+          {
+            "q": "What does “If only I had!” tell us?",
+            "options": [
+              "The speaker wishes the fear had gone away.",
+              "The speaker regrets overcoming the fear too late.",
+              "The speaker would rather have avoided the final."
+            ],
+            "accept": [
+              "The speaker wishes the fear had gone away."
+            ],
+            "why": "«If only I had» возвращает к «got over my fear». Это сожаление о том, что избавиться от страха пока не удалось."
+          },
+          {
+            "q": "Why was the spare slide of little use?",
+            "options": [
+              "It showed a different survey.",
+              "It was too detailed to present quickly.",
+              "It repeated the observation without explaining it."
+            ],
+            "accept": [
+              "It repeated the observation without explaining it."
+            ],
+            "why": "Слайд показывал тот же пробел на карте, который судья уже заметила. Вопрос касался причины пропуска."
+          },
+          {
+            "q": "What had gone wrong before the pitch?",
+            "options": [
+              "The judges had changed the brief.",
+              "The survey in one village had failed to go ahead.",
+              "The team had accidentally deleted part of the map."
+            ],
+            "accept": [
+              "The survey in one village had failed to go ahead."
+            ],
+            "why": "«The survey had fallen through» означает, что план провести опрос сорвался. Это произошло до выступления."
+          },
+          {
+            "q": "Which account of the judge’s reaction is accurate?",
+            "options": [
+              "She thought a short improvised exchange revealed the most about the project.",
+              "She said the missing data had cost the team first place.",
+              "She criticised the speaker for letting teammates answer."
+            ],
+            "accept": [
+              "She thought a short improvised exchange revealed the most about the project."
+            ],
+            "why": "Судья узнала больше за полторы минуты импровизации, чем за всю презентацию. Причины второго места она не называла."
+          },
+          {
+            "q": "Which contrast runs through the story?",
+            "options": [
+              "Individual ambition and the desire to win as a team",
+              "The need for fieldwork and the cost of travelling",
+              "Careful rehearsal and the value of an unexpected question"
+            ],
+            "accept": [
+              "Careful rehearsal and the value of an unexpected question"
+            ],
+            "why": "Сначала рассказчик репетировал каждую паузу. Самой содержательной частью оказался незапланированный обмен репликами."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The Saturday workshop",
+        "text": [
+          "Our neighbours used to make baskets, and we wanted to learn from them. We planned to meet at the museum, but there wasn't enough room. Now we use the school hall on Saturdays. The first class starts at ten. Bring a towel because we put the materials in water to make them easier to bend. The teachers give their time for free. Your ticket pays for the materials, and you can take your basket home."
+        ],
+        "instruction": "Listen to a workshop organiser. Choose the correct details and fill each gap with one word or number from the announcement.",
+        "items": [
+          {
+            "q": "Who inspired the group to start learning the craft?",
+            "options": [
+              "Their neighbours",
+              "Museum visitors",
+              "Their school friends"
+            ],
+            "accept": [
+              "Their neighbours"
+            ],
+            "why": "В первой фразе «learn from them» отсылает к соседям, которые плели корзины."
+          },
+          {
+            "q": "Why did the group change its meeting place?",
+            "options": [
+              "The school had new teachers.",
+              "The museum had too little space.",
+              "The museum was closed on Saturdays."
+            ],
+            "accept": [
+              "The museum had too little space."
+            ],
+            "why": "«There wasn’t enough room» говорит о нехватке места. Занятия перенесли в школьный зал."
+          },
+          {
+            "q": "The first class begins at ___ on Saturday.",
+            "options": [],
+            "accept": [
+              "ten",
+              "10",
+              "10:00",
+              "10.00",
+              "ten o’clock",
+              "ten o'clock"
+            ],
+            "why": "«Starts at ten» даёт время начала первого занятия."
+          },
+          {
+            "q": "Participants need to bring a ___.",
+            "options": [],
+            "accept": [
+              "towel"
+            ],
+            "why": "«Bring a towel» — прямая просьба взять полотенце. Материалы предварительно мочат, чтобы они легче гнулись."
+          },
+          {
+            "q": "What does the ticket pay for?",
+            "options": [
+              "Use of the hall",
+              "The teachers’ time",
+              "The materials"
+            ],
+            "accept": [
+              "The materials"
+            ],
+            "why": "Преподаватели работают бесплатно. Билет покрывает материалы, из которых участники делают корзины."
+          }
+        ]
+      },
+      {
+        "title": "The last bus",
+        "text": [
+          "Our seaside town has a new art gallery. Last summer, visitors kept missing the last bus back to the station. The council offered to run an extra service on Saturdays. Local café staff pointed out that they'd still be washing up when it left. We persuaded the council to move the departure back by forty minutes. The drivers were happy to try it for a month. The surprise was how many hospital workers used it. They'd previously been sharing taxis after the evening shift."
+        ],
+        "instruction": "Listen to the account of a bus trial. Choose the best answer and fill each gap with one word or number from the recording.",
+        "items": [
+          {
+            "q": "What prompted the council’s first proposal?",
+            "options": [
+              "Hospital staff were spending too much on taxis.",
+              "Visitors were being left without a bus to the station.",
+              "Cafés wanted permission to stay open later."
+            ],
+            "accept": [
+              "Visitors were being left without a bus to the station."
+            ],
+            "why": "Сначала упоминают посетителей галереи, которые регулярно опаздывали на последний автобус. Сотрудники больницы появляются позже."
+          },
+          {
+            "q": "Why did café staff object to the proposed timetable?",
+            "options": [
+              "They would still be finishing their work.",
+              "They needed a service on a different day.",
+              "The bus would arrive after the last train."
+            ],
+            "accept": [
+              "They would still be finishing their work."
+            ],
+            "why": "«They’d still be washing up» здесь означает, что к моменту отправления сотрудники ещё будут мыть посуду."
+          },
+          {
+            "q": "The new departure was set ___ minutes later than first proposed.",
+            "options": [],
+            "accept": [
+              "forty",
+              "40"
+            ],
+            "why": "Уточнение «by forty minutes» даёт величину сдвига. Контекст с закрытием кафе объясняет, почему отправление отложили."
+          },
+          {
+            "q": "The drivers agreed to test the change for one ___.",
+            "options": [],
+            "accept": [
+              "month"
+            ],
+            "why": "В записи звучит «try it for a month». Речь о сроке испытания расписания."
+          },
+          {
+            "q": "What took the speaker by surprise?",
+            "options": [
+              "The café workers preferred to share taxis.",
+              "The gallery attracted fewer visitors than expected.",
+              "Many people finishing a shift at the hospital used the bus."
+            ],
+            "accept": [
+              "Many people finishing a shift at the hospital used the bus."
+            ],
+            "why": "Неожиданным оказался спрос среди сотрудников больницы. Раньше после вечерней смены они ездили вместе на такси."
+          }
+        ]
+      },
+      {
+        "title": "A missing patch of snow",
+        "text": [
+          "On our first walk up the valley, a dark patch on the hillside caught my eye. The snow there had melted well ahead of the rest. I was ready to put it down to the colour of the rock until my colleague dug out a photograph from the previous spring. The rock was just as dark then, yet the patch was covered in snow. Had we stopped there, we'd have missed the narrow stream running beneath it. Next spring we'll measure the water temperature before we draw any conclusions."
+        ],
+        "instruction": "Follow the stages of a field observation. Select the best answer and complete the final note with two words from the recording.",
+        "items": [
+          {
+            "q": "What first needed explaining?",
+            "options": [
+              "A stream had disappeared below the rock.",
+              "One area had lost its snow unusually early.",
+              "Snow had fallen on only one part of the valley."
+            ],
+            "accept": [
+              "One area had lost its snow unusually early."
+            ],
+            "why": "Снег на одном участке растаял «well ahead of the rest», то есть заметно раньше, чем вокруг."
+          },
+          {
+            "q": "What did the older photograph call into question?",
+            "options": [
+              "Whether the darkness of the rock alone explained the difference",
+              "Whether the two walks had taken place in the same valley",
+              "Whether the rock had changed colour after the snow melted"
+            ],
+            "accept": [
+              "Whether the darkness of the rock alone explained the difference"
+            ],
+            "why": "На старой фотографии порода такая же тёмная, но участок под снегом. Одного цвета недостаточно, чтобы объяснить оба наблюдения."
+          },
+          {
+            "q": "What does “Had we stopped there” imply?",
+            "options": [
+              "They abandoned their investigation after seeing the photograph.",
+              "They nearly ended the walk because they had lost their way.",
+              "They continued looking and noticed another possible factor."
+            ],
+            "accept": [
+              "They continued looking and noticed another possible factor."
+            ],
+            "why": "Это сокращённая форма «If we had stopped there». В действительности поиск продолжили и заметили ручей."
+          },
+          {
+            "q": "How does the speaker treat the discovery of the stream?",
+            "options": [
+              "As proof that the rock plays no part",
+              "As a lead that still needs investigating",
+              "As an irrelevant feature of the valley"
+            ],
+            "accept": [
+              "As a lead that still needs investigating"
+            ],
+            "why": "Ручей даёт новую гипотезу. Вывод откладывают до следующего измерения."
+          },
+          {
+            "q": "Next spring the team intends to measure the ___.",
+            "options": [],
+            "accept": [
+              "water temperature"
+            ],
+            "why": "В конце указана измеряемая величина «water temperature». Часть фразы «before we draw any conclusions» показывает, зачем нужны эти данные."
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A phone at the table",
+        "text": [
+          "On Sunday evenings, my family used to put every phone in a drawer during dinner. Then my sister moved abroad. Sunday dinner was the only time she could call us, so we changed the rule. We now leave one phone on the table and use it for a video call. After fifteen minutes, we say goodbye and put it away. My dad still prefers the old rule, but he never misses a chance to show her what he's cooked."
+        ],
+        "instruction": "Listen to a family story. Decide whether each statement is true or false.",
+        "items": [
+          {
+            "q": "The family used to put all their phones away during Sunday dinner.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "«Every phone in a drawer» означает, что раньше все телефоны убирали в ящик. Важно различать старое и новое правила."
+          },
+          {
+            "q": "The family changed its rule because the sister moved to another country.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "«Moved abroad» означает переезд за границу. Ужин в воскресенье оказался единственным удобным временем для звонка."
+          },
+          {
+            "q": "Everyone now keeps a separate phone on the table.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Оставляют ровно один телефон для общего видеозвонка. «Everyone» меняет смысл."
+          },
+          {
+            "q": "The phone stays on the table after the family ends the call.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "False"
+            ],
+            "why": "Через пятнадцать минут семья прощается и убирает телефон. В «put it away» слово «it» обозначает телефон."
+          },
+          {
+            "q": "The father enjoys showing his cooking even though he liked the previous rule better.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "accept": [
+              "True"
+            ],
+            "why": "Обе части верны. Отец предпочитает прежнее правило и при этом не упускает возможности показать дочери ужин."
+          }
+        ]
+      },
+      {
+        "title": "A second pair of eyes",
+        "text": [
+          "A local charity asked me to find out why so few people had applied for its training grants. I expected complaints about the amount of money on offer. Instead, several people told me they'd given up halfway through the form. It asked for a reference from an employer, even if you'd never had a job. The charity now accepts a note from a tutor as well. Applications have doubled since the change, although a new publicity campaign started the very same week."
+        ],
+        "instruction": "Listen to the report on a grant scheme. Choose the best answer and use one word from the report in each gap.",
+        "items": [
+          {
+            "q": "What did the speaker initially suspect?",
+            "options": [
+              "Too few people knew about the charity.",
+              "The form required too many attachments.",
+              "Applicants found the grants too small."
+            ],
+            "accept": [
+              "Applicants found the grants too small."
+            ],
+            "why": "Рассказчик ожидал жалоб на сумму гранта. Слово «instead» вводит реальную проблему, выявленную при опросе."
+          },
+          {
+            "q": "Applicants without work experience still needed a reference from an ___.",
+            "options": [],
+            "accept": [
+              "employer"
+            ],
+            "why": "В старой форме требовалась рекомендация работодателя даже от тех, кто ещё нигде не работал."
+          },
+          {
+            "q": "A note from a ___ is now another way to meet the requirement.",
+            "options": [],
+            "accept": [
+              "tutor"
+            ],
+            "why": "«As well» означает, что справку преподавателя стали принимать дополнительно. Старый вариант тоже сохранился."
+          },
+          {
+            "q": "What has doubled since the form changed?",
+            "options": [
+              "The number of applications",
+              "The value of each grant",
+              "The number of successful candidates"
+            ],
+            "accept": [
+              "The number of applications"
+            ],
+            "why": "Звучит «applications have doubled». Число одобренных заявок и сумма выплат неизвестны."
+          },
+          {
+            "q": "Why does the speaker mention the publicity campaign?",
+            "options": [
+              "To give the date when the grants were first offered",
+              "To point out another possible reason for the increase",
+              "To explain why the charity stopped using tutors"
+            ],
+            "accept": [
+              "To point out another possible reason for the increase"
+            ],
+            "why": "Кампания началась на той же неделе. По этим сведениям нельзя отделить эффект рекламы от эффекта новой формы."
+          }
+        ]
+      },
+      {
+        "title": "The name in the ledger",
+        "text": [
+          "When our software picked out the same surname on six damaged pages, we thought we'd traced a family business across three generations. A volunteer then asked whether the program had ever encountered the clerk's handwriting before. It turned out we'd trained it on his earlier ledgers, where that name cropped up constantly. We sent the scans to two historians without mentioning our guess. They agreed on the first letter and little else. I'm still keen to publish the scans, provided we leave the family tree out of it."
+        ],
+        "instruction": "Listen to a researcher discussing a possible discovery. Choose the interpretation supported by the evidence.",
+        "items": [
+          {
+            "q": "What did the team initially infer from the repeated surname?",
+            "options": [
+              "One clerk had worked for six different families.",
+              "A business may have stayed in one family for generations.",
+              "Several generations had written in the same ledger."
+            ],
+            "accept": [
+              "A business may have stayed in one family for generations."
+            ],
+            "why": "Программа предложила одну и ту же фамилию на шести страницах. Связь семейного дела с тремя поколениями была первой версией исследователей."
+          },
+          {
+            "q": "Why did the volunteer’s question matter?",
+            "options": [
+              "It exposed a reason the software might favour a familiar surname.",
+              "It showed that the scans came from the wrong archive.",
+              "It revealed that two clerks had identical handwriting."
+            ],
+            "accept": [
+              "It exposed a reason the software might favour a familiar surname."
+            ],
+            "why": "В ранних книгах того же писаря эта фамилия встречалась часто. Программа могла предпочесть знакомый вариант при разборе повреждённых страниц."
+          },
+          {
+            "q": "What was withheld from the historians?",
+            "options": [
+              "The first letter of the name",
+              "The damaged parts of the pages",
+              "The team’s proposed reading"
+            ],
+            "accept": [
+              "The team’s proposed reading"
+            ],
+            "why": "«Without mentioning our guess» означает, что историкам отправили сканы, не сообщив предполагаемую фамилию."
+          },
+          {
+            "q": "On what point did the historians agree?",
+            "options": [
+              "The number of generations",
+              "The initial letter",
+              "The family’s occupation"
+            ],
+            "accept": [
+              "The initial letter"
+            ],
+            "why": "«The first letter and little else» передаёт, насколько узкой оказалась область согласия. Полного прочтения пока нет."
+          },
+          {
+            "q": "Which publication plan would the speaker support?",
+            "options": [
+              "Release the scans without the proposed genealogy.",
+              "Publish the family tree as long as the scans remain private.",
+              "Wait until the software and both historians agree on every letter."
+            ],
+            "accept": [
+              "Release the scans without the proposed genealogy."
+            ],
+            "why": "«Provided we leave the family tree out of it» задаёт условие публикации. Сканы можно показать, а родословную пока придётся исключить."
+          }
+        ]
+      }
+    ]
+  ]
+}

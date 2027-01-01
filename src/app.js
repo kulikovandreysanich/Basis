@@ -1023,7 +1023,7 @@ function enList(){
 function enSources(){
  const src=(k,txt)=>`<a href="${enLinks[k]}" target="_blank" rel="noopener noreferrer">${txt}</a>`
  modal('Материалы к билетам',`<div class="notes"><h3>Speaking B2 · Декабрь 2026</h3><p>В каждом билете три вопроса из экзаменационного листа. Краткие заголовки помогают ориентироваться. В разделе «Полное задание» есть формулировка и пункты для обсуждения. Личные примеры в ответах можно заменить своими.</p>
- <h3>Card 01 · Question 2</h3><p>${src('Channel 4','Channel 4 Homes')} рассказывает о переезде Шейна из Лондона в Маргит. Ролик подходит по описанию. Ссылки на видео в экзаменационном листе нет.</p>
+ <h3>Card 01 · Question 2</h3><p>${src('Channel 4','Channel 4 Homes')} рассказывает о переезде Шейна из Лондона в Маргит. Задание о Шейне есть в <a href="https://lms.mipt.ru/mod/page/view.php?id=250115" target="_blank" rel="noopener noreferrer">ДЗ 2.0, часть III</a>. Для LMS может понадобиться вход.</p>
  <p>В статье ${src('The Guardian','The Guardian')} о Маргите упоминается ${src('Quench','Quench')}, некоммерческая галерея, где выставляют работы начинающих художников.</p></div>`)
 }
 function enPrompt(q){
@@ -1034,6 +1034,7 @@ function enQuestion(q,i,n,draw){
  const src=n===1&&i===1?button('sources','Об источниках','info','clear'):''
  return `<section class="question" id="speaking-${i+1}"><div class="sm" lang="en">${trLabel('Question',i+1)}</div><h2 lang="en">${trText(q.title)}</h2>
  <details class="enPrompt" open><summary>Полное задание ${I('down',16)}</summary>${enPrompt(q)}</details>
+ ${train6.tools(n,i+1)}
  <details class="reveal"><summary><span class="btn ${draw?'solid':'soft'}">${I('eye',18)}<span class="whenclosed">Показать ответ</span><span class="whenopen">Скрыть ответ</span></span></summary>
  <div class="prose" lang="en">${body}</div>${q.short?'<section class="en-exam-note"><strong>На экзамене · короткий ответ</strong><p lang="en">'+trText(q.short)+'</p></section>':''}${src}</details></section>`
 }
@@ -1047,6 +1048,7 @@ function enCard(c,draw){
  main.innerHTML=`<div class="crumbs">${link('english','Английский язык')}<span>/</span>${link('english/list','Билеты')}<span>/</span>${trLabel('Card',pad(n))}</div>
  <div class="ticketpage speaking"><div class="flex readtools"><span>${draw?'Случайный билет':trText('Speaking')+' · B2'}</span><div class="tools">${fontControls()}${enSettings()}</div></div>
  <div class="flex enCardTitle"><h1 lang="en">${trLabel('Card',pad(n))}</h1>${enPin(n)}</div>
+ ${link("english/train/speak/card"+n,"Репетиция всего билета","mic6","btn soft")}
  ${c.questions.map((q,i)=>enQuestion(q,i,n,draw)).join('')}
  <div class="rating" id="enRate">${enRating(n)}</div>
  <div class="endbuttons">${enDraw('Вытянуть другой билет')}${draw?link('english/list','Все билеты','','btn outline'):link('english/'+(n%EN.length+1),'Следующий билет','','btn outline')}</div></div>`
@@ -1057,7 +1059,7 @@ function enPage(){
  enList()
 }
 function enLocate(){
- if(!english())return
+ if(!english()||train6.active())return
  const target=$('#enList')?(rt[1]&&$('#enList')):rt[1]!=='draw'&&[1,2,3].includes(+rt[2])&&$('#speaking-'+rt[2])
  if(target)target.scrollIntoView({block:'start'})
 }
@@ -1278,7 +1280,7 @@ function analysisArt(){
  stopGeo=()=>{run=false;cancelAnimationFrame(frame);stopGeo=null}
 }
 function route(){
- disposeModel5();stopClock5();if(page==='work')window.MathJax?.typesetClear?.([main]);
+ train6.leave();disposeModel5();stopClock5();if(page==='work')window.MathJax?.typesetClear?.([main]);
  trHit=null;trSet('')
  if(pop.open)pop.close()
  stopGeo?.();freeze=true
@@ -1395,12 +1397,13 @@ function extraAction(act,key,b){
 }
 window.basisSnapshot=()=>{
  const data={};for(const k of ['pins','learn','done','know','repeat','seen','freq','pos','last','font','focus','spin','drawn','exclude','english','read4','last4','dates4','drafts5'])if(Object.hasOwn(S,k))data[k]=S[k];
- return {...data,theme4:document.documentElement.dataset.theme}
+ return {...data,lab6:S.lab6,theme4:document.documentElement.dataset.theme}
 }
 window.basisRestore=(x,opts={})=>{
  const ids=(a,min,max)=>[...new Set((Array.isArray(a)?a:[]).filter(v=>Number.isInteger(v)&&v>=min&&v<=max))]
  if(!Array.isArray(x.learn)||!Array.isArray(x.pins))throw Error('format')
  const allowed=new Set([...catalogue.filter(x=>x.current).map(x=>x.uid),...L.map(s=>'l'+s.n),...P.map(p=>'p'+p.n),...Q.map(q=>'q'+q.n),...dataRefs.map(d=>'b'+d.id),...B4.db.map(r=>'t'+r.id),...Object.entries(books).flatMap(([c,a])=>a.map(s=>c+'l'+s.n))])
+ if(!opts.merge&&x.lab6)train6.restore(x.lab6)
  restore5(x);if(typeof x.spin==='boolean')S.spin=x.spin;else delete S.spin;S.pins=x.pins.filter(v=>allowed.has(v))
  S.learn=ids(x.learn,0,16);S.done=ids(x.done,1,30)
  for(let k of ['know','repeat','seen','exclude','drawn'])S[k]=ids(x[k],1,15)
@@ -5143,6 +5146,7 @@ Object.assign(icons,{
 // One local-calendar model for the home page, session, dates, results and planner.
 @@planner@@
 @@gallery@@
+@@english@@
 const courseCards5=()=>courses5.map(c=>{
  const {url,short}=course5[c],[tickets,tasks]=mainCounts(c),all=primary5(c),n=all.filter(done5).length
  const first=tickets.length+' '+(c==='P'?'вопросов':c==='M'?'пунктов':plural(tickets.length,'билет','билета','билетов'))
@@ -5252,7 +5256,7 @@ const intro5={
 let listState5={},filtered5=[],lastList5='',scrollBank5=0
 function courseInfo5(c){
  const {url,docs}=course5[c]
- const list=c==='E'?[['english/list','Настройки билетов'],['english/saved','Закладки'],]:
+ const list=c==='E'?[['english/train','Тренажёр английского'],['english/train/map','Карта семестра'],['english/list','Настройки билетов'],['english/saved','Закладки'],]:
  [[c==='G'?'lectures':url+'/lectures','Лекции · '+(c==='G'?L:books[c]).length],[c==='G'?'ref':url+'/ref','Справочник'],[c==='G'?'saved':url+'/saved','Закладки'],[url+'/visual','Интерактивная модель']]
  if(c==='M')list.push(['analysis/tickets','Архивные билеты'],['analysis/program','Программа 2022/23'])
  if(c==='P')list.push(['physics/tickets','Вопросы 2022/23'],['session/phys/VAR','Все варианты по годам'],['session/phys','14 разделов механики'])
@@ -5279,6 +5283,7 @@ function course5Page(c){
  main.innerHTML=`<section class="b5 b-bank b-${c}"><div class="b-crumb">${link('home','План подготовки')+I('next',14)}Предметы</div>
  <div class="b-heading"><h1 class="subject-name">${art5(c)}<span>${subject.title}</span></h1><div class="b-actions">${link('session/cards/'+c,'Карточки','layers','btn outline')+link('session/exam/'+c,'Экзамен','clock','btn outline')}${button('materials5:'+c,'Материалы','shelf','outline')}<button id="b-draw" class="btn solid">${I('dice')}${kind==='tasks'?'Дать задачу':kind==='tickets'?'Взять билет':kind==='topics'?'Взять тему':'Взять вопрос'}</button></div></div>
  ${kind===major5(c)&&!rt[2]?pictureCard5(c):''}
+ ${c==='E'?train6.entry():''}
  <div class="b-tabs">${tabs.map(k=>link(coursePath(c,k),tab5(c,k)+' <span>'+bank5(c,k).length+'</span>','',kind===k?'is-current':'')).join('')}${c!=='E'?link(c==='G'?'lectures':url+'/lectures','Лекции <span>'+(c==='G'?L:books[c]).length+'</span>'):''}</div>
  <div class="b-context"><p>${variant?group+' · Вариант '+(part==='A'?'А':'Б')+' · '+link(tab,'Все задачи','','b-text')+'<br>':''}${interval?'По плану · № '+interval.join('–')+'　'+link(tab,'Показать все','','b-text')+'<br>':''}${intro5[c+'-'+kind]||(kind==='qa'?'Ответь вслух и сверься с конспектом.':'Открой тему, чтобы прочитать конспект, доказательства и посмотреть связанные билеты.')}</p>${direct}</div>
  <div class="b-filters"><label class="b-field">${I('search',18)}<input type="search" id="b-query" aria-label="Поиск по списку" placeholder="Поиск"></label>
@@ -5454,9 +5459,9 @@ function top5(p){
  <nav aria-label="Основное меню">${navLink5('home','Главная','home',home)}
  <button class="${!home&&!isSession&&page!=='review'?'active':''}" data-act="subjects5">${I('grid').replace('<svg ','<svg class="mob" ')}Предметы ${I('down',15)}</button>
  <button data-act="library5" class="${isSession&&['archive','sources','journal'].includes(p)?'active':''}">${I('shelf').replace('<svg ','<svg class="mob" ')}Библиотека</button>
- </nav><div class="actions">${page==='english'&&rt[1]&&!['tickets','questions'].includes(rt[1])?trHead():''}<button data-act="search5" class="find" aria-label="Поиск по всем предметам">${I('search',18)}<span>Поиск</span><kbd>/</kbd></button>
+ </nav><div class="actions">${page==='english'&&rt[1]&&!train6.active()&&!['tickets','questions'].includes(rt[1])?trHead():''}<button data-act="search5" class="find" aria-label="Поиск по всем предметам">${I('search',18)}<span>Поиск</span><kbd>/</kbd></button>
  ${ico('theme5',dark?'Светлая тема':'Тёмная тема',dark?'day':'night')}${ico('prefs','Настройки и прогресс','settings')}</div>`
- if(home||page==='work'||page==='review'||$('.b-bank')&&!isSession)$('#footer').innerHTML=`<span>Basis @@version@@ · 1 семестр</span><div>${link('session/journal','Мои заметки','','b-text')}${link('session/sources','Источники','','b-text')}${button('prefs','Настройки и прогресс','settings','clear')}</div>`
+ if(home||train6.active()||page==='work'||page==='review'||$('.b-bank')&&!isSession)$('#footer').innerHTML=`<span>Basis @@version@@ · 1 семестр</span><div>${link('session/journal','Мои заметки','','b-text')}${link('session/sources','Источники','','b-text')}${button('prefs','Настройки и прогресс','settings','clear')}</div>`
  $('#trBtn')?.setAttribute('aria-label','Перевод')
  const tool=$('#sessionTools')
  if(isSession){
@@ -5471,7 +5476,7 @@ function openMenu5(){
 }
 function library5(){
  const drafts=Object.keys(S.drafts5).filter(k=>byId5[k]&&S.drafts5[k]?.trim()).map(k=>byId5[k])
- modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['saved','Закладки курсов','mark'],['english/saved','Закладки английского','talk'],['review','На повторение','reset'],['home/overview','Обзор сессии','chart'],['home/guide','Как готовиться','book']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div>${drafts.length?fold5('Мои ответы · '+drafts.length,drafts.map(x=>link(x.url,course5[x.c].short+' · '+esc(x.label+' · '+x.title),'','tocitem')).join('')):''}<h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
+ modal('Библиотека',`<div class="b-library">${[['session/archive','Архив ФАКИ','shelf'],['session/sources','Учебники и источники','book'],['session/journal','Мои заметки','pen'],['saved','Закладки курсов','mark'],['english/train','Тренажёр английского','mic6'],['english/saved','Закладки английского','talk'],['review','На повторение','reset'],['home/overview','Обзор сессии','chart'],['home/guide','Как готовиться','book']].map(([u,t,i])=>link(u,t,i,'local')).join('')}</div>${drafts.length?fold5('Мои ответы · '+drafts.length,drafts.map(x=>link(x.url,course5[x.c].short+' · '+esc(x.label+' · '+x.title),'','tocitem')).join('')):''}<h3>Материалы по предметам</h3><div class="b-docs">${courses5.map(c=>button('materials5:'+c,course5[c].short,course5[c].icon,'outline')).join('')}</div>`)
 }
 function finish5(){
  offerResult5()
@@ -5563,6 +5568,7 @@ function action5(act,key,b){
 }
 function mainCourse5(){
  const c=pickCourse(page)
+ if(c==='E'&&train6.active())return train6.render()
  if(rt[1]==='practice')return mock5(c,rt[2]);
  if(!rt[1]||sets5[c].includes(rt[1]))return course5Page(c)
  if(c==='G')return rt[1]==='visual'?home():course5Page(c)
